@@ -6,7 +6,7 @@
 .saas-create-steps { display:flex; gap:8px; }
 .saas-create-steps span { display:grid; place-items:center; width:32px; height:32px; border:1px solid var(--border-soft); border-radius:50%; color:var(--text-muted); }
 .saas-create-steps span.is-active { border-color:var(--accent); background:var(--accent); color:white; }
-.saas-wizard-panel { display:grid; gap:24px; padding:32px 0; min-height:430px; align-content:start; }
+.saas-wizard-panel { display:grid; gap:24px; padding:32px 0; min-height:0; align-content:start; }
 .saas-wizard-title { display:grid; gap:7px; }
 .saas-wizard-title h2 { margin:0; font-size:clamp(27px,3vw,38px); letter-spacing:-.04em; }
 .saas-type-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
@@ -17,6 +17,9 @@
 .saas-field-wide { grid-column:1/-1; }
 .saas-wizard-actions { display:flex; justify-content:space-between; align-items:center; padding-top:24px; border-top:1px solid var(--border-soft); }
 .saas-wizard-actions .saas-auth-submit { min-width:170px; gap:8px; }
+.saas-create-more-details { border-top:1px solid var(--border-soft); padding-top:18px; }
+.saas-create-more-details summary { width:fit-content; color:var(--text-main); font-weight:750; cursor:pointer; }
+.saas-create-more-details .saas-wizard-fields { margin-top:18px; }
 .saas-wizard-back { display:inline-flex; align-items:center; gap:7px; border:0; background:transparent; color:var(--text-main); font-weight:750; padding:12px 0; cursor:pointer; }
 .saas-wizard-back:disabled { opacity:.3; }
 .saas-generation-screen { width:min(760px,100%); min-height:620px; margin:0 auto; display:grid; place-items:center; align-content:center; gap:18px; text-align:center; padding:50px; border:1px solid var(--border-soft); border-radius:32px; background:radial-gradient(circle at 50% 25%,rgba(219,39,119,.14),transparent 38%),#fff; }
@@ -24,10 +27,11 @@
 .saas-generation-screen p { margin:0; color:var(--text-muted); max-width:560px; }
 .saas-generation-orbit { display:grid; place-items:center; width:76px; height:76px; border-radius:24px; background:#111827; color:white; box-shadow:0 18px 50px rgba(15,23,42,.22); animation:generation-float 1.8s ease-in-out infinite; }
 .saas-generation-progress { width:min(520px,100%); height:8px; overflow:hidden; border-radius:99px; background:#e9edf3; }
-.saas-generation-progress i { display:block; height:100%; border-radius:inherit; background:linear-gradient(90deg,var(--accent),#7c3aed); transition:width .4s ease; }
+.saas-generation-progress::before { content:""; display:block; width:36%; height:100%; border-radius:inherit; background:linear-gradient(90deg,var(--accent),#7c3aed); animation:generation-progress 1.3s ease-in-out infinite alternate; }
 .saas-generation-screen ul { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; padding:0; margin:10px 0 0; list-style:none; }
 .saas-generation-screen li { display:flex; align-items:center; gap:6px; padding:9px 12px; border-radius:99px; background:#f3f5f8; color:#4b5563; font-size:13px; font-weight:700; }
 @keyframes generation-float { 50% { transform:translateY(-7px) rotate(3deg); } }
+@keyframes generation-progress { from { transform:translateX(-12%); } to { transform:translateX(195%); } }
 
 .publish-flow-backdrop { position:fixed; inset:0; z-index:10000; display:grid; place-items:center; padding:24px; background:rgba(3,7,18,.72); backdrop-filter:blur(12px); }
 .publish-flow-dialog { width:min(1040px,100%); max-height:calc(100vh - 48px); overflow:auto; border:1px solid rgba(255,255,255,.12); border-radius:26px; background:#101014; color:#f8fafc; box-shadow:0 40px 120px rgba(0,0,0,.55); }

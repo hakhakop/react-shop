@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { PlatformHeaderSurfaceContext } from "./PlatformHeaderSurfaceContext";
 
 import {
   resolveEffectiveHeaderTextMode,
@@ -58,6 +59,10 @@ export default function HeaderFrame({
   mobileBreakpoint,
   builderSectionId = "header-document",
 }: HeaderFrameProps) {
+  const isCustomerManagement = React.useContext(PlatformHeaderSurfaceContext) === "customer-management";
+  const presentationClassName = isCustomerManagement
+    ? className.replace("site-header--builder-overlay", "")
+    : className;
   const headerRef = React.useRef<HTMLElement>(null);
   const [scrolled, setScrolled] = React.useState(false);
   const [hiddenByScroll, setHiddenByScroll] = React.useState(false);
@@ -396,7 +401,7 @@ export default function HeaderFrame({
 
   const effectiveScrolled = scrollState?.scrolled ?? scrolled;
   const effectiveHidden = scrollState?.hidden ?? hiddenByScroll;
-  const sectionTransparent = sectionHeaderState.transparent;
+  const sectionTransparent = !isCustomerManagement && sectionHeaderState.transparent;
   const effectiveBackgroundMode =
     sectionTransparent && !effectiveScrolled ? "none" : backgroundMode;
   let bgClass = "";
@@ -439,12 +444,13 @@ export default function HeaderFrame({
 
   const resolvedTextMode =
     textMode === "auto" ? (autoTextState?.textMode ?? "auto") : textMode;
-  const effectiveOverlapHeader = overlapHeader || sectionTransparent || sectionHeaderState.pullUnder;
+  // Management forms reserve the header space instead of using hero overlap.
+  const effectiveOverlapHeader = !isCustomerManagement && (overlapHeader || sectionTransparent || sectionHeaderState.pullUnder);
   return (
       <header
         id={id}
         ref={headerRef}
-        className={`${base} ${state} ${stickyScrolledGlass} ${className} ${sectionTransparent ? "site-header--section-transparent" : ""} ${effectiveHidden ? "site-header--scroll-hidden" : ""}`}
+        className={`${base} ${state} ${stickyScrolledGlass} ${presentationClassName} ${sectionTransparent ? "site-header--section-transparent" : ""} ${effectiveHidden ? "site-header--scroll-hidden" : ""}`}
         style={{
           ...(isSticky ? { borderBottomColor: effectiveScrolled ? accentColor : "transparent" } : {}),
           ...(isSticky && effectiveScrolled

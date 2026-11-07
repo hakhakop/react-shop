@@ -13,6 +13,8 @@ import { resolveWooCommerceTermContexts } from "@/lib/woocommerceTermContentProv
 import type { SaaSWebsite } from "@/lib/websites";
 import { resolveWordPressMenuContexts } from "@/lib/wordpressMenuContentProvider.server";
 import { resolveGlobalStarterContexts } from "@/lib/globalStarterContentProvider.server";
+import { resolveSubscriptionPackageContexts } from "@/lib/subscriptionPackageContentProvider.server";
+import { DYNAMIC_CONTENT_SOURCE_CAPABILITIES } from "@/lib/dynamicContentCapabilities";
 
 export type DynamicContentProviderInput = {
   website?: SaaSWebsite | null;
@@ -31,6 +33,7 @@ const providers: Readonly<Record<string, DynamicContentProvider>> = {
   "woocommerce/product-category": resolveWooCommerceTermContexts,
   "woocommerce/product-tag": resolveWooCommerceTermContexts,
   "webpages/global-starter": resolveGlobalStarterContexts,
+  "webpages/subscription-package": resolveSubscriptionPackageContexts,
 };
 
 /** Provider-owned composition at the shared template inheritance boundary. */
@@ -46,6 +49,14 @@ export async function resolveDynamicContentContexts(
   input: DynamicContentProviderInput,
 ): Promise<DynamicItemContext[]> {
   const descriptor = projectImportedDynamicContentProvider(input.descriptor);
+  const platformOnlyCapability = DYNAMIC_CONTENT_SOURCE_CAPABILITIES.find((capability) =>
+    capability.scope === "platform" &&
+    capability.provider === descriptor.provider &&
+    capability.source === descriptor.source,
+  );
+  if (platformOnlyCapability && input.website) {
+    throw new Error(`${platformOnlyCapability.label} Dynamic Content is available only in the root WebPages Builder.`);
+  }
   const providerKey = `${descriptor.provider}/${descriptor.source}`;
   const provider = providers[providerKey];
   if (!provider) {

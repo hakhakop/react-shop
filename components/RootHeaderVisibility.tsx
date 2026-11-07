@@ -2,30 +2,29 @@
 
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
+import { PlatformHeaderSurfaceContext } from "./PlatformHeaderSurfaceContext";
+import { classifyRouteSurface, usesPlatformHeader } from "@/lib/routeSurface";
 
 type RootHeaderVisibilityProps = {
   initialPathname: string;
+  tenantSlugs?: string[];
   children: ReactNode;
 };
 
-function shouldHideRootHeader(pathname: string) {
-  return (
-    pathname.startsWith("/dashboard") ||
-    pathname.startsWith("/app") ||
-    pathname.startsWith("/admin") ||
-    pathname.startsWith("/login") ||
-    pathname.startsWith("/register")
-  );
-}
-
 export default function RootHeaderVisibility({
   initialPathname,
+  tenantSlugs,
   children,
 }: RootHeaderVisibilityProps) {
   const pathname = usePathname();
   const currentPathname = pathname ?? initialPathname;
 
-  if (shouldHideRootHeader(currentPathname)) return null;
+  const surface = classifyRouteSurface(currentPathname, { tenantSlugs });
+  if (!usesPlatformHeader(surface)) return null;
 
-  return children;
+  return (
+    <PlatformHeaderSurfaceContext.Provider value={surface}>
+      {children}
+    </PlatformHeaderSurfaceContext.Provider>
+  );
 }

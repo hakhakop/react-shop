@@ -2,6 +2,8 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { NextRequest, NextResponse } from "next/server";
 
+import { getAuthorizedWebsiteBuilderScope } from "@/lib/websiteBuilderAccess";
+
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
@@ -24,6 +26,9 @@ function safeName(value: string) {
 }
 
 export async function POST(request: NextRequest) {
+  const access = await getAuthorizedWebsiteBuilderScope(request);
+  if ("error" in access) return access.error;
+
   const formData = await request.formData();
   const file = formData.get("file");
 

@@ -35,6 +35,7 @@ import { sanitizeHtml } from "@/lib/safeHtml";
 import { UIKIT_YOOTHEME_SVG_COLOR_OPTIONS } from "@/lib/uikitTokens";
 import DynamicContentInspectorGroup from "@/components/dashboard/inspector/panels/DynamicContentInspectorGroup";
 import UikitGridStructureSettingsGroup from "@/components/dashboard/inspector/panels/UikitGridStructureSettingsGroup";
+import { useDynamicContentCapabilities } from "@/components/dashboard/inspector/DynamicContentCapabilitiesContext";
 
 type Props = {
   block: BuilderLayoutBlock;
@@ -213,6 +214,10 @@ export default function GridCapabilityPanel({
   openWordPressMediaPicker,
 }: Props) {
   const items = block.gridItems ?? [];
+  const capabilities = useDynamicContentCapabilities();
+  const dynamicGridSources = capabilities.flatMap((capability) => capability.gridSource
+    ? [{ value: capability.gridSource, label: capability.label }]
+    : []);
   const [activeItemTabs, setActiveItemTabs] = useState<Record<string, "content" | "settings" | "advanced">>({});
   const copySequenceRef = useRef(0);
   const updateItems = (next: GridItem[]) => update({ gridItems: next });
@@ -264,9 +269,26 @@ export default function GridCapabilityPanel({
               options={[
                 { value: "static", label: "Static items" },
                 { value: "products", label: "WooCommerce products" },
-                { value: "global-starters", label: "Global Starters" },
+                ...dynamicGridSources,
               ]}
-              onChange={(value) => update({ gridSource: value as BuilderLayoutBlock["gridSource"] })}
+              onChange={(value) => {
+                const sourceCapability = capabilities.find((capability) => capability.gridSource === value);
+                const gridItems = sourceCapability?.provider && sourceCapability.source && sourceCapability.mode && items.length > 0
+                  ? items.map((item, index) => index === 0 ? {
+                      ...item,
+                      dynamicContext: {
+                        provider: sourceCapability.provider!,
+                        source: sourceCapability.source!,
+                        mode: sourceCapability.mode!,
+                        ...(sourceCapability.defaultQuery ? { query: sourceCapability.defaultQuery } : {}),
+                      },
+                    } : item)
+                  : undefined;
+                update({
+                  gridSource: value as BuilderLayoutBlock["gridSource"],
+                  ...(gridItems ? { gridItems } : {}),
+                });
+              }}
               ariaLabel="Grid content source"
             />
           </InspectorFieldRow>

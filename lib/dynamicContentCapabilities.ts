@@ -10,6 +10,10 @@ export type DynamicContentSourceCapability = {
   provider?: string;
   source?: string;
   mode?: "collection" | "single";
+  /** Sources marked platform are visible/resolvable only in the root Builder scope. */
+  scope?: "platform";
+  /** Maps a capability to the Grid's existing source option when applicable. */
+  gridSource?: string;
   fields?: readonly DynamicContentSourceField[];
   queryControls?: readonly DynamicContentQueryControl[];
   defaultQuery?: DynamicContentContextDescriptor["query"];
@@ -269,6 +273,8 @@ export const DYNAMIC_CONTENT_SOURCE_CAPABILITIES: readonly DynamicContentSourceC
     provider: "webpages",
     source: "global-starter",
     mode: "collection",
+    scope: "platform",
+    gridSource: "global-starters",
     fields: [
       { path: "title", label: "Title", valueType: "string" },
       { path: "description", label: "Description", valueType: "richText" },
@@ -280,6 +286,28 @@ export const DYNAMIC_CONTENT_SOURCE_CAPABILITIES: readonly DynamicContentSourceC
       { path: "publicUrl", label: "Template URL", valueType: "url" },
       { path: "previewUrl", label: "Preview URL", valueType: "url" },
       { path: "startUrl", label: "Start URL", valueType: "url" },
+    ],
+    queryControls: [
+      { key: "start", label: "Start", control: "integer", minimum: 0, placeholder: "0" },
+      { key: "quantity", label: "Quantity", control: "integer", minimum: 1, placeholder: "10" },
+    ],
+  },
+  {
+    key: "webpages-package-collection",
+    label: "Packages",
+    provider: "webpages",
+    source: "subscription-package",
+    mode: "collection",
+    scope: "platform",
+    fields: [
+      { path: "id", label: "ID", valueType: "identifier" },
+      { path: "name", label: "Name", valueType: "string" },
+      { path: "description", label: "Description", valueType: "richText" },
+      { path: "priceText", label: "Price / Period", valueType: "string" },
+      { path: "type", label: "Package Type", valueType: "string" },
+      { path: "features", label: "Features", valueType: "richText" },
+      { path: "displayOrder", label: "Display Order", valueType: "number" },
+      { path: "url", label: "Sign-up URL", valueType: "url" },
     ],
     queryControls: [
       { key: "start", label: "Start", control: "integer", minimum: 0, placeholder: "0" },
@@ -373,6 +401,20 @@ export const DYNAMIC_CONTENT_SOURCE_CAPABILITIES: readonly DynamicContentSourceC
     queryControls: WOOCOMMERCE_PRODUCT_SINGLE_QUERY_CONTROLS,
   },
 ] as const;
+
+export function dynamicContentCapabilitiesForScope(
+  capabilities: readonly DynamicContentSourceCapability[],
+  scope: "platform" | "website",
+): DynamicContentSourceCapability[] {
+  const platformSourceKeys = new Set(DYNAMIC_CONTENT_SOURCE_CAPABILITIES
+    .filter((capability) => capability.scope === "platform")
+    .map((capability) => capability.key));
+  return scope === "platform"
+    ? [...capabilities]
+    : capabilities.filter((capability) =>
+        capability.scope !== "platform" && !platformSourceKeys.has(capability.key),
+      );
+}
 
 export const WORDPRESS_POST_COLLECTION_SOURCE =
   DYNAMIC_CONTENT_SOURCE_CAPABILITIES.find((source) => source.key === "wordpress-post-collection")!;

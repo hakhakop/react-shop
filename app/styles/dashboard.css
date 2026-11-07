@@ -4321,6 +4321,12 @@ body:has(.builder-dashboard) .site-header--service {
   gap: 8px;
   color: var(--builder-ui-muted, #6a6a63);
   font-size: 12px;
+  cursor: text;
+}
+
+.builder-media-drop-hint:focus {
+  outline: 2px solid var(--builder-ui-accent, #315efb);
+  outline-offset: 2px;
 }
 
 .builder-media-manager-grid {

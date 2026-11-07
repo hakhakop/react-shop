@@ -116,7 +116,7 @@ export default async function AdminUserDetailPage({
             <p>Owned website records.</p>
           </article>
           <article className="saas-dashboard-card">
-            <span>Package</span>
+            <span>Legacy package request</span>
             <strong>{subscription?.packageName ?? "Not selected"}</strong>
             <p>{subscription?.priceText ?? "No subscription request is stored."}</p>
           </article>
@@ -131,16 +131,16 @@ export default async function AdminUserDetailPage({
       <section className="saas-panel">
         <div className="saas-panel-heading">
           <div>
-            <h2>Subscription and Onboarding</h2>
+            <h2>Legacy package request and onboarding</h2>
             <p>Details submitted during registration for manual setup.</p>
           </div>
         </div>
 
         <div className="saas-dashboard-grid">
           <article className="saas-dashboard-card">
-            <span>Subscription</span>
+            <span>Legacy package request</span>
             <strong>{subscription?.packageName ?? "Not selected"}</strong>
-            <p>{subscription?.packageType ?? "Package switching is not implemented."}</p>
+            <p>{subscription?.packageType ?? "No legacy package request is stored."}</p>
           </article>
           <article className="saas-dashboard-card">
             <span>Requested</span>

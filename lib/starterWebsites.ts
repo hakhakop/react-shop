@@ -19,6 +19,8 @@ export type StarterWebsiteDefinition = {
   id: StarterWebsiteId;
   name: string;
   description: string;
+  /** Technical storefront mode, used by provisioning rather than inferred from catalog labels. */
+  websiteType: "business" | "e-commerce";
   preview: { tone: "sage" | "violet" | "clay" | "blank"; rows: readonly number[] };
   create: (context: { websiteName: string; now: string }) => StarterWebsiteData;
 };
@@ -147,7 +149,7 @@ const makeData = (websiteName: string, now: string, theme: StarterTheme, section
 });
 
 const modernBusiness: StarterWebsiteDefinition = {
-  id: "modern-business", name: "Modern Business", description: "A polished company site with services, proof, testimonials, and a clear contact path.", preview: { tone: "sage", rows: [86, 52, 74, 62] },
+  id: "modern-business", name: "Modern Business", description: "A polished company site with services, proof, testimonials, and a clear contact path.", websiteType: "business", preview: { tone: "sage", rows: [86, 52, 74, 62] },
   create: ({ websiteName, now }) => { const t = themes.business; return makeData(websiteName, now, t, [
     section({ id: "hero", title: "Hero", background: t.page, blocks: [[heroBlock("business-hero", "A clear foundation for growth", "Build trust from the first impression", "Introduce your company with a focused promise, useful context, and a simple path for visitors to take the next step.", "Get Started", "Explore Services", "#services")]] }),
     section({ id: "trust", title: "Trust and Key Benefits", eyebrow: "At a glance", body: "A compact proof strip helps visitors understand your strongest practical advantages.", background: t.surface, spacing: "medium", blocks: [[gridBlock("trust-grid", "Why clients choose this approach", [{ id: "trust-1", eyebrow: "01", title: "Clear communication", text: "Set expectations early and keep every step easy to understand." }, { id: "trust-2", eyebrow: "02", title: "Thoughtful delivery", text: "Balance quality, pace, and attention to the details that matter." }, { id: "trust-3", eyebrow: "03", title: "Built to adapt", text: "Create a foundation that can evolve as priorities change." }])]] }),
@@ -161,7 +163,7 @@ const modernBusiness: StarterWebsiteDefinition = {
 };
 
 const creativeAgency: StarterWebsiteDefinition = {
-  id: "creative-agency", name: "Creative Agency", description: "An expressive portfolio-led structure for studios, teams, and creative practices.", preview: { tone: "violet", rows: [92, 78, 58, 70] },
+  id: "creative-agency", name: "Creative Agency", description: "An expressive portfolio-led structure for studios, teams, and creative practices.", websiteType: "business", preview: { tone: "violet", rows: [92, 78, 58, 70] },
   create: ({ websiteName, now }) => { const t = themes.agency; return makeData(websiteName, now, t, [
     section({ id: "hero", title: "Hero", background: t.page, blocks: [[heroBlock("agency-hero", "Independent thinking. Useful outcomes.", "Ideas shaped into work people remember", "Use this space to express the studio’s point of view, the problems you enjoy solving, and the kind of work you want to create next.", "Start a Project", "See Our Work", "#work")]] }),
     section({ id: "work", title: "Selected Work", eyebrow: "Selected work", body: "Lead with a small, edited set of projects. Each card should explain the challenge, contribution, and result.", background: t.dark, colorScheme: "dark", blocks: [[gridBlock("work-grid", "A focused portfolio creates a stronger impression", [{ id: "work-1", eyebrow: "Identity", title: "A clearer brand for a growing team", text: "Strategy, visual direction, and a flexible identity system.", buttonLabel: "View Project", buttonUrl: "#contact" }, { id: "work-2", eyebrow: "Digital", title: "A simpler path through a complex offer", text: "Content structure and a digital experience designed around decisions.", buttonLabel: "View Project", buttonUrl: "#contact" }, { id: "work-3", eyebrow: "Campaign", title: "A launch designed to earn attention", text: "A concise campaign system built for multiple channels.", buttonLabel: "View Project", buttonUrl: "#contact" }])]] }),
@@ -175,7 +177,7 @@ const creativeAgency: StarterWebsiteDefinition = {
 };
 
 const localServices: StarterWebsiteDefinition = {
-  id: "local-services", name: "Local Services", description: "A practical lead-focused site for trusted services in a defined local area.", preview: { tone: "clay", rows: [80, 60, 66, 54] },
+  id: "local-services", name: "Local Services", description: "A practical lead-focused site for trusted services in a defined local area.", websiteType: "business", preview: { tone: "clay", rows: [80, 60, 66, 54] },
   create: ({ websiteName, now }) => { const t = themes.local; return makeData(websiteName, now, t, [
     section({ id: "hero", title: "Hero", background: t.page, blocks: [[heroBlock("local-hero", "Reliable help, close to home", "A dependable local service when you need it", "State what you do, where you work, and how quickly a customer can expect a response. Keep the first action direct and reassuring.", "Request a Quote", "View Services", "#services")]] }),
     section({ id: "services", title: "Service Categories", eyebrow: "Services", body: "Help visitors recognize the right service quickly with clear categories and plain-language descriptions.", background: "#ffffff", blocks: [[gridBlock("local-services-grid", "Practical support for common needs", [{ id: "ls-1", eyebrow: "01", title: "Scheduled service", text: "Plan routine work at a time that fits your day.", buttonLabel: "View Details", buttonUrl: "#contact" }, { id: "ls-2", eyebrow: "02", title: "Repairs and solutions", text: "Get a clear assessment and a practical route forward.", buttonLabel: "View Details", buttonUrl: "#contact" }, { id: "ls-3", eyebrow: "03", title: "Ongoing care", text: "Prevent recurring problems with dependable maintenance.", buttonLabel: "View Details", buttonUrl: "#contact" }])]] }),
@@ -189,7 +191,7 @@ const localServices: StarterWebsiteDefinition = {
 };
 
 const blankWebsite: StarterWebsiteDefinition = {
-  id: "blank", name: "Blank Website", description: "A clean Home, Header, and Footer document ready to build completely from scratch.", preview: { tone: "blank", rows: [22] },
+  id: "blank", name: "Blank Website", description: "A clean Home, Header, and Footer document ready to build completely from scratch.", websiteType: "business", preview: { tone: "blank", rows: [22] },
   create: ({ websiteName, now }) => {
     const t = themes.business;
     return { layouts: {

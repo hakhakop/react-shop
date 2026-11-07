@@ -740,6 +740,122 @@
                     "buttonLabel": "Создать сайт"
                   }
                 }
+              },
+              {
+                "id": "grid-block-muuw7gnv-oqlg4",
+                "kind": "grid",
+                "title": "Services designed around your goals",
+                "gridSource": "packages",
+                "columns": 3,
+                "gridRows": 1,
+                "gridGap": "medium",
+                "gridMargin": "inherit",
+                "gridImagePadding": "frameless",
+                "gridContentPadding": "medium",
+                "gridImageFrame": "none",
+                "gridShowImage": true,
+                "gridShowEyebrow": true,
+                "gridShowMeta": true,
+                "gridShowText": true,
+                "gridShowButton": true,
+                "gridItemRenderer": "plain",
+                "gridCardVariant": "default",
+                "gridCardSize": "default",
+                "gridCardHover": false,
+                "gridRowGap": "medium",
+                "gridStacking": "inherit",
+                "gridItems": [
+                  {
+                    "id": "grid-block-muuw7gnv-oqlg4-1",
+                    "eyebrow": "01",
+                    "title": "Strategy with a practical point of view",
+                    "meta": "Clarity before complexity",
+                    "text": "Define the audience, message, and priorities that will make every design decision easier.",
+                    "buttonLabel": "Explore Strategy",
+                    "buttonUrl": "/",
+                    "titleElement": "h3",
+                    "titleStyle": "inherit",
+                    "imageUrl": "/builder-image-placeholder.svg",
+                    "imageAlt": "Warm architectural forms representing strategic planning",
+                    "dynamicContext": {
+                      "provider": "webpages",
+                      "source": "subscription-package",
+                      "mode": "collection",
+                      "query": {
+                        "quantity": 5
+                      }
+                    },
+                    "dynamicBindings": {
+                      "title": {
+                        "path": "name",
+                        "valueType": "string"
+                      },
+                      "text": {
+                        "path": "description",
+                        "valueType": "richText"
+                      },
+                      "meta": {
+                        "path": "features",
+                        "valueType": "richText"
+                      }
+                    }
+                  }
+                ],
+                "typography": {
+                  "eyebrow": {
+                    "variant": "subheading",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "1.2",
+                    "letterSpacing": "0.12em",
+                    "textTransform": "uppercase"
+                  },
+                  "title": {
+                    "variant": "heading",
+                    "fontSize": "clamp(28px, 3vw, 46px)",
+                    "fontWeight": "720",
+                    "lineHeight": "1.06",
+                    "letterSpacing": "-0.025em"
+                  },
+                  "body": {
+                    "variant": "body",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "1.7"
+                  },
+                  "button": {
+                    "variant": "button",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "1",
+                    "letterSpacing": "0.01em"
+                  }
+                },
+                "visualStyle": {
+                  "customClass": "builder-premium-starter",
+                  "card": {
+                    "preset": "soft",
+                    "hoverPreset": "lift-soft",
+                    "imageRatio": "16:9",
+                    "imageFit": "cover",
+                    "imageRadius": "14px",
+                    "titleSize": "clamp(22px, 2vw, 30px)",
+                    "titleWeight": "720",
+                    "titleMargin": "0",
+                    "metaSize": "11px",
+                    "metaTransform": "uppercase",
+                    "metaSpacing": "0",
+                    "contentSize": "15px",
+                    "contentLineHeight": "1.65",
+                    "buttonMargin": "8px 0 0",
+                    "cardGap": "14px",
+                    "cardPadding": "clamp(20px, 2.4vw, 30px)"
+                  },
+                  "border": {
+                    "radius": "18px"
+                  }
+                },
+                "columnsTabletLandscape": "4"
               }
             ]
           }
@@ -755,7 +871,7 @@
         }
       }
     ],
-    "updatedAt": "2026-09-24T17:45:08.414Z"
+    "updatedAt": "2026-10-06T06:17:57.290Z"
   },
   "page:templates": {
     "version": 1,
@@ -812,7 +928,7 @@
                 "kind": "heading",
                 "headingText": "Սկսեք ձեզ համապատասխան ուղղությունից։",
                 "headingLevel": "h1",
-                "headingSize": "xlarge",
+                "headingSize": "small",
                 "headingAlign": "left",
                 "elementAlign": "left",
                 "elementPadding": "none",
@@ -896,6 +1012,95 @@
             "rowId": "templates-static-row",
             "rowLayout": "whole",
             "blocks": [
+              {
+                "id": "templates-global-grid",
+                "kind": "grid",
+                "title": "",
+                "gridSource": "global-starters",
+                "columns": 3,
+                "gridRows": 2,
+                "gridGap": "medium",
+                "gridContentPadding": "large",
+                "gridShowImage": true,
+                "gridShowEyebrow": true,
+                "gridShowMeta": true,
+                "gridShowText": true,
+                "gridShowButton": true,
+                "gridItemRenderer": "card",
+                "gridCardVariant": "default",
+                "gridCardSize": "default",
+                "gridCardHover": true,
+                "gridItems": [
+                  {
+                    "id": "global-starter-template",
+                    "eyebrow": "Գլոբալ մեկնարկային լուծում",
+                    "title": "Starter title",
+                    "meta": "Preview this template",
+                    "text": "Starter description",
+                    "imageAlt": "Starter title",
+                    "buttonLabel": "Ստեղծել կայք այս ձևանմուշով",
+                    "buttonUrl": "/templates",
+                    "buttonStyle": "link",
+                    "dynamicContext": {
+                      "provider": "webpages",
+                      "source": "global-starter",
+                      "mode": "collection",
+                      "query": {}
+                    },
+                    "dynamicBindings": {
+                      "eyebrow": {
+                        "path": "category",
+                        "valueType": "string"
+                      },
+                      "title": {
+                        "path": "title",
+                        "valueType": "string"
+                      },
+                      "meta": {
+                        "path": "meta",
+                        "valueType": "richText"
+                      },
+                      "text": {
+                        "path": "description",
+                        "valueType": "richText"
+                      },
+                      "imageUrl": {
+                        "path": "previewImageUrl",
+                        "valueType": "url"
+                      },
+                      "hoverImageUrl": {
+                        "path": "hoverImageUrl",
+                        "valueType": "url"
+                      },
+                      "hoverVideoUrl": {
+                        "path": "hoverVideoUrl",
+                        "valueType": "url"
+                      },
+                      "imageAlt": {
+                        "path": "title",
+                        "valueType": "string"
+                      },
+                      "buttonUrl": {
+                        "path": "startUrl",
+                        "valueType": "url"
+                      }
+                    },
+                    "contentTranslations": {
+                      "en": {
+                        "buttonLabel": "Create a website with this template"
+                      },
+                      "ru": {
+                        "eyebrow": "Глобальное стартовое решение",
+                        "buttonLabel": "Создать сайт с этим шаблоном"
+                      }
+                    }
+                  }
+                ],
+                "buttonStyle": "default",
+                "panelImageNoPadding": true,
+                "linkPanel": false,
+                "panelHover": false
+              },
               {
                 "id": "templates-static-heading",
                 "kind": "heading",
@@ -1092,92 +1297,6 @@
                     "body": "Изучайте доступные стартовые решения с реальных сайтов WebPages. Каждый остаётся связанным со своим текущим публичным источником, пока вы его не выберете."
                   }
                 }
-              },
-              {
-                "id": "templates-global-grid",
-                "kind": "grid",
-                "title": "",
-                "gridSource": "global-starters",
-                "columns": 3,
-                "gridRows": 2,
-                "gridGap": "medium",
-                "gridContentPadding": "large",
-                "gridShowImage": true,
-                "gridShowEyebrow": true,
-                "gridShowMeta": true,
-                "gridShowText": true,
-                "gridShowButton": true,
-                "gridItemRenderer": "card",
-                "gridCardVariant": "default",
-                "gridCardSize": "large",
-                "gridCardHover": true,
-                "gridItems": [
-                  {
-                    "id": "global-starter-template",
-                    "eyebrow": "Գլոբալ մեկնարկային լուծում",
-                    "title": "Starter title",
-                    "meta": "Preview this template",
-                    "text": "Starter description",
-                    "imageAlt": "Starter title",
-                    "buttonLabel": "Ստեղծել կայք այս ձևանմուշով",
-                    "buttonUrl": "/templates",
-                    "buttonStyle": "link",
-                    "dynamicContext": {
-                      "provider": "webpages",
-                      "source": "global-starter",
-                      "mode": "collection",
-                      "query": {}
-                    },
-                    "dynamicBindings": {
-                      "eyebrow": {
-                        "path": "category",
-                        "valueType": "string"
-                      },
-                      "title": {
-                        "path": "title",
-                        "valueType": "string"
-                      },
-                      "meta": {
-                        "path": "meta",
-                        "valueType": "richText"
-                      },
-                      "text": {
-                        "path": "description",
-                        "valueType": "richText"
-                      },
-                      "imageUrl": {
-                        "path": "previewImageUrl",
-                        "valueType": "url"
-                      },
-                      "hoverImageUrl": {
-                        "path": "hoverImageUrl",
-                        "valueType": "url"
-                      },
-                      "hoverVideoUrl": {
-                        "path": "hoverVideoUrl",
-                        "valueType": "url"
-                      },
-                      "imageAlt": {
-                        "path": "title",
-                        "valueType": "string"
-                      },
-                      "buttonUrl": {
-                        "path": "startUrl",
-                        "valueType": "url"
-                      }
-                    },
-                    "contentTranslations": {
-                      "en": {
-                        "buttonLabel": "Create a website with this template"
-                      },
-                      "ru": {
-                        "eyebrow": "Глобальное стартовое решение",
-                        "buttonLabel": "Создать сайт с этим шаблоном"
-                      }
-                    }
-                  }
-                ],
-                "buttonStyle": "default"
               }
             ]
           }
@@ -1193,7 +1312,7 @@
         }
       }
     ],
-    "updatedAt": "2026-09-22T11:33:48.450Z"
+    "updatedAt": "2026-10-25T05:07:41.785Z"
   },
   "shop": {
     "version": 1,

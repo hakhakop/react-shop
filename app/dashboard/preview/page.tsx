@@ -1,3 +1,4 @@
+import AccessDenied from "@/components/saas/AccessDenied";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import BuilderDocumentRuntime from "@/components/builder/BuilderDocumentRuntime";
@@ -6,7 +7,7 @@ import StorefrontBuilderRenderer from "@/components/builder/StorefrontBuilderRen
 import WebPagesFontLoader from "@/components/builder/WebPagesFontLoader";
 import FooterShell from "@/components/FooterShell";
 import HeaderShell from "@/components/HeaderShell";
-import { getCurrentUser } from "@/lib/auth";
+import { getCurrentUser, isSaaSSuperAdmin } from "@/lib/auth";
 import { loginRedirectFor } from "@/lib/saasRoutes";
 import {
   getPublishedBuilderLayout,
@@ -52,6 +53,8 @@ export default async function RootPreviewPage({ searchParams }: RootPreviewPageP
       : "";
     redirect(loginRedirectFor(`/dashboard/preview${queryString}`));
   }
+
+  if (!isSaaSSuperAdmin(user)) return <AccessDenied />;
 
   const page = normalizeBuilderLayoutKey(requestedPage);
   if (page !== requestedPage && requestedPage !== "home") {

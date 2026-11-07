@@ -2024,6 +2024,78 @@ html.dark .site-header {
   outline: none;
 }
 
+.header-account-menu {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.header-account-menu > .header-account-pill {
+  font: inherit;
+  cursor: pointer;
+}
+
+.header-account-chevron {
+  flex: 0 0 auto;
+  opacity: 0.7;
+}
+
+.header-account-dropdown {
+  position: absolute;
+  z-index: 1200;
+  top: calc(100% + 8px);
+  right: 0;
+  display: grid;
+  width: max-content;
+  min-width: 210px;
+  max-width: min(280px, calc(100vw - 24px));
+  padding: 6px;
+  border: 1px solid var(--header-border, rgba(17, 24, 39, 0.12));
+  border-radius: 14px;
+  background: var(--surface-main, #fff);
+  color: var(--text-main, #111827);
+  box-shadow: 0 14px 38px rgba(17, 24, 39, 0.16);
+}
+
+.header-account-dropdown > a,
+.header-account-dropdown > button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 11px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.25;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.header-account-dropdown > a:hover,
+.header-account-dropdown > button:hover:not(:disabled),
+.header-account-dropdown > a:focus-visible,
+.header-account-dropdown > button:focus-visible {
+  outline: none;
+  background: var(--surface-muted, rgba(17, 24, 39, 0.07));
+}
+
+.header-account-dropdown > button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.header-account-dropdown-separator {
+  height: 1px;
+  margin: 5px 7px;
+  background: var(--header-border, rgba(17, 24, 39, 0.12));
+}
+
 .header-account-pill {
   min-height: 38px;
   max-width: 180px;

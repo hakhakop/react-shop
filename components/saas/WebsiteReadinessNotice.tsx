@@ -19,7 +19,7 @@ export default function WebsiteReadinessNotice({
             We’re setting everything up for <strong>{websiteName}</strong>. You’ll be able to start editing when your website is ready.
           </p>
         </div>
-        <Link className="saas-phase-one-secondary-action" href={publicSurface ? "/" : "/app/websites"}>
+        <Link className="saas-phase-one-secondary-action" href={publicSurface ? "/" : "/app"}>
           {publicSurface ? "Back to WebPages" : "Back to My Websites"}
         </Link>
       </section>

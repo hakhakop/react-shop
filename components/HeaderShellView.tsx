@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import Link from "next/link";
 
 import HeaderActions from "./HeaderActions";
@@ -28,6 +28,8 @@ import type { HeaderBuilderComposition, HeaderBuilderElement } from "@/lib/heade
 import { visualStyleClassName, visualStyleToCss } from "@/lib/builderVisualStyle";
 import { typographyProps } from "@/lib/builderTypography";
 import WebsiteLanguageSwitcher from "@/components/website/WebsiteLanguageSwitcher";
+import LanguageSwitcher from "@/components/i18n/LanguageSwitcher";
+import { PlatformHeaderSurfaceContext } from "@/components/PlatformHeaderSurfaceContext";
 import UikitButton from "@/components/builder/UikitButton";
 import UikitImage from "@/components/builder/UikitImage";
 import UikitSocial from "@/components/builder/UikitSocial";
@@ -154,6 +156,7 @@ type HeaderShellViewProps = {
   scopedPreviewGlobalStarterId?: string;
   scopedLinkMode?: "builder" | "preview" | "tenant-path";
   hideSaaSEntry?: boolean;
+  accountContext?: "platform" | "storefront";
   categoriesContent?: ReactNode;
   headerComposition: HeaderBuilderComposition;
   /** Mobile bar section authored inside the Mobile Header document. */
@@ -208,6 +211,7 @@ export default function HeaderShellView({
   scopedPreviewGlobalStarterId,
   scopedLinkMode,
   hideSaaSEntry = false,
+  accountContext = "storefront",
   categoriesContent,
   headerComposition: initialHeaderComposition,
   mobileHeaderComposition: initialMobileHeaderComposition,
@@ -229,6 +233,9 @@ export default function HeaderShellView({
   publicAnchorId,
   scrollState,
 }: HeaderShellViewProps) {
+  const platformHeaderSurface = useContext(PlatformHeaderSurfaceContext);
+  const useInterfaceLanguage =
+    platformHeaderSurface === "customer-management" || platformHeaderSurface === "admin";
   const [liveHeaderComposition, setLiveHeaderComposition] = useState<HeaderBuilderComposition | null>(null);
   const [liveMobileHeaderComposition, setLiveMobileHeaderComposition] = useState<HeaderBuilderComposition | null>(null);
   const [liveMobileDialogComposition, setLiveMobileDialogComposition] = useState<HeaderBuilderComposition | null>(null);
@@ -338,6 +345,25 @@ export default function HeaderShellView({
   const effectiveContentLanguageChange = onContentLanguageChange ?? (
     builderDraftPreview ? handleBuilderPreviewLanguageChange : undefined
   );
+  const renderLanguageElement = (element: HeaderBuilderElement, triggerStyle?: CSSProperties) =>
+    useInterfaceLanguage ? (
+      <LanguageSwitcher
+        label="Interface language"
+        className="website-language-switcher"
+        style={triggerStyle}
+        showHeaderIcon
+      />
+    ) : (
+      <WebsiteLanguageSwitcher
+        activeLanguage={liveContentLanguage}
+        enabledLanguages={enabledContentLanguages}
+        preferenceKey={languagePreferenceKey}
+        previewOnly={languageSwitcherPreviewOnly}
+        display={element.languageDisplay}
+        onLanguageChange={effectiveContentLanguageChange}
+        triggerStyle={triggerStyle}
+      />
+    );
   const rawShellSettings = liveShellSettings ?? shellSettings;
   const effectiveShellSettings = useMemo(() => {
     const localizeMenuItems = (items: ReactMenuItem[] = []) =>
@@ -409,6 +435,31 @@ export default function HeaderShellView({
   const activeDocumentElements = headerComposition.elements.filter(
     (element) => !element.rowId || activeRowIds.has(element.rowId),
   );
+  const hasMobileAccountElement = activeDocumentElements.some(
+    (element) => element.type === "utility" && element.utilityAction === "account",
+  );
+  const platformMobileAccountFallback = usesSeparateMobileDocument &&
+      accountContext === "platform" &&
+      !hasMobileAccountElement
+    // The desktop Account utility is Builder-managed. Reuse it in the mobile
+    // bar when a separate mobile document does not declare its own Account.
+    ? desktopHeaderComposition.elements.find(
+        (element) => element.type === "utility" && element.utilityAction === "account",
+      )
+    : undefined;
+  if (platformMobileAccountFallback) {
+    const fallbackRowId = headerComposition.rows?.[0]?.rowId;
+    const fallbackColumnId = headerComposition.columns
+      ?.filter((column) => column.rowId === fallbackRowId)
+      .at(-1)?.id;
+    activeDocumentElements.push({
+      ...platformMobileAccountFallback,
+      id: `${platformMobileAccountFallback.id}-mobile`,
+      rowId: fallbackRowId,
+      columnId: fallbackColumnId,
+      elementAlign: "right",
+    });
+  }
   const renderBuilderElement = renderBuilderElementProp ?? (builderInteractionIdentity
     ? (element: HeaderBuilderElement, content: ReactNode, flexItemStyle?: CSSProperties) => (
         <div style={{ display: "flex", alignItems: "center", height: "100%", ...flexItemStyle }} data-builder-object-type="block" data-builder-section-id={activeDocumentSectionId}
@@ -913,8 +964,8 @@ export default function HeaderShellView({
   };
   const getMobileDrawerContent = () => {
     if (activeHeaderVariant !== "mobile" || !mobileDialogComposition?.elements.length) return undefined;
-    const dialogSettings = activeDialogSettings ?? documentSettings;
     const dialogElements = mobileDialogComposition.elements;
+    const dialogSettings = activeDialogSettings ?? documentSettings;
     const dialogColumns = mobileDialogComposition.columns ?? [];
     const declaredRowIds = [
       ...(mobileDialogComposition.rows ?? []).map((row) => row.rowId),
@@ -937,20 +988,13 @@ export default function HeaderShellView({
       if (element.type === "utility" && element.utilityAction) {
         content = element.utilityAction === "search"
           ? <HeaderSearchControl layout={dialogSettings.searchLayout} stretch={dialogSettings.searchDropdownStretch} large={dialogSettings.searchDropdownLarge} iconPosition={dialogSettings.searchIconPosition} expandInput={dialogSettings.searchExpand} preventSubmit={dialogSettings.searchPreventSubmit} dropbarAnimation={dialogSettings.searchDropbarAnimation} removeHorizontalPadding={dialogSettings.searchDropbarRemoveHorizontalPadding} />
-          : <HeaderActions icons={[element.utilityAction as BuilderHeaderIconId]} iconVariant={(element.utilityVariant as BuilderHeaderIconVariant | undefined) ?? effectiveIconVariant} />;
+          : <HeaderActions icons={[element.utilityAction as BuilderHeaderIconId]} iconVariant={(element.utilityVariant as BuilderHeaderIconVariant | undefined) ?? effectiveIconVariant} accountContext={accountContext} />;
       }
       if (element.type === "categories") content = renderCategoriesMega(element);
       if (element.type === "language") {
-        content = (
-          <WebsiteLanguageSwitcher
-            activeLanguage={liveContentLanguage}
-            enabledLanguages={enabledContentLanguages}
-            preferenceKey={languagePreferenceKey}
-            previewOnly={languageSwitcherPreviewOnly}
-            display={element.languageDisplay}
-            onLanguageChange={effectiveContentLanguageChange}
-            triggerStyle={typographyProps(element.typography, "button").style}
-          />
+        content = renderLanguageElement(
+          element,
+          typographyProps(element.typography, "button").style,
         );
       }
       if (!content) return null;
@@ -1203,6 +1247,7 @@ export default function HeaderShellView({
         <HeaderActions
           icons={[element.utilityAction as BuilderHeaderIconId]}
           iconVariant={(element.utilityVariant as BuilderHeaderIconVariant | undefined) ?? effectiveIconVariant}
+          accountContext={accountContext}
         />
       );
     }
@@ -1221,17 +1266,7 @@ export default function HeaderShellView({
         ...(element.buttonPaddingX ? { paddingLeft: element.buttonPaddingX, paddingRight: element.buttonPaddingX } : {}),
         ...typographyProps(element.typography, "button").style,
       };
-      content = (
-        <WebsiteLanguageSwitcher
-          activeLanguage={liveContentLanguage}
-          enabledLanguages={enabledContentLanguages}
-          preferenceKey={languagePreferenceKey}
-          previewOnly={languageSwitcherPreviewOnly}
-          display={element.languageDisplay}
-          onLanguageChange={effectiveContentLanguageChange}
-          triggerStyle={triggerStyle}
-        />
-      );
+      content = renderLanguageElement(element, triggerStyle);
     }
     const alignment = element.type === "logo" ? element.imageAlignment : element.elementAlign;
     const elementStyle: CSSProperties = {

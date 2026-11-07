@@ -3642,3 +3642,75 @@
   .saas-website-primary-actions { grid-template-columns: 1fr; }
   .saas-website-control-facts > div { min-height: 0; }
 }
+
+/* Customer management lives beneath the canonical Builder-managed platform header. */
+.saas-shell.saas-customer-shell {
+  display: block;
+  min-height: calc(100svh - 100px);
+  background: var(--page-bg, #f8fafc);
+}
+.saas-customer-shell > .saas-shell-main {
+  width: min(100%, 1440px);
+  margin-inline: auto;
+  padding: clamp(20px, 4vw, 48px);
+}
+
+/* Admin pages keep their SaaS providers while using the shared platform header. */
+.saas-shell.saas-admin-shell {
+  display: block;
+  min-height: calc(100svh - 100px);
+  background: var(--page-bg, #f8fafc);
+}
+.saas-admin-shell > .saas-shell-main {
+  width: min(100%, 1440px);
+  margin-inline: auto;
+  padding: clamp(20px, 4vw, 48px);
+  gap: 20px;
+}
+.saas-admin-context-header {
+  align-items: center;
+}
+.saas-admin-context-header h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+.saas-admin-context-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--border-soft, rgba(148, 163, 184, 0.32));
+  border-radius: 18px;
+  background: var(--saas-panel-soft-bg, rgba(255, 255, 255, 0.72));
+}
+.saas-admin-context-nav a {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  color: var(--text-main, #111827);
+  font-size: 13px;
+  font-weight: 800;
+  padding: 0 15px;
+  text-decoration: none;
+}
+.saas-admin-context-nav a:hover,
+.saas-admin-context-nav a[aria-current="page"] {
+  background: var(--saas-hover-bg, rgba(148, 163, 184, 0.12));
+}
+@media (max-width: 760px) {
+  .saas-admin-context-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .saas-admin-context-nav {
+    gap: 6px;
+    padding: 8px;
+  }
+  .saas-admin-context-nav a {
+    min-height: 38px;
+    padding-inline: 12px;
+  }
+}

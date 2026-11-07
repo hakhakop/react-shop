@@ -3,6 +3,7 @@
 import { createContext, useContext, useMemo, type ReactNode } from "react";
 import {
   DYNAMIC_CONTENT_SOURCE_CAPABILITIES,
+  dynamicContentCapabilitiesForScope,
   mergeDiscoveredDynamicContentCapabilities,
   type DynamicContentSourceCapability,
 } from "@/lib/dynamicContentCapabilities";
@@ -13,14 +14,19 @@ const DynamicContentCapabilitiesContext = createContext<readonly DynamicContentS
 
 export function DynamicContentCapabilitiesProvider({
   discovered,
+  scope = "website",
   children,
 }: {
   discovered: readonly DynamicContentSourceCapability[];
+  scope?: "platform" | "website";
   children: ReactNode;
 }) {
   const capabilities = useMemo(
-    () => mergeDiscoveredDynamicContentCapabilities(DYNAMIC_CONTENT_SOURCE_CAPABILITIES, discovered),
-    [discovered],
+    () => dynamicContentCapabilitiesForScope(
+      mergeDiscoveredDynamicContentCapabilities(DYNAMIC_CONTENT_SOURCE_CAPABILITIES, discovered),
+      scope,
+    ),
+    [discovered, scope],
   );
   return (
     <DynamicContentCapabilitiesContext.Provider value={capabilities}>

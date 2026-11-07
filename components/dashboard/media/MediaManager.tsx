@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import {
   type KeyboardEvent,
+  useCallback,
   useEffect,
   useMemo,
   useRef,
@@ -90,6 +91,28 @@ function isImage(item: WordPressMediaItem) {
   return item.mimeType?.startsWith("image/");
 }
 
+function imageSourcesFromClipboard(markup: string) {
+  const document = new DOMParser().parseFromString(markup, "text/html");
+  const sources = Array.from(document.querySelectorAll("img[src], image[href], imagedata[src]"))
+    .map((image) => image.getAttribute("src") || image.getAttribute("href") || "");
+  for (const sourceSet of Array.from(document.querySelectorAll("img[srcset], source[srcset]"))) {
+    sources.push(...(sourceSet.getAttribute("srcset") ?? "")
+      .split(",")
+      .map((candidate) => candidate.trim().split(/\s+/)[0] ?? ""));
+  }
+  return sources.filter(Boolean);
+}
+
+function isClipboardImageUrl(value: string) {
+  if (/^data:image\//i.test(value)) return true;
+  try {
+    const url = new URL(value);
+    return ["http:", "https:"].includes(url.protocol);
+  } catch {
+    return false;
+  }
+}
+
 export default function MediaManager({
   open,
   title,
@@ -124,9 +147,11 @@ export default function MediaManager({
   } = useMediaLibrary({ open, websiteId });
   const [selectedIds, setSelectedIds] = useState<Set<number>>(new Set());
   const [dragging, setDragging] = useState(false);
+  const [pasteError, setPasteError] = useState("");
   const [sizeMode, setSizeMode] = useState<MediaManagerSize>("comfortable");
   const [gridDensity, setGridDensity] = useState<MediaGridDensity>("medium");
   const gridRef = useRef<HTMLDivElement>(null);
+  const pasteTargetRef = useRef<HTMLDivElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const replaceInputRef = useRef<HTMLInputElement>(null);
 
@@ -183,33 +208,125 @@ export default function MediaManager({
     }
   };
 
+  const uploadPastedImage = useCallback(async (blob: Blob) => {
+    const extension = blob.type.split("/")[1]?.split(";")[0] || "png";
+    const file = new File([blob], `pasted-image.${extension}`, {
+      type: blob.type || "image/png",
+    });
+    setPasteError("");
+    const media = await uploadFile(file);
+    if (media) setSelectedIds(new Set([media.id]));
+  }, [uploadFile]);
+
+  const uploadClipboardImageSources = useCallback(async (sources: string[]) => {
+    for (const source of sources) {
+      try {
+        const response = await fetch(source);
+        if (!response.ok) continue;
+        const image = await response.blob();
+        if (!image.type.toLowerCase().startsWith("image/")) continue;
+        await uploadPastedImage(image);
+        return true;
+      } catch {
+        // Remote clipboard images may disallow cross-origin reads.
+      }
+    }
+    return false;
+  }, [uploadPastedImage]);
+
+  const uploadPastedMarkup = useCallback(async (html: string, plainText = "") => {
+    const sources = imageSourcesFromClipboard(html);
+    const textUrl = plainText.trim();
+    if (textUrl && isClipboardImageUrl(textUrl)) sources.push(textUrl);
+    return uploadClipboardImageSources(sources);
+  }, [uploadClipboardImageSources]);
+
+  const pasteImageFromClipboard = async () => {
+    setPasteError("");
+    if (!navigator.clipboard?.read) {
+      setPasteError("Clipboard image access is unavailable. Try Ctrl+V or Command+V instead.");
+      pasteTargetRef.current?.focus();
+      return;
+    }
+
+    try {
+      const clipboardItems = await navigator.clipboard.read();
+      for (const clipboardItem of clipboardItems) {
+        const imageType = clipboardItem.types.find((type) => type.toLowerCase().startsWith("image/"));
+        if (!imageType) continue;
+        const image = await clipboardItem.getType(imageType);
+        await uploadPastedImage(image);
+        return;
+      }
+      for (const clipboardItem of clipboardItems) {
+        const htmlType = clipboardItem.types.find((type) => type.toLowerCase() === "text/html");
+        const textType = clipboardItem.types.find((type) => type.toLowerCase() === "text/plain");
+        const html = htmlType ? await (await clipboardItem.getType(htmlType)).text() : "";
+        const plainText = textType ? await (await clipboardItem.getType(textType)).text() : "";
+        if (await uploadPastedMarkup(html, plainText)) return;
+      }
+      const plainText = await navigator.clipboard.readText().catch(() => "");
+      if (isClipboardImageUrl(plainText.trim()) && await uploadClipboardImageSources([plainText.trim()])) return;
+      const formats = Array.from(new Set(clipboardItems.flatMap((item) => item.types))).join(", ") || "no readable formats";
+      setPasteError(`The browser provided ${formats}, without image data. Try Ctrl+V or Command+V in the library instead.`);
+      pasteTargetRef.current?.focus();
+    } catch {
+      setPasteError("Could not read the clipboard. Try Ctrl+V or Command+V instead.");
+      pasteTargetRef.current?.focus();
+    }
+  };
+
   useEffect(() => {
     if (!open) return;
 
     const onPaste = (event: ClipboardEvent) => {
-      const items = event.clipboardData?.items;
-      if (!items) return;
+      const clipboardData = event.clipboardData;
+      if (!clipboardData) return;
+      const items = clipboardData.items;
 
       for (let index = 0; index < items.length; index += 1) {
         const item = items[index];
-        if (!item.type.startsWith("image/")) continue;
         const blob = item.getAsFile();
         if (!blob) continue;
-        const extension = blob.type.split("/")[1] || "png";
-        const file = new File([blob], `pasted-image.${extension}`, {
-          type: blob.type,
-        });
+        if (!blob.type.toLowerCase().startsWith("image/")) continue;
         event.preventDefault();
-        void uploadFile(file).then((media) => {
-          if (media) setSelectedIds(new Set([media.id]));
+        void uploadPastedImage(blob);
+        return;
+      }
+
+      const clipboardFile = Array.from(clipboardData.files)
+        .find((file) => file.type.toLowerCase().startsWith("image/"));
+      if (clipboardFile) {
+        event.preventDefault();
+        void uploadPastedImage(clipboardFile);
+        return;
+      }
+
+      const html = clipboardData.getData("text/html") ?? "";
+      const plainText = clipboardData.getData("text/plain") ?? "";
+      if (
+        imageSourcesFromClipboard(html).length > 0 ||
+        (event.target === pasteTargetRef.current && isClipboardImageUrl(plainText.trim()))
+      ) {
+        event.preventDefault();
+        void uploadPastedMarkup(html, plainText).then((uploaded) => {
+          if (!uploaded) {
+            setPasteError("The copied image could not be read. Try the Paste image button or upload the file.");
+          }
         });
         return;
+      }
+
+      if (event.target === pasteTargetRef.current) {
+        event.preventDefault();
+        const formats = Array.from(clipboardData.types).join(", ") || "no readable formats";
+        setPasteError(`The browser provided ${formats}, without image data. Try Paste image or upload the file.`);
       }
     };
 
     document.addEventListener("paste", onPaste);
     return () => document.removeEventListener("paste", onPaste);
-  }, [open, uploadFile]);
+  }, [open, uploadPastedImage, uploadPastedMarkup]);
 
   const handleFiles = async (files: FileList | File[]) => {
     const file = files[0];
@@ -291,6 +408,15 @@ export default function MediaManager({
               onClick={() => fileInputRef.current?.click()}
             >
               <Upload size={15} /> Upload
+            </button>
+            <button
+              type="button"
+              className="builder-secondary-button"
+              onClick={() => void pasteImageFromClipboard()}
+              disabled={uploading}
+              title="Paste an image copied to your clipboard"
+            >
+              <Clipboard size={15} /> Paste image
             </button>
             <button
               type="button"
@@ -427,10 +553,18 @@ export default function MediaManager({
               void handleFiles(event.dataTransfer.files);
             }}
           >
-            <div className="builder-media-drop-hint">
+            <div
+              ref={pasteTargetRef}
+              className="builder-media-drop-hint"
+              contentEditable
+              suppressContentEditableWarning
+              role="textbox"
+              aria-label="Paste image from clipboard"
+            >
               <Clipboard size={16} />
-              Drop files here, upload with the button, or paste an image.
+              Drop files here, upload, or paste an image with Ctrl+V / Command+V.
             </div>
+            {pasteError && <div className="builder-media-error" role="status">{pasteError}</div>}
             <div
               ref={gridRef}
               className={`builder-media-manager-grid is-${gridDensity}`}

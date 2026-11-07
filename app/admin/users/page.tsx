@@ -48,7 +48,7 @@ export default async function AdminUsersPage() {
               <span>{item.name}</span>
               <span>{item.email}</span>
               <span>{item.role}</span>
-              <span>{item.subscription?.packageName ?? "Not selected"}</span>
+              <span>{item.subscription?.packageName ? `Legacy package request: ${item.subscription.packageName}` : "No legacy package request"}</span>
               <span>{websiteCounts.get(item.id) ?? 0}</span>
               <span className="saas-row-actions">
                 <Link href={`/admin/users/${item.id}`}>View Customer</Link>

@@ -65,6 +65,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { GridCardsClient } from "@/components/builder/GridCardsClient";
 import UikitStylableSvg from "@/components/builder/UikitStylableSvg";
 import BuilderBackgroundVideo from "@/components/builder/BuilderBackgroundVideo";
@@ -8918,7 +8919,7 @@ export default function DashboardBuilder({
       const formData = new FormData();
       formData.append("file", file);
 
-      const response = await fetch("/api/builder-uploads", {
+      const response = await fetch(builderApiUrl("/api/builder-uploads"), {
         method: "POST",
         body: formData,
       });
@@ -8962,7 +8963,7 @@ export default function DashboardBuilder({
       const formData = new FormData();
       formData.append("file", file);
 
-      const response = await fetch("/api/builder-uploads", {
+      const response = await fetch(builderApiUrl("/api/builder-uploads"), {
         method: "POST",
         body: formData,
       });
@@ -12297,7 +12298,10 @@ export default function DashboardBuilder({
   };
 
   const inspectorPanel = (
-    <DynamicContentCapabilitiesProvider discovered={discoveredDynamicContentCapabilities}>
+    <DynamicContentCapabilitiesProvider
+      discovered={discoveredDynamicContentCapabilities}
+      scope={isWebsiteScopedBuilder ? "website" : "platform"}
+    >
       <DashboardInspector
       hasSections={builderState.sections.length > 0}
       builderJson={builderJson}
@@ -13878,6 +13882,10 @@ export default function DashboardBuilder({
             ) : null}
           </div>
           <div className="builder-document-actions" aria-label="Document actions">
+            <Link className="builder-canvas-control builder-my-websites-exit" href="/app">
+              <ArrowLeft size={14} />
+              My Websites
+            </Link>
             {builderEditorContext?.content.mode === "preview" && builderEditorContext.capabilities.canChangePreview ? (
               <label className="builder-template-preview-select">
                 <span>Preview {builderEditorContext.content.family ? ({ product: "Product", post: "Post", "product-category": "Product Category", "post-category": "Post Category" } as const)[builderEditorContext.content.family] : "Content"}</span>
@@ -14479,6 +14487,7 @@ export default function DashboardBuilder({
                     scopedPreviewPage={headerContextState.page}
                     scopedPreviewPages={scopedPreviewPages}
                     scopedLinkMode="builder"
+                    accountContext={isWebsiteScopedBuilder ? "storefront" : "platform"}
                     categoriesContent={builderHeaderCategoriesContent}
                     headerComposition={desktopHeaderComposition}
                     mobileHeaderComposition={mobileHeaderComposition}
@@ -14735,6 +14744,7 @@ export default function DashboardBuilder({
                     scopedPreviewPage={builderState.page}
                     scopedPreviewPages={scopedPreviewPages}
                     scopedLinkMode="builder"
+                    accountContext={isWebsiteScopedBuilder ? "storefront" : "platform"}
                     categoriesContent={builderHeaderCategoriesContent}
                     headerComposition={desktopHeaderComposition}
                     mobileHeaderComposition={mobileHeaderComposition}

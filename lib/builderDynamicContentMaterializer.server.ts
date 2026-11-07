@@ -11,6 +11,7 @@ import {
   resolveDynamicContentContexts,
   type DynamicContentProviderInput,
 } from "@/lib/dynamicContentProviders.server";
+import { DYNAMIC_CONTENT_SOURCE_CAPABILITIES } from "@/lib/dynamicContentCapabilities";
 import type { SaaSWebsite } from "@/lib/websites";
 
 type GridItem = NonNullable<BuilderLayoutBlock["gridItems"]>[number];
@@ -565,22 +566,26 @@ async function materializeGridBlock(
 ): Promise<BuilderLayoutBlock> {
   if (block.kind !== "grid") return block;
 
-  if (block.gridSource === "global-starters") {
+  const gridSourceCapability = DYNAMIC_CONTENT_SOURCE_CAPABILITIES.find(
+    (capability) => capability.gridSource === block.gridSource,
+  );
+  if (gridSourceCapability?.provider && gridSourceCapability.source && gridSourceCapability.mode === "collection") {
     const templateItem = block.gridItems?.[0];
     if (!templateItem?.id?.trim()) {
       diagnostics.push({
         status: "fallback",
         ...location,
-        message: "Global Starter Grid content requires one authored template item with a stable ID.",
+        message: `${gridSourceCapability.label} Grid content requires one authored template item with a stable ID.`,
       });
       return block;
     }
     try {
       const authoredDescriptor = resolveInheritedDescriptor(templateItem.dynamicContext, inheritedContext);
       const descriptor = authoredDescriptor ?? {
-        provider: "webpages",
-        source: "global-starter",
-        mode: "collection" as const,
+        provider: gridSourceCapability.provider,
+        source: gridSourceCapability.source,
+        mode: gridSourceCapability.mode,
+        ...(gridSourceCapability.defaultQuery ? { query: gridSourceCapability.defaultQuery } : {}),
       };
       const quantity = typeof block.gridLimit === "number" && block.gridLimit > 0
         ? Math.round(block.gridLimit)

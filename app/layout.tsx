@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { headers } from "next/headers";
+import { cookies, headers } from "next/headers";
 import "./globals.css";
 // Force HMR reload for category layout alignment styling modifications
 
@@ -28,9 +28,13 @@ import {
   getWebsiteByDomainHost,
   getWebsiteByIdOrSlug,
   getWebsiteRouteSegment,
+  readWebsites,
 } from "../lib/websites";
 import { builderGlobalVisibilityClassName } from "../lib/builderVisualStyle";
+import { classifyRouteSurface } from "../lib/routeSurface";
 import StorefrontNavigationLoading from "../components/StorefrontNavigationLoading";
+import SaaSI18nProvider from "../components/i18n/SaaSI18nProvider";
+import { getCurrentUser } from "../lib/auth";
 
 export const metadata: Metadata = {
   title: "Webpages Store",
@@ -53,27 +57,28 @@ export default async function RootLayout({
   const scopedWebsiteId = pathname.match(
     /^\/app\/websites\/([^/]+)\/(?:builder|preview)(?:\/|$)/,
   )?.[1];
-  const [domainWebsite, pathTenantCandidate, scopedWebsiteCandidate] = await Promise.all([
+  const [domainWebsite, pathTenantCandidate, scopedWebsiteCandidate, routingWebsites] = await Promise.all([
     getWebsiteByDomainHost(host),
     pathTenantSlug && !isWorkspacePath ? getWebsiteByIdOrSlug(pathTenantSlug) : null,
     scopedWebsiteId ? getWebsiteByIdOrSlug(scopedWebsiteId) : null,
+    readWebsites(),
   ]);
   const pathTenantWebsite =
     pathTenantCandidate?.slug === pathTenantSlug ? pathTenantCandidate : null;
   const scopedWebsite = scopedWebsiteCandidate;
-  const isDashboardWorkspaceRequest =
-    pathname.startsWith("/dashboard") ||
-    pathname.startsWith("/app") ||
-    pathname.startsWith("/admin") ||
-    pathname.startsWith("/login") ||
-    pathname.startsWith("/register");
+  // Public routing metadata keeps retained client layouts isolated on tenant navigation.
+  const tenantSlugs = routingWebsites.map((website) => website.slug);
+  const surface = classifyRouteSurface(pathname, {
+    tenantStorefront: Boolean(domainWebsite || pathTenantWebsite),
+  });
+  const isWorkspaceRequest = !["platform-public", "tenant-storefront"].includes(surface);
   // A tenant request owns the entire Global Styles surface. Do not load the
   // root ACF/theme settings as a fallback: incomplete tenant shell settings
   // must resolve through canonical WebPages/UIkit defaults instead.
   const styleWebsite = domainWebsite ?? pathTenantWebsite ?? scopedWebsite;
   const styleScope = styleWebsite ? { websiteId: styleWebsite.id } : {};
   const [themeSettingsRaw, shellSettings] = await Promise.all([
-    styleWebsite || isDashboardWorkspaceRequest
+    styleWebsite || (isWorkspaceRequest && surface !== "customer-management")
       ? Promise.resolve<Record<string, any>>({})
       : getThemeSettings(),
     getBuilderShellSettings(styleScope),
@@ -83,9 +88,8 @@ export default async function RootLayout({
   // is still a storefront surface and must retain the frontend Builder bar.
   // Keep the SaaS workspace chrome hidden while allowing FrontendAdminBar to
   // resolve the scoped tenant from its preview path.
-  const isTenantPreviewRequest = /^\/app\/websites\/[^/]+\/preview(?:\/|$)/.test(
-    pathname,
-  );
+  const isTenantPreviewRequest = surface === "preview";
+  const platformUser = await getCurrentUser(await cookies());
 
   // All ACF options from WordPress (via webpagesThemeSettingsRaw)
   const settings = (themeSettingsRaw || {}) as Record<string, any>;
@@ -383,16 +387,23 @@ ${explicitWordPressProductVars}
                 <SearchProvider>
                   <ProductCategoryFilterProvider>
                    <RecentlyViewedProvider>
-                  {!isDomainWebsiteRequest && !isDashboardWorkspaceRequest && (
-                    <RootHeaderVisibility initialPathname={pathname}>
-                      <HeaderShell layoutOverride={shellSettings.headerLayout} />
-                    </RootHeaderVisibility>
-                  )}
-
-                  <main className="site-main" suppressHydrationWarning>{children}</main>
+                  {/* Root layouts are retained across navigation; the header can
+                      switch to interface language after entering /app or /admin. */}
+                    <SaaSI18nProvider
+                      key={platformUser?.id ?? "anonymous"}
+                      userLocale={platformUser?.language}
+                      persistForUser={Boolean(platformUser)}
+                    >
+                      {!isDomainWebsiteRequest && (
+                        <RootHeaderVisibility initialPathname={pathname} tenantSlugs={tenantSlugs}>
+                          <HeaderShell layoutOverride={shellSettings.headerLayout} />
+                        </RootHeaderVisibility>
+                      )}
+                      <main className="site-main" suppressHydrationWarning>{children}</main>
+                    </SaaSI18nProvider>
                   <StorefrontNavigationLoading />
 
-                  {(!isDashboardWorkspaceRequest || isTenantPreviewRequest) && (
+                  {(!isWorkspaceRequest || isTenantPreviewRequest) && (
                     <>
                       <FrontendAdminBar
                         domainWebsite={
@@ -408,8 +419,8 @@ ${explicitWordPressProductVars}
                     </>
                   )}
 
-                  {!isDomainWebsiteRequest && !isDashboardWorkspaceRequest && (
-                    <RootFooterVisibility initialPathname={pathname}>
+                  {!isDomainWebsiteRequest && (
+                    <RootFooterVisibility initialPathname={pathname} tenantSlugs={tenantSlugs}>
                       <FooterShell />
                     </RootFooterVisibility>
                   )}

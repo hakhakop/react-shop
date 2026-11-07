@@ -14,11 +14,13 @@ import type { HeaderIconId } from "../lib/themeSettings";
 type HeaderActionsProps = {
   icons?: HeaderIconId[];
   iconVariant?: "muted" | "ghost" | "solid" | "icon";
+  accountContext?: "platform" | "storefront";
 };
 
 export default function HeaderActions({
   icons,
   iconVariant = "muted",
+  accountContext = "storefront",
 }: HeaderActionsProps) {
   const { totalCount: wishlistCount } = useWishlist();
   const { totalCount: cartCount, openMiniCart } = useCart();
@@ -85,7 +87,7 @@ export default function HeaderActions({
                 whileTap={{ scale: 0.95 }}
                 transition={{ type: "spring", stiffness: 260, damping: 18 }}
               >
-                <HeaderAccountButton />
+                <HeaderAccountButton context={accountContext} />
               </motion.div>
             );
 

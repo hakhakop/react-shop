@@ -1,8 +1,9 @@
+import AccessDenied from "@/components/saas/AccessDenied";
 import { Suspense } from "react";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import DashboardBuilder from "@/components/dashboard/DashboardBuilder";
-import { getCurrentUser } from "@/lib/auth";
+import { getCurrentUser, isSaaSSuperAdmin } from "@/lib/auth";
 import { loginRedirectFor } from "@/lib/saasRoutes";
 import SaaSI18nProvider from "@/components/i18n/SaaSI18nProvider";
 import { getWordPressBaseUrl } from "@/lib/wordpressUrl";
@@ -50,6 +51,8 @@ export default async function DashboardPage({ searchParams }: DashboardPageProps
   if (!user) {
     redirect(loginRedirectFor(dashboardPathWithSearch(resolvedSearchParams)));
   }
+
+  if (!isSaaSSuperAdmin(user)) return <AccessDenied />;
 
   const requestedTargetValue =
     resolvedSearchParams?.page ?? resolvedSearchParams?.template ?? "home";

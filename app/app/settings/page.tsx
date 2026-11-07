@@ -93,23 +93,23 @@ export default async function AppSettingsPage({
       <section className="saas-panel">
         <div className="saas-panel-heading">
           <div>
-            <h2><T k="settings.subscription" /></h2>
-            <p>Package switching is not available in onboarding v1.</p>
+            <h2>Legacy package request</h2>
+            <p>This package request is retained from the earlier account-level flow.</p>
           </div>
         </div>
         <div className="saas-dashboard-grid">
           <article className="saas-dashboard-card">
-            <span><T k="settings.package" /></span>
+            <span>Legacy package request</span>
             <strong>{subscription?.packageName ?? <T k="common.notSelected" />}</strong>
-            <p>{subscription?.packageType ?? "Contact support to choose a package."}</p>
+            <p>{subscription?.packageType ?? "No legacy package request is stored."}</p>
           </article>
           <article className="saas-dashboard-card">
             <span><T k="settings.pricePeriod" /></span>
-            <strong>{subscription?.priceText ?? "Contact support"}</strong>
+            <strong>{subscription?.priceText ?? "No price text stored"}</strong>
             <p>
               {subscription
                 ? `Requested ${new Date(subscription.requestedAt).toLocaleDateString()}`
-                : "A support teammate can attach a package manually."}
+                : "No legacy request date is stored."}
             </p>
           </article>
         </div>

@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { getCurrentUser, isSaaSAdmin } from "@/lib/auth";
+import { getCurrentUser, isSaaSAdmin, isSaaSSuperAdmin } from "@/lib/auth";
 import {
   canAccessWebsiteBuilder,
   getWebsiteByIdOrSlug,
@@ -14,13 +14,25 @@ export async function getAuthorizedWebsiteBuilderScope(request: NextRequest) {
     websiteId,
     fullUrl: request.nextUrl.toString(),
   });
-  if (!websiteId) return { scope: {} };
-
   const user = await getCurrentUser(request.cookies);
   if (!user) {
     return {
       error: NextResponse.json({ error: "Authentication required." }, { status: 401 }),
     };
+  }
+
+  // Empty scope owns the public platform website, not a customer website.
+  // Public rendering reads published data directly; these APIs are editor-only.
+  if (!websiteId) {
+    if (!isSaaSSuperAdmin(user)) {
+      return {
+        error: NextResponse.json(
+          { error: "Super admin access is required for the Root Builder." },
+          { status: 403 },
+        ),
+      };
+    }
+    return { scope: {} as { websiteId?: string }, user };
   }
 
   const website = await getWebsiteByIdOrSlug(websiteId);

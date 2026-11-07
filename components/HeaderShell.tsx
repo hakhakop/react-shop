@@ -299,6 +299,7 @@ export default async function HeaderShell({
       scopedPreviewGlobalStarterId={scopedPreviewGlobalStarterId}
       scopedLinkMode={scopedLinkMode}
       hideSaaSEntry={hideSaaSEntry}
+      accountContext={!website && !scopedPreviewWebsiteId ? "platform" : "storefront"}
       categoriesContent={categoryElement ? (
         <CategoryMegaMenu
           website={website}

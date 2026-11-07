@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getCurrentUser, isSaaSAdmin, updateUserSubscription } from "@/lib/auth";
+import { getCurrentUser, isSaaSAdmin } from "@/lib/auth";
 import { findSubscriptionPackageById } from "@/lib/subscriptions";
 import {
   activateWebsite,
@@ -30,8 +30,7 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
     const domainResult = await addWebsiteDomain({ websiteId: website.id, domain: requestedDomain });
     if ("error" in domainResult) return NextResponse.json({ error: domainResult.error }, { status: 400 });
   }
-  await updateUserSubscription(user.id, { packageId: selectedPackage.id, packageName: selectedPackage.name, packageType: selectedPackage.type, priceText: selectedPackage.priceText, requestedAt: new Date().toISOString() });
-  await activateWebsite({
+  const activation = await activateWebsite({
     websiteId: website.id,
     plan: {
       packageId: selectedPackage.id,
@@ -40,5 +39,8 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
       priceText: selectedPackage.priceText,
     },
   });
+  if ("error" in activation) {
+    return NextResponse.json({ error: activation.error }, { status: 400 });
+  }
   return NextResponse.json({ ok: true, domain: requestedDomain });
 }

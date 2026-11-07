@@ -1,8 +1,9 @@
 import { isSaaSAdmin, type PublicSaaSUser } from "@/lib/authRoles";
 import { getRuntimeDataDir } from "@/lib/runtimeDataDir";
 import { type CmsConnection } from "@/lib/cmsConnection";
-import { isStarterWebsiteId } from "@/lib/starterWebsites";
-import { isGlobalStarterId, hasEnabledGlobalStarterSource } from "@/lib/globalStarters";
+import { backupDataFile } from "@/lib/dataBackup";
+import { getStarterWebsite, isStarterWebsiteId } from "@/lib/starterWebsites";
+import { isGlobalStarterId, hasEnabledGlobalStarterSource, resolveEnabledGlobalStarter } from "@/lib/globalStarters";
 
 export type WebsiteStatus =
   | "preparing"
@@ -508,7 +509,6 @@ async function writeWebsites(websites: SaaSWebsite[]) {
   const { mkdir, writeFile } = await import("node:fs/promises");
   const path = await import("node:path");
   const websitesFile = await WEBSITES_FILE();
-  const { backupDataFile } = await import("@/lib/dataBackup");
   await backupDataFile(websitesFile, "websites");
   const cleanWebsites = websites.map((w) => {
     const copy = { ...w };
@@ -612,6 +612,19 @@ export async function createWebsite(input: {
     return { error: "This slug is already used by another website." };
   }
 
+  const globalStarter = input.starterId && isGlobalStarterId(input.starterId)
+    ? await resolveEnabledGlobalStarter(input.starterId)
+    : null;
+  if (input.starterId && isGlobalStarterId(input.starterId) && !globalStarter) {
+    return { error: "The selected Global Starter is no longer available." };
+  }
+  const staticStarter = input.starterId && isStarterWebsiteId(input.starterId)
+    ? getStarterWebsite(input.starterId)
+    : null;
+  const websiteType = input.starterId === "blank"
+    ? normalizeWebsiteType(input.type)
+    : globalStarter?.sourceWebsite.type ?? staticStarter?.websiteType ?? normalizeWebsiteType(input.type);
+
   const now = new Date().toISOString();
   const websiteId =
     typeof globalThis.crypto?.randomUUID === "function"
@@ -622,12 +635,15 @@ export async function createWebsite(input: {
     ownerId: input.ownerId,
     name: normalizeName(input.name),
     slug,
-    type: normalizeWebsiteType(input.type),
+    type: websiteType,
     domain: null,
     primaryDomain: null,
     domains: [],
     description: normalizeDescription(input.description),
-    websiteCategory: normalizeOption(input.websiteCategory, "Business"),
+    websiteCategory: normalizeOption(
+      input.websiteCategory,
+      websiteType === "e-commerce" ? "Online Store" : "Business",
+    ),
     companyName: normalizeOption(input.companyName, ""),
     personName: normalizeOption(input.personName, ""),
     logoUrl: normalizeLongText(input.logoUrl, 240),
@@ -646,11 +662,7 @@ export async function createWebsite(input: {
 
   try {
     if (input.starterId && isGlobalStarterId(input.starterId)) {
-      const { resolveEnabledGlobalStarter } = await import("@/lib/globalStarters");
-      const globalStarter = await resolveEnabledGlobalStarter(input.starterId);
-      if (!globalStarter) {
-        throw new Error("The selected Global Starter is no longer available.");
-      }
+      if (!globalStarter) throw new Error("The selected Global Starter is no longer available.");
       const { cloneWebsiteBuilderData } = await import("@/lib/websiteBuilderData");
       await cloneWebsiteBuilderData({
         sourceWebsiteId: globalStarter.sourceWebsite.id,

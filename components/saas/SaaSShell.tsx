@@ -1,10 +1,14 @@
+import { headers } from "next/headers";
+import { classifyRouteSurface } from "@/lib/routeSurface";
 import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import LogoutButton from "@/components/auth/LogoutButton";
 import ThemeToggle from "@/components/ThemeToggle";
 import LanguageSwitcher from "@/components/i18n/LanguageSwitcher";
 import SaaSI18nProvider from "@/components/i18n/SaaSI18nProvider";
 import { T } from "@/components/i18n/LanguageProvider";
 import { isSaaSAdmin, isSaaSSuperAdmin, type PublicSaaSUser } from "@/lib/authRoles";
+import { getAdminNavigation } from "@/lib/adminNavigation";
 
 type SaaSShellProps = {
   user: PublicSaaSUser;
@@ -21,14 +25,69 @@ const appLinks = [
   { href: "/app/settings", label: <T k="common.settings" /> },
 ];
 
-export default function SaaSShell({
+export default async function SaaSShell({
   user,
   title,
-  eyebrow = <T k="dashboard.workspace" />,
+  eyebrow,
   actionHref = "/app/websites",
   actionLabel = <T k="websites.title" />,
   children,
 }: SaaSShellProps) {
+  const pathname = (await headers()).get("x-current-path") ?? "/";
+  if (classifyRouteSurface(pathname) === "customer-management") {
+    return (
+      <section className="saas-shell saas-customer-shell" data-route-surface="customer-management">
+        <div className="saas-shell-main">
+          <header className="saas-shell-header">
+            <div>
+              {eyebrow && <span>{eyebrow}</span>}
+              <h1>{title}</h1>
+            </div>
+            <div className="saas-shell-header-actions">
+              {pathname !== "/app" && (
+                <Link className="saas-shell-header-link" href="/app">
+                  <ArrowLeft size={14} />
+                  Back to My Websites
+                </Link>
+              )}
+              {eyebrow && actionHref !== "/app/websites" && (
+                <Link className="saas-shell-header-link" href={actionHref}>
+                  {actionLabel}
+                </Link>
+              )}
+            </div>
+          </header>
+          {children}
+        </div>
+      </section>
+    );
+  }
+
+  if (classifyRouteSurface(pathname) === "admin") {
+    const adminNavigation = getAdminNavigation(pathname, user);
+
+    return (
+      <section className="saas-shell saas-admin-shell" data-route-surface="admin">
+        <div className="saas-shell-main">
+          <header className="saas-shell-header saas-admin-context-header">
+            <div>
+              <span>Administration</span>
+              <h1>{title}</h1>
+            </div>
+          </header>
+          <nav className="saas-admin-context-nav" aria-label="Administration">
+            {adminNavigation.map((item) => (
+              <Link key={item.href} href={item.href} aria-current={item.active ? "page" : undefined}>
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+          {children}
+        </div>
+      </section>
+    );
+  }
+
   const canUseAdmin = isSaaSAdmin(user);
   const canManagePackages = isSaaSSuperAdmin(user);
 
@@ -64,7 +123,7 @@ export default function SaaSShell({
       <section className="saas-shell-main">
         <header className="saas-shell-header">
           <div>
-            <span>{eyebrow}</span>
+            <span>{eyebrow ?? <T k="dashboard.workspace" />}</span>
             <h1>{title}</h1>
           </div>
           <div className="saas-shell-header-actions">
