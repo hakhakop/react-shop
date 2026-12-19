@@ -348,5 +348,33 @@
       "updatedAt": "2026-09-25T18:50:34.639Z"
     },
     "lastPublishedAt": "2026-10-03T17:37:58.657Z"
+  },
+  {
+    "id": "06c52538-b646-4ef0-a054-b8a540bb7a7d",
+    "ownerId": "a010b610-5c47-441c-b2ec-00a6e9eb3f88",
+    "name": "My Studio",
+    "slug": "my-studio",
+    "type": "business",
+    "domain": null,
+    "primaryDomain": null,
+    "domains": [],
+    "description": "",
+    "websiteCategory": "Business",
+    "companyName": "M.Y Studio",
+    "personName": "",
+    "logoUrl": "",
+    "contactPhone": "",
+    "contactEmail": "",
+    "socialLinks": "",
+    "timeZone": "Asia/Yerevan",
+    "language": "hy",
+    "primaryLanguage": "hy",
+    "enabledLanguages": [
+      "hy"
+    ],
+    "status": "ready",
+    "creationRequestId": "3ece0744-aed7-4bfa-aa97-9b6d1d33be49",
+    "createdAt": "2026-12-19T06:44:27.891Z",
+    "updatedAt": "2026-12-19T06:45:21.669Z"
   }
 ]
