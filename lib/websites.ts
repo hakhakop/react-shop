@@ -683,8 +683,12 @@ export async function createWebsite(input: {
     await writeWebsites([...websites, website]);
   } catch (error) {
     const { getWebsiteBuilderDir } = await import("@/lib/websiteBuilderData");
+    const { getBuilderMediaDirectory } = await import("@/lib/builderMediaStorage.server");
     const { rm } = await import("node:fs/promises");
     await rm(getWebsiteBuilderDir(website.id), { recursive: true, force: true }).catch(
+      () => undefined,
+    );
+    await rm(getBuilderMediaDirectory(website.id), { recursive: true, force: true }).catch(
       () => undefined,
     );
     const message = error instanceof Error ? error.message : "Unknown generation error.";

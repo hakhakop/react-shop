@@ -1,0 +1,9 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <radialGradient id="svg-defs-gradient-background-glow-02" cx="397.363" cy="1760.011" r="0.478" gradientTransform="matrix(1200, 0, 0, -1200, -476235.78, 2112612.813)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f65193" />
+            <stop offset="1" stop-color="#f55193" stop-opacity="0" />
+        </radialGradient>
+    </defs>
+    <circle fill="url(#svg-defs-gradient-background-glow-02)" opacity="0.145" cx="600" cy="600" r="600" style="isolation:isolate" />
+</svg>

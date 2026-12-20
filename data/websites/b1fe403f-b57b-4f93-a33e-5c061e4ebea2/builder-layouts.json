@@ -1022,7 +1022,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-2-0-0-2-0",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/icon-handpicked-locations.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-437e75c04ff48b448358-icon-handpicked-locations.svg",
                     "imageAlt": "Խնամքով ընտրված վայրեր",
                     "title": "Խնամքով ընտրված վայրեր",
                     "meta": "",
@@ -1049,7 +1049,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-2-0-0-2-1",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/icon-exclusive-experiences.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-283c691282de13c6ce19-icon-exclusive-experiences.svg",
                     "imageAlt": "Բացառիկ փորձառություններ",
                     "title": "Բացառիկ փորձառություններ",
                     "meta": "",
@@ -1076,7 +1076,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-2-0-0-2-2",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/icon-unique-design.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-6f9554cd43bb127d55b5-icon-unique-design.svg",
                     "imageAlt": "Յուրահատուկ դիզայն",
                     "title": "Յուրահատուկ դիզայն",
                     "meta": "",
@@ -1103,7 +1103,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-2-0-0-2-3",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/icon-sustainable-architecture.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-ba9e67793bc9a5d3f68d-icon-sustainable-architecture.svg",
                     "imageAlt": "Կայուն ճարտարապետություն",
                     "title": "Կայուն ճարտարապետություն",
                     "meta": "",
@@ -1227,7 +1227,7 @@
               {
                 "id": "image-block-mtd1we4h-m29k8",
                 "kind": "image",
-                "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/home-about-bg.svg",
+                "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-81893a41794c0afc15c4-home-about-bg.svg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 590,
@@ -1372,7 +1372,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-2-0-0-2-0",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/icon-handpicked-locations.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-437e75c04ff48b448358-icon-handpicked-locations.svg",
                         "imageAlt": "Խնամքով ընտրված վայրեր",
                         "title": "Խնամքով ընտրված վայրեր",
                         "meta": "",
@@ -1399,7 +1399,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-2-0-0-2-1",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/icon-exclusive-experiences.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-283c691282de13c6ce19-icon-exclusive-experiences.svg",
                         "imageAlt": "Բացառիկ փորձառություններ",
                         "title": "Բացառիկ փորձառություններ",
                         "meta": "",
@@ -1426,7 +1426,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-2-0-0-2-2",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/icon-unique-design.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-6f9554cd43bb127d55b5-icon-unique-design.svg",
                         "imageAlt": "Յուրահատուկ դիզայն",
                         "title": "Յուրահատուկ դիզայն",
                         "meta": "",
@@ -1453,7 +1453,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-2-0-0-2-3",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/icon-sustainable-architecture.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-ba9e67793bc9a5d3f68d-icon-sustainable-architecture.svg",
                         "imageAlt": "Կայուն ճարտարապետություն",
                         "title": "Կայուն ճարտարապետություն",
                         "meta": "",
@@ -1587,7 +1587,7 @@
                   {
                     "id": "image-block-mtd1we4h-jizxj",
                     "kind": "image",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/home-about-bg.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-81893a41794c0afc15c4-home-about-bg.svg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 590,
@@ -4480,7 +4480,7 @@
               {
                 "id": "image-block-mtd1we4j-6wfef",
                 "kind": "image",
-                "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/cta-bg.svg",
+                "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-cd2e5c5ee4e7a3a39fd6-cta-bg.svg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 560,
@@ -4713,7 +4713,7 @@
                   {
                     "id": "image-block-mtd1we4j-fbqy4",
                     "kind": "image",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/cta-bg.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-cd2e5c5ee4e7a3a39fd6-cta-bg.svg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 560,
@@ -5728,7 +5728,7 @@
               {
                 "id": "image-block-mtd45w0o-rm13j",
                 "kind": "image",
-                "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/logo-footer.svg",
+                "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-925faff7e4483a493462-logo-footer.svg",
                 "videoUrl": "",
                 "imageAlt": "Design Escapes",
                 "imageSvgInline": true,
@@ -6226,7 +6226,7 @@
                   {
                     "id": "image-block-mtd45w0o-655n8",
                     "kind": "image",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/logo-footer.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-925faff7e4483a493462-logo-footer.svg",
                     "videoUrl": "",
                     "imageAlt": "Design Escapes",
                     "imageSvgInline": true,
@@ -7255,7 +7255,7 @@
                     "title": "Croatia",
                     "meta": "Բացահայտել",
                     "text": "Շուտով։",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-category-croatia-intro.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-43659ca26852583f76d8-accommodations-category-croatia-intro.jpg",
                     "imageAlt": "Croatia",
                     "thumbnailUrl": "",
                     "imageLoading": "eager",
@@ -7281,7 +7281,7 @@
                     "title": "Portugal",
                     "meta": "Բացահայտել",
                     "text": "Շուտով։",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-category-portugal-intro.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-1f0c66c9d0fe32c65f6b-accommodations-category-portugal-intro.jpg",
                     "imageAlt": "Portugal",
                     "thumbnailUrl": "",
                     "imageLoading": "eager",
@@ -7693,7 +7693,7 @@
                         "title": "Croatia",
                         "meta": "Բացահայտել",
                         "text": "Շուտով։",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-category-croatia-intro.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-43659ca26852583f76d8-accommodations-category-croatia-intro.jpg",
                         "imageAlt": "Croatia",
                         "thumbnailUrl": "",
                         "imageLoading": "eager",
@@ -7719,7 +7719,7 @@
                         "title": "Portugal",
                         "meta": "Բացահայտել",
                         "text": "Շուտով։",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-category-portugal-intro.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-1f0c66c9d0fe32c65f6b-accommodations-category-portugal-intro.jpg",
                         "imageAlt": "Portugal",
                         "thumbnailUrl": "",
                         "imageLoading": "eager",
@@ -10685,7 +10685,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/discover-cta-bg.jpg",
+            "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-7eea6e29e917ae7e7549-discover-cta-bg.jpg",
             "imagePosition": "bottom-left",
             "imageSize": "contain"
           }
@@ -11129,7 +11129,7 @@
               {
                 "id": "image-block-mteavdhy-hd5o1",
                 "kind": "image",
-                "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-bg.svg",
+                "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-809233232eb22b0a201f-about-benefits-bg.svg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 570,
@@ -11220,7 +11220,7 @@
               {
                 "id": "image-block-mteavdhy-bgw3p",
                 "kind": "image",
-                "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-01.jpg",
+                "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-efcb7cdeb9be7ee6dcce-about-benefits-01.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 910,
@@ -11351,7 +11351,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-0-3-0-0-0",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-02.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-38a53efe657afaa7dac7-about-benefits-02.jpg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -11371,7 +11371,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-0-3-0-0-1",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-03.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-018ec37d1b8a8185a644-about-benefits-03.jpg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -11589,7 +11589,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-0-4-0-0-0",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-04.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-082eaf5afdb187ef037c-about-benefits-04.jpg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -11609,7 +11609,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-0-4-0-0-1",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-05.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-05499f4ed7e3b92a6081-about-benefits-05.jpg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -11921,7 +11921,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-sotto-il-cielo.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-dc938f61ac201cfba13f-accommodations-post-sotto-il-cielo.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -11931,7 +11931,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-architectural-gem-in-paris.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-9d946b3173dbaf8ffafa-accommodations-post-architectural-gem-in-paris.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -11941,7 +11941,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-villa-petritxol.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-a48d6fce8b0c9d3bb2b2-accommodations-post-villa-petritxol.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -11951,7 +11951,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-luxury-beach-house-in-cadaques.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-4f89b9daca94aea4f871-accommodations-post-luxury-beach-house-in-cadaques.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -11961,7 +11961,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-antiga-granja-muntaner.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-713847ca1ddfa5356a70-accommodations-post-antiga-granja-muntaner.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -12046,7 +12046,7 @@
                   {
                     "id": "image-block-mteavdhy-866l8",
                     "kind": "image",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-bg.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-809233232eb22b0a201f-about-benefits-bg.svg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 570,
@@ -12185,7 +12185,7 @@
                   {
                     "id": "image-block-mteavdhy-rhha4",
                     "kind": "image",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-01.jpg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-efcb7cdeb9be7ee6dcce-about-benefits-01.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 910,
@@ -12363,7 +12363,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-0-3-0-0-0",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-02.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-38a53efe657afaa7dac7-about-benefits-02.jpg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12383,7 +12383,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-0-3-0-0-1",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-03.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-018ec37d1b8a8185a644-about-benefits-03.jpg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12648,7 +12648,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-0-4-0-0-0",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-04.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-082eaf5afdb187ef037c-about-benefits-04.jpg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12668,7 +12668,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-0-4-0-0-1",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-benefits-05.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-05499f4ed7e3b92a6081-about-benefits-05.jpg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13054,7 +13054,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-sotto-il-cielo.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-dc938f61ac201cfba13f-accommodations-post-sotto-il-cielo.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -13064,7 +13064,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-architectural-gem-in-paris.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-9d946b3173dbaf8ffafa-accommodations-post-architectural-gem-in-paris.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -13074,7 +13074,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-villa-petritxol.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-a48d6fce8b0c9d3bb2b2-accommodations-post-villa-petritxol.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -13084,7 +13084,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-luxury-beach-house-in-cadaques.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-4f89b9daca94aea4f871-accommodations-post-luxury-beach-house-in-cadaques.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -13094,7 +13094,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/accommodations-post-antiga-granja-muntaner.jpg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-713847ca1ddfa5356a70-accommodations-post-antiga-granja-muntaner.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -13330,7 +13330,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-1-0-1-0-0",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-01.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-4c1c82da23a3c0233bc0-about-awards-01.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13350,7 +13350,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-1",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-02.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-287d518fcea303b31b30-about-awards-02.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13370,7 +13370,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-2",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-03.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-43f8d9c63855d9d94e8d-about-awards-03.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13390,7 +13390,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-3",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-04.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-f66e0e73c70d0765d5f1-about-awards-04.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13410,7 +13410,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-4",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-05.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-fe815e27f798bedb00bb-about-awards-05.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13430,7 +13430,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-5",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-06.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-28a91b0e3e400a3b1d50-about-awards-06.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13450,7 +13450,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-6",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-07.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-6d01d2d47f3208d4aa1c-about-awards-07.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13470,7 +13470,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-7",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-08.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-11e491667894faf47122-about-awards-08.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13490,7 +13490,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-8",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-09.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-e4cb7a3f0d4092d7cb56-about-awards-09.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -13761,7 +13761,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-1-0-1-0-0",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-01.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-4c1c82da23a3c0233bc0-about-awards-01.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13781,7 +13781,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-1",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-02.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-287d518fcea303b31b30-about-awards-02.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13801,7 +13801,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-2",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-03.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-43f8d9c63855d9d94e8d-about-awards-03.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13821,7 +13821,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-3",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-04.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-f66e0e73c70d0765d5f1-about-awards-04.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13841,7 +13841,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-4",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-05.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-fe815e27f798bedb00bb-about-awards-05.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13861,7 +13861,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-5",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-06.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-28a91b0e3e400a3b1d50-about-awards-06.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13881,7 +13881,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-6",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-07.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-6d01d2d47f3208d4aa1c-about-awards-07.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13901,7 +13901,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-7",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-08.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-11e491667894faf47122-about-awards-08.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13921,7 +13921,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-8",
-                        "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-awards-09.svg",
+                        "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-e4cb7a3f0d4092d7cb56-about-awards-09.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -14056,7 +14056,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-bg.jpg",
+            "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-b6129f9da59f4a8b0309-about-bg.jpg",
             "imagePosition": "center-center",
             "imageSize": "cover"
           }
@@ -14520,7 +14520,7 @@
               {
                 "id": "image-block-mteavdhz-mkhav",
                 "kind": "image",
-                "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/cta-bg.svg",
+                "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-cd2e5c5ee4e7a3a39fd6-cta-bg.svg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 560,
@@ -14752,7 +14752,7 @@
                   {
                     "id": "image-block-mteavdhz-qlnp0",
                     "kind": "image",
-                    "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/cta-bg.svg",
+                    "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-cd2e5c5ee4e7a3a39fd6-cta-bg.svg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 560,
@@ -14816,7 +14816,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://design.webpages.am/wp-content/uploads/yootheme/about-faq-bg.jpg",
+            "imageUrl": "/uploads/builder/b1fe403f-b57b-4f93-a33e-5c061e4ebea2/wp-5d4a0f666df8797dbf52-about-faq-bg.jpg",
             "imagePosition": "bottom-center"
           }
         },

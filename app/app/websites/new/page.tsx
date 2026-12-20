@@ -13,6 +13,8 @@ import { T } from "@/components/i18n/LanguageProvider";
 
 export const dynamic = "force-dynamic";
 
+const STARTER_SELECTION_FALLBACK = "/templates#templates-static";
+
 export type WebsiteCreationResult =
   | { ok: true; websiteId: string; websiteSlug: string; redirectTo: string }
   | { ok: false; error: string };
@@ -68,13 +70,13 @@ export default async function NewWebsitePage({ searchParams }: { searchParams?: 
   const params = await searchParams;
   const requestedStarterId = params?.starterId;
   if (!requestedStarterId || !isStarterSelectionId(requestedStarterId)) {
-    redirect("/templates");
+    redirect(STARTER_SELECTION_FALLBACK);
   }
   const selectedStarter = starterWebsiteLibrary.find((item) => item.id === requestedStarterId)
     ?? (isGlobalStarterId(requestedStarterId)
       ? (await listPublicGlobalStarters()).find((item) => item.id === requestedStarterId)
       : undefined);
-  if (!selectedStarter) redirect("/templates");
+  if (!selectedStarter) redirect(STARTER_SELECTION_FALLBACK);
   const user = await getCurrentUser(await cookies());
   if (!user) {
     const destination = `/app/websites/new?starterId=${encodeURIComponent(requestedStarterId)}`;

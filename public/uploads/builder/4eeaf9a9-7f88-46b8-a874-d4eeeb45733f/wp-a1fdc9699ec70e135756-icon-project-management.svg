@@ -1,0 +1,19 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="svg-defs-gradient-icon-project-management" x1="15" y1="65" x2="65" y2="15" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#7141F1" />
+            <stop offset="0.7" stop-color="#4D6BD8" />
+            <stop offset="1" stop-color="#3183E2" />
+        </linearGradient>
+        <mask id="svg-defs-mask-icon-project-management">
+            <rect width="33.486" height="12.402" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x="23.757" y="15.196" />
+            <rect width="33.486" height="12.402" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x="23.757" y="33.8" />
+            <rect width="33.486" height="12.402" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x="23.757" y="52.402" />
+            <polyline fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2" points="57.677 39.728 68.839 39.728 68.839 21.124 57.677 21.124" />
+            <polyline fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" points="19.23 58.332 11.788 58.332 11.788 39.728 22.951 39.728" />
+            <line fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="23.137" y1="21.124" x2="11.788" y2="21.124" />
+            <polyline fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" points="16.91 54.846 20.421 58.356 16.91 61.866" />
+        </mask>
+    </defs>
+    <rect width="80" height="80" fill="url(#svg-defs-gradient-icon-project-management)" x="2" y="3" mask="url(#svg-defs-mask-icon-project-management)" />
+</svg>

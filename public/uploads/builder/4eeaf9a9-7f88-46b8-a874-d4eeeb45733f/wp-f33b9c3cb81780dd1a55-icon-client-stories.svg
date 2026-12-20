@@ -1,0 +1,16 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="svg-defs-gradient-icon-client-stories" x1="15" y1="65" x2="65" y2="15" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#7141F1" />
+            <stop offset="0.7" stop-color="#4D6BD8" />
+            <stop offset="1" stop-color="#3183E2" />
+        </linearGradient>
+        <mask id="svg-defs-mask-icon-client-stories">
+            <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.489,65.8a14.411,14.411,0,0,1,28.822,0" />
+            <circle fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2" cx="23.9" cy="43.067" r="8.31" />
+            <path fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2" d="M40.279,40.158l-1.957,7.3L46.445,42.9a22.706,22.706,0,0,0,3.937.645c.568,0,1.093.065,1.749.065h.405c9.84-.164,17.756-6.505,17.975-14.356v-.349c0-8.124-8.244-14.706-18.391-14.706s-18.4,6.56-18.4,14.706C33.729,33.478,36.277,37.458,40.279,40.158Z" />
+            <polyline fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" points="45.778 30.537 50.021 34.779 59.172 25.627" />
+        </mask>
+    </defs>
+    <rect width="80" height="80" fill="url(#svg-defs-gradient-icon-client-stories)" x="2" y="3" mask="url(#svg-defs-mask-icon-client-stories)" />
+</svg>

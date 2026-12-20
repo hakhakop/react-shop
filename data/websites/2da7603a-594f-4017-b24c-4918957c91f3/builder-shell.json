@@ -650,7 +650,7 @@
                           "gridItems": [
                             {
                               "id": "yootheme-grid-item-0-0-0-0-fragment-0-0-0-0",
-                              "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-01.jpg",
+                              "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-632d61cda6a92c99b8cd-lessons-01.jpg",
                               "imageAlt": "Beginners Surf Course",
                               "hoverImageUrl": "",
                               "hoverVideoUrl": "",
@@ -665,7 +665,7 @@
                             },
                             {
                               "id": "yootheme-grid-item-0-0-0-0-fragment-0-0-0-1",
-                              "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-02.jpg",
+                              "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-a96ccad909a9bc0abe31-lessons-02.jpg",
                               "imageAlt": "Advanced Surf Course",
                               "hoverImageUrl": "",
                               "hoverVideoUrl": "",
@@ -680,7 +680,7 @@
                             },
                             {
                               "id": "yootheme-grid-item-0-0-0-0-fragment-0-0-0-2",
-                              "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-03.jpg",
+                              "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-f503b60daeaa3bb69040-lessons-03.jpg",
                               "imageAlt": "Kids Surf Course",
                               "hoverImageUrl": "",
                               "hoverVideoUrl": "",
@@ -695,7 +695,7 @@
                             },
                             {
                               "id": "yootheme-grid-item-0-0-0-0-fragment-0-0-0-3",
-                              "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-04.jpg",
+                              "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4f993028529bc8181688-lessons-04.jpg",
                               "imageAlt": "Corporate Surf Course",
                               "hoverImageUrl": "",
                               "hoverVideoUrl": "",

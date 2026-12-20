@@ -185,9 +185,9 @@
     "mobileBreakpoint": "l",
     "logo": {
       "text": "Balou",
-      "image": "wp-content/uploads/yootheme/logo.svg",
+      "image": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-41472e349dbdaa2809fa-logo.svg",
       "image_inverse": "",
-      "image_mobile": "wp-content/uploads/yootheme/logo-mobile.svg",
+      "image_mobile": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-9537968b3abba910d79b-logo-mobile.svg",
       "image_svg_inline": true,
       "image_dialog": ""
     },
@@ -376,7 +376,7 @@
                     {
                       "type": "image",
                       "props": {
-                        "image": "wp-content/uploads/yootheme/illustration-flower.svg",
+                        "image": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-456d8ab5ad8fe04cb48b-illustration-flower.svg",
                         "image_height": "100",
                         "image_svg_color": "emphasis",
                         "image_width": "100",
@@ -392,7 +392,7 @@
                       "props": {
                         "content_column_breakpoint": "m",
                         "icon_width": 80,
-                        "image": "wp-content/uploads/yootheme/home-slider-06.jpg",
+                        "image": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-c29803d77e2e19ab1fab-home-slider-06.jpg",
                         "image_align": "top",
                         "image_border": "rounded",
                         "image_grid_breakpoint": "m",
@@ -739,7 +739,7 @@
                       {
                         "type": "image",
                         "props": {
-                          "image": "wp-content/uploads/yootheme/illustration-flower.svg",
+                          "image": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-456d8ab5ad8fe04cb48b-illustration-flower.svg",
                           "image_height": "100",
                           "image_svg_color": "emphasis",
                           "image_width": "100",
@@ -755,7 +755,7 @@
                         "props": {
                           "content_column_breakpoint": "m",
                           "icon_width": 80,
-                          "image": "wp-content/uploads/yootheme/home-slider-06.jpg",
+                          "image": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-c29803d77e2e19ab1fab-home-slider-06.jpg",
                           "image_align": "top",
                           "image_border": "rounded",
                           "image_grid_breakpoint": "m",
@@ -1186,9 +1186,9 @@
       "mobileBreakpoint": "l",
       "logo": {
         "text": "Balou",
-        "image": "wp-content/uploads/yootheme/logo.svg",
+        "image": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-41472e349dbdaa2809fa-logo.svg",
         "image_inverse": "",
-        "image_mobile": "wp-content/uploads/yootheme/logo-mobile.svg",
+        "image_mobile": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-9537968b3abba910d79b-logo-mobile.svg",
         "image_svg_inline": true,
         "image_dialog": ""
       },
@@ -1377,7 +1377,7 @@
                       {
                         "type": "image",
                         "props": {
-                          "image": "wp-content/uploads/yootheme/illustration-flower.svg",
+                          "image": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-456d8ab5ad8fe04cb48b-illustration-flower.svg",
                           "image_height": "100",
                           "image_svg_color": "emphasis",
                           "image_width": "100",
@@ -1393,7 +1393,7 @@
                         "props": {
                           "content_column_breakpoint": "m",
                           "icon_width": 80,
-                          "image": "wp-content/uploads/yootheme/home-slider-06.jpg",
+                          "image": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-c29803d77e2e19ab1fab-home-slider-06.jpg",
                           "image_align": "top",
                           "image_border": "rounded",
                           "image_grid_breakpoint": "m",
@@ -1673,7 +1673,7 @@
       "headerOffcanvasMode": "slide",
       "headerOffcanvasFlip": true,
       "headerOffcanvasOverlay": true,
-      "headerMobileLogoUrl": "wp-content/uploads/yootheme/logo-mobile.svg"
+      "headerMobileLogoUrl": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-9537968b3abba910d79b-logo-mobile.svg"
     },
     "breakpoint": "1200px",
     "mobileLayout": "horizontal-center-logo",
@@ -2763,7 +2763,7 @@
       "headerOffcanvasMode": "slide",
       "headerOffcanvasFlip": true,
       "headerOffcanvasOverlay": true,
-      "headerMobileLogoUrl": "wp-content/uploads/yootheme/logo-mobile.svg"
+      "headerMobileLogoUrl": "/uploads/builder/aa74e534-2e8d-4648-a2ed-d6ead3ed9dd2/wp-9537968b3abba910d79b-logo-mobile.svg"
     }
   },
   "capabilities": {

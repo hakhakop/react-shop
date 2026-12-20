@@ -1,0 +1,23 @@
+<svg width="1920" height="1904" viewBox="0 0 1920 1904" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <radialGradient id="svg-defs-gradient-hero-bg-01" cx="3723.6322" cy="7992.8966" r="0.478" gradientTransform="matrix(1837, 0, 0, -1837, -6838872.812, 14683320.5066)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#26a0f8" />
+            <stop offset="0.266" stop-color="#269ff8" stop-opacity="0.886" />
+            <stop offset="1" stop-color="#2798fa" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="svg-defs-gradient-hero-bg-02" cx="3723.4426" cy="7993.248" r="0.478" gradientTransform="matrix(1699, 0, 0, -1699, -6325526.4862, 13580736.8956)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f2007b" />
+            <stop offset="0.207" stop-color="#f2007b" stop-opacity="0.949" />
+            <stop offset="1" stop-color="#f2007b" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="svg-defs-gradient-hero-bg-03" cx="3723.8073" cy="7992.5719" r="0.478" gradientTransform="matrix(1986, 0, 0, -1986, -7394788.2651, 15874158.8836)" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#6f2cc9" />
+            <stop offset="1" stop-color="#6f2cc9" stop-opacity="0" />
+        </radialGradient>
+    </defs>
+    <g>
+        <circle fill="url(#svg-defs-gradient-hero-bg-01)" opacity="0.12" cx="1439.5" cy="369.5" r="918.5" style="isolation:isolate" />
+        <circle fill="url(#svg-defs-gradient-hero-bg-02)" opacity="0.075" cx="602.5" cy="208.5" r="849.5" style="isolation:isolate" />
+        <circle fill="url(#svg-defs-gradient-hero-bg-03)" opacity="0.1" cx="693" cy="911" r="993" style="isolation:isolate" />
+    </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="svg-defs-gradient-icon-powerful-api" x1="15" y1="65" x2="65" y2="15" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#7141F1" />
+            <stop offset="0.7" stop-color="#4D6BD8" />
+            <stop offset="1" stop-color="#3183E2" />
+        </linearGradient>
+        <mask id="svg-defs-mask-icon-powerful-api">
+            <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M53.956,53.56H48.487V26.383H54.7a11.818,11.818,0,0,1,11.77,11.764v2.932A12.5,12.5,0,0,1,53.956,53.56Z" />
+            <line fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="78.739" y1="39.943" x2="66.466" y2="39.943" />
+            <line fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="48.464" y1="33.513" x2="38.362" y2="33.513" />
+            <line fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="48.464" y1="46.374" x2="38.362" y2="46.374" />
+            <line fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="1.261" y1="39.943" x2="13.534" y2="39.943" />
+            <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M26.067,26.383h5.48V53.617H25.381A11.818,11.818,0,0,1,13.563,41.8h0v-2.98A12.51,12.51,0,0,1,26.067,26.383Z" />
+        </mask>
+    </defs>
+    <rect width="80" height="80" fill="url(#svg-defs-gradient-icon-powerful-api)" x="2" y="3" mask="url(#svg-defs-mask-icon-powerful-api)" />
+</svg>

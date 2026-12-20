@@ -55,7 +55,7 @@ export function useMediaLibrary({
   const [uploading, setUploading] = useState(false);
   const [uploadProgress, setUploadProgress] = useState(0);
   const [error, setError] = useState<string | null>(null);
-  const [status, setStatus] = useState("Browse WordPress media");
+  const [status, setStatus] = useState("Browse WebPages media");
   const abortRef = useRef<AbortController | null>(null);
 
   const clientFilteredItems = useMemo(() => {
@@ -87,14 +87,14 @@ export function useMediaLibrary({
         if (searchTerm) params.set("search", searchTerm);
         if (websiteId) params.set("websiteId", websiteId);
 
-        const response = await fetch(`/api/wordpress-media?${params}`, {
+        const response = await fetch(`/api/builder-media?${params}`, {
           cache: "no-store",
           signal: controller.signal,
         });
         const payload = (await response.json()) as MediaLibraryResponse;
 
         if (!response.ok) {
-          throw new Error(payload.message ?? "WordPress media could not load.");
+          throw new Error(payload.message ?? "WebPages media could not load.");
         }
 
         const incoming = payload.media ?? [];
@@ -128,7 +128,7 @@ export function useMediaLibrary({
         const message =
           caught instanceof Error
             ? caught.message
-            : "WordPress media could not load.";
+            : "WebPages media could not load.";
         setError(message);
         setStatus(message);
         if (mode === "replace") setItems([]);
@@ -167,7 +167,7 @@ export function useMediaLibrary({
         if (websiteId) params.set("websiteId", websiteId);
         const query = params.toString();
         const response = await fetch(
-          query ? `/api/wordpress-media?${query}` : "/api/wordpress-media",
+          query ? `/api/builder-media?${query}` : "/api/builder-media",
           {
           method: "POST",
           body: formData,
@@ -180,17 +180,17 @@ export function useMediaLibrary({
         };
 
         if (!response.ok || !payload.media) {
-          throw new Error(payload.message ?? "WordPress upload failed.");
+          throw new Error(payload.message ?? "Image upload failed.");
         }
 
         setItems((current) => mergeMedia([payload.media!], current));
         setSelectedItem(payload.media);
-        setStatus("Uploaded to WordPress media library");
+        setStatus("Uploaded to WebPages media library");
         setUploadProgress(100);
         return payload.media;
       } catch (caught) {
         const message =
-          caught instanceof Error ? caught.message : "WordPress upload failed.";
+          caught instanceof Error ? caught.message : "Image upload failed.";
         setError(message);
         setStatus(message);
         return null;
@@ -211,7 +211,7 @@ export function useMediaLibrary({
       if (websiteId) params.set("websiteId", websiteId);
       const query = params.toString();
       const response = await fetch(
-        query ? `/api/wordpress-media?${query}` : "/api/wordpress-media",
+        query ? `/api/builder-media?${query}` : "/api/builder-media",
         {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
@@ -230,7 +230,7 @@ export function useMediaLibrary({
       };
 
       if (!response.ok || !payload.media) {
-        const message = payload.message ?? "WordPress media update failed.";
+        const message = payload.message ?? "Media details could not be updated.";
         setError(message);
         setStatus(message);
         return null;
@@ -250,7 +250,7 @@ export function useMediaLibrary({
     setError(null);
     const params = new URLSearchParams({ id: String(id) });
     if (websiteId) params.set("websiteId", websiteId);
-    const response = await fetch(`/api/wordpress-media?${params}`, {
+    const response = await fetch(`/api/builder-media?${params}`, {
       method: "DELETE",
     });
     const payload = (await response.json().catch(() => null)) as
@@ -258,7 +258,7 @@ export function useMediaLibrary({
       | null;
 
     if (!response.ok) {
-      const message = payload?.message ?? "WordPress media delete failed.";
+      const message = payload?.message ?? "Media could not be deleted.";
       setError(message);
       setStatus(message);
       return false;
@@ -266,7 +266,7 @@ export function useMediaLibrary({
 
     setItems((current) => current.filter((item) => item.id !== id));
     setSelectedItem((current) => (current?.id === id ? null : current));
-    setStatus("Media deleted from WordPress");
+    setStatus("Media deleted from WebPages");
     return true;
   }, [websiteId]);
 

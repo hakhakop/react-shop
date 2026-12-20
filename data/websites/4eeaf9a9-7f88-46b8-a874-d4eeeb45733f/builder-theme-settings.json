@@ -271,14 +271,14 @@
           "dropdown": {
             "columns": 1
           },
-          "image": "wp-content/uploads/yootheme/icon-deployment.svg",
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f6ff01f9810323c23475-icon-deployment.svg",
           "subtitle": "Lorem ipsum dolor sit amet consetetur sadipscing elitr sed diam nonumy."
         },
         "42": {
           "dropdown": {
             "columns": 1
           },
-          "image": "wp-content/uploads/yootheme/icon-ci-cd.svg",
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-4167b03872f9a3cb3ba8-icon-ci-cd.svg",
           "subtitle": "Consetetur sadipscing elitr sed diam nonumy eirmod tempor invidunt ut labore."
         },
         "43": {
@@ -286,34 +286,34 @@
             "columns": 1
           },
           "subtitle": "Sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat sed.",
-          "image": "wp-content/uploads/yootheme/icon-security.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-071cb63003dba305fc2c-icon-security.svg"
         },
         "44": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "Diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat sed diam.",
-          "image": "wp-content/uploads/yootheme/icon-features.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-74ddeffa22a44fd1425c-icon-features.svg"
         },
         "45": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "Lorem ipsum dolor sit amet consetetur sadipscing elitr sed diam nonumy.",
-          "image": "wp-content/uploads/yootheme/icon-automation.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-57aae0878701c76c4446-icon-automation.svg"
         },
         "46": {
           "dropdown": {
             "columns": 1
           },
-          "image": "wp-content/uploads/yootheme/icon-infrastructure.svg",
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d071249f1ded6250977b-icon-infrastructure.svg",
           "subtitle": "Sed diam nonumy eirmod tempor invidunt ut labore et dolore magna."
         },
         "47": {
           "dropdown": {
             "columns": 1
           },
-          "image": "wp-content/uploads/yootheme/icon-integrations.svg",
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d68d04e636070828ceda-icon-integrations.svg",
           "subtitle": "Nonumy eirmod tempor invidunt ut labore et dolore magna erat."
         },
         "48": {
@@ -464,42 +464,42 @@
             "columns": 1
           },
           "subtitle": "Sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat sed.",
-          "image": "wp-content/uploads/yootheme/icon-powerful-api.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-70a5b51011984450771a-icon-powerful-api.svg"
         },
         "50": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "Lorem ipsum dolor sit amet consetetur sadipscing elitr sed diam nonumy.",
-          "image": "wp-content/uploads/yootheme/icon-project-management.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a1fdc9699ec70e135756-icon-project-management.svg"
         },
         "51": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "Elitr sed diam nonumy eirmod tempor invidunt ut labore et dolore magna.",
-          "image": "wp-content/uploads/yootheme/icon-client-stories.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f33b9c3cb81780dd1a55-icon-client-stories.svg"
         },
         "52": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "Diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam.",
-          "image": "wp-content/uploads/yootheme/icon-efficient-workflow.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-40bc1225b4a469948f44-icon-efficient-workflow.svg"
         },
         "53": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "Sed diam nonumy eirmod tempor invidunt ut labore et dolore magna.",
-          "image": "wp-content/uploads/yootheme/icon-collaboration.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-b033bf501a58c7989f96-icon-collaboration.svg"
         },
         "54": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "Nonumy eirmod tempor invidunt ut labore et dolore magna erat.",
-          "image": "wp-content/uploads/yootheme/icon-community.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-5fdd9793cc9b2a4663e1-icon-community.svg"
         },
         "55": {
           "dropdown": {
@@ -797,7 +797,7 @@
                           {
                             "type": "grid_item",
                             "props": {
-                              "image": "wp-content/uploads/yootheme/support-gallery-01.jpg",
+                              "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-be8bb10211c0ac14817f-support-gallery-01.jpg",
                               "link": "?page_id=24#popular-tutorials",
                               "meta": "Account & Settings",
                               "title": "Getting Started With Devstack Scripts: A Practical Walkthrough"
@@ -806,7 +806,7 @@
                           {
                             "type": "grid_item",
                             "props": {
-                              "image": "wp-content/uploads/yootheme/support-gallery-02.jpg",
+                              "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-3cb26f706b1a5420e7a9-support-gallery-02.jpg",
                               "link": "?page_id=24#popular-tutorials",
                               "meta": "Account & Settings",
                               "title": "Creating a CI/CD Pipeline with DevStack in 20 Minutes"
@@ -815,7 +815,7 @@
                           {
                             "type": "grid_item",
                             "props": {
-                              "image": "wp-content/uploads/yootheme/support-gallery-03.jpg",
+                              "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-323af87555e21a613046-support-gallery-03.jpg",
                               "link": "?page_id=24#popular-tutorials",
                               "meta": "Integrations & Applications",
                               "title": "Learn About Code Review in DevStack Cloud"
@@ -865,21 +865,21 @@
             "columns": 1
           },
           "subtitle": "Lorem ipsum dolor sit amet consetetur sadipscing elitr, sed diam nonumy.",
-          "image": "wp-content/uploads/yootheme/icon-getting-started.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-3832dc371d0eb9d26ea9-icon-getting-started.svg"
         },
         "58": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "Consetetur sadipscing elitr sed diam nonumy eirmod tempor invidunt ut.",
-          "image": "wp-content/uploads/yootheme/icon-learn-the-basics.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-b198062bd8ef06f67ecd-icon-learn-the-basics.svg"
         },
         "59": {
           "dropdown": {
             "columns": 1
           },
           "subtitle": "At vero eos et accusam et justo duo dolores et ea rebum stet clita.",
-          "image": "wp-content/uploads/yootheme/icon-configurations.svg"
+          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-de32b22b50d77540a6b9-icon-configurations.svg"
         },
         "60": {
           "dropdown": {
@@ -955,7 +955,7 @@
                           "content_column_breakpoint": "m",
                           "content_style": "text-small",
                           "icon_width": 80,
-                          "image": "wp-content/uploads/yootheme/our-story-hero.jpg",
+                          "image": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-6c0978c3f90a088076f9-our-story-hero.jpg",
                           "image_align": "between",
                           "image_border": "rounded",
                           "image_grid_breakpoint": "m",

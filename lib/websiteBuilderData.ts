@@ -1,6 +1,7 @@
-import { copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { getRuntimeDataDir, getSeedDataDir } from "@/lib/runtimeDataDir";
+import { getBuilderMediaDirectory } from "@/lib/builderMediaStorage.server";
 import {
   createStarterWebsiteData,
   type StarterWebsiteId,
@@ -287,6 +288,36 @@ export async function cloneWebsiteBuilderData(input: {
       }
     }),
   );
+
+  // A Global Starter may use images uploaded to its Builder media library.
+  // Copy those files with the Builder bundle so the new site owns its media
+  // references and does not need the starter website or WordPress.
+  const sourceMediaDir = getBuilderMediaDirectory(input.sourceWebsiteId);
+  const destinationMediaDir = getBuilderMediaDirectory(input.destinationWebsiteId);
+  try {
+    const mediaFiles = await readdir(sourceMediaDir, { withFileTypes: true });
+    const ownedMedia = mediaFiles.filter((entry) => entry.isFile());
+    if (ownedMedia.length) {
+      await mkdir(destinationMediaDir, { recursive: true });
+      await Promise.all(ownedMedia.map((entry) =>
+        copyFile(path.join(sourceMediaDir, entry.name), path.join(destinationMediaDir, entry.name)),
+      ));
+
+      const sourcePrefix = `/uploads/builder/${input.sourceWebsiteId}/`;
+      const destinationPrefix = `/uploads/builder/${input.destinationWebsiteId}/`;
+      await Promise.all(WEBSITE_BUILDER_BUNDLE_FILES.map(async (fileName) => {
+        const filePath = getWebsiteBuilderFilePath(input.destinationWebsiteId, fileName);
+        if (!(await fileExists(filePath))) return;
+        const contents = await readFile(filePath, "utf8");
+        if (contents.includes(sourcePrefix)) {
+          await writeFile(filePath, contents.replaceAll(sourcePrefix, destinationPrefix), "utf8");
+        }
+      }));
+    }
+  } catch (error) {
+    await rm(destinationMediaDir, { recursive: true, force: true }).catch(() => undefined);
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+  }
 }
 
 export async function initializeWebsiteBuilderData(input: {

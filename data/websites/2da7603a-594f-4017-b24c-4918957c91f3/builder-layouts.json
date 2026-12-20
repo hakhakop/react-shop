@@ -26,7 +26,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-hero-bg.jpg",
+            "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-09f2f79579ad315fb097-home-hero-bg.jpg",
             "imagePosition": "top-center",
             "imageSize": "cover"
           }
@@ -201,7 +201,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/circle-bg-02.svg",
+            "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-1bbeba2ae0db2cae7800-circle-bg-02.svg",
             "imagePosition": "top-right"
           }
         },
@@ -278,8 +278,8 @@
                 "galleryItems": [
                   {
                     "id": "yootheme-gallery-item-1-1-0-0-0",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-01.jpg",
-                    "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-7ed5f66704cbcaacda7d-home-services-01.jpg",
+                    "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                     "hoverVideoUrl": "",
                     "title": "Lessons",
                     "meta": "",
@@ -290,8 +290,8 @@
                   },
                   {
                     "id": "yootheme-gallery-item-1-1-0-0-1",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-02.jpg",
-                    "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe0c043d2d0b70c36438-home-services-02.jpg",
+                    "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                     "hoverVideoUrl": "",
                     "title": "Camps",
                     "meta": "",
@@ -302,8 +302,8 @@
                   },
                   {
                     "id": "yootheme-gallery-item-1-1-0-0-2",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-03.jpg",
-                    "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-148600d641c5e3f34fcf-home-services-03.jpg",
+                    "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                     "hoverVideoUrl": "",
                     "title": "Rentals",
                     "meta": "",
@@ -314,8 +314,8 @@
                   },
                   {
                     "id": "yootheme-gallery-item-1-1-0-0-3",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-04.jpg",
-                    "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-78d3962cea45c6ebcd78-home-services-04.jpg",
+                    "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                     "hoverVideoUrl": "",
                     "title": "Care & Repair",
                     "meta": "",
@@ -375,8 +375,8 @@
                 "galleryItems": [
                   {
                     "id": "yootheme-gallery-item-1-1-0-1-0",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-01.jpg",
-                    "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-7ed5f66704cbcaacda7d-home-services-01.jpg",
+                    "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                     "hoverVideoUrl": "",
                     "title": "Lessons",
                     "meta": "",
@@ -387,8 +387,8 @@
                   },
                   {
                     "id": "yootheme-gallery-item-1-1-0-1-1",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-02.jpg",
-                    "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe0c043d2d0b70c36438-home-services-02.jpg",
+                    "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                     "hoverVideoUrl": "",
                     "title": "Camps",
                     "meta": "",
@@ -399,8 +399,8 @@
                   },
                   {
                     "id": "yootheme-gallery-item-1-1-0-1-2",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-03.jpg",
-                    "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-148600d641c5e3f34fcf-home-services-03.jpg",
+                    "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                     "hoverVideoUrl": "",
                     "title": "Rentals",
                     "meta": "",
@@ -411,8 +411,8 @@
                   },
                   {
                     "id": "yootheme-gallery-item-1-1-0-1-3",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-04.jpg",
-                    "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-78d3962cea45c6ebcd78-home-services-04.jpg",
+                    "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                     "hoverVideoUrl": "",
                     "title": "Care & Repair",
                     "meta": "",
@@ -554,8 +554,8 @@
                     "galleryItems": [
                       {
                         "id": "yootheme-gallery-item-1-1-0-0-0",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-01.jpg",
-                        "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-7ed5f66704cbcaacda7d-home-services-01.jpg",
+                        "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                         "hoverVideoUrl": "",
                         "title": "Lessons",
                         "meta": "",
@@ -566,8 +566,8 @@
                       },
                       {
                         "id": "yootheme-gallery-item-1-1-0-0-1",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-02.jpg",
-                        "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe0c043d2d0b70c36438-home-services-02.jpg",
+                        "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                         "hoverVideoUrl": "",
                         "title": "Camps",
                         "meta": "",
@@ -578,8 +578,8 @@
                       },
                       {
                         "id": "yootheme-gallery-item-1-1-0-0-2",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-03.jpg",
-                        "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-148600d641c5e3f34fcf-home-services-03.jpg",
+                        "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                         "hoverVideoUrl": "",
                         "title": "Rentals",
                         "meta": "",
@@ -590,8 +590,8 @@
                       },
                       {
                         "id": "yootheme-gallery-item-1-1-0-0-3",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-04.jpg",
-                        "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-78d3962cea45c6ebcd78-home-services-04.jpg",
+                        "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                         "hoverVideoUrl": "",
                         "title": "Care & Repair",
                         "meta": "",
@@ -651,8 +651,8 @@
                     "galleryItems": [
                       {
                         "id": "yootheme-gallery-item-1-1-0-1-0",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-01.jpg",
-                        "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-7ed5f66704cbcaacda7d-home-services-01.jpg",
+                        "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                         "hoverVideoUrl": "",
                         "title": "Lessons",
                         "meta": "",
@@ -663,8 +663,8 @@
                       },
                       {
                         "id": "yootheme-gallery-item-1-1-0-1-1",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-02.jpg",
-                        "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe0c043d2d0b70c36438-home-services-02.jpg",
+                        "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                         "hoverVideoUrl": "",
                         "title": "Camps",
                         "meta": "",
@@ -675,8 +675,8 @@
                       },
                       {
                         "id": "yootheme-gallery-item-1-1-0-1-2",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-03.jpg",
-                        "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-148600d641c5e3f34fcf-home-services-03.jpg",
+                        "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                         "hoverVideoUrl": "",
                         "title": "Rentals",
                         "meta": "",
@@ -687,8 +687,8 @@
                       },
                       {
                         "id": "yootheme-gallery-item-1-1-0-1-3",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-04.jpg",
-                        "hoverImageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-services-overlay.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-78d3962cea45c6ebcd78-home-services-04.jpg",
+                        "hoverImageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dc6a4516b41cf8949797-home-services-overlay.svg",
                         "hoverVideoUrl": "",
                         "title": "Care & Repair",
                         "meta": "",
@@ -791,7 +791,7 @@
               {
                 "id": "image-block-muqido2m-rulgj",
                 "kind": "image",
-                "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house.jpg",
+                "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-261a2c5d371ccab614c7-home-surf-house.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 720,
@@ -908,7 +908,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-2-0-1-2-0",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-icon-01.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-3f91edf7542cbb1aa7de-home-surf-house-icon-01.svg",
                     "imageAlt": "Drinks & Snacks",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -923,7 +923,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-2-0-1-2-1",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-icon-02.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-796b414f0a30096587c5-home-surf-house-icon-02.svg",
                     "imageAlt": "Chill Areas",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -938,7 +938,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-2-0-1-2-2",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-icon-03.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-16c1dd4f5982eb97795f-home-surf-house-icon-03.svg",
                     "imageAlt": "Activities",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -953,7 +953,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-2-0-1-2-3",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-icon-04.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-3071ce6236c58dbe7444-home-surf-house-icon-04.svg",
                     "imageAlt": "Sunset View",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -1127,7 +1127,7 @@
                 },
                 "verticalAlign": "middle",
                 "background": {
-                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-bg.jpg",
+                  "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fed3392f44cc2bff1b6c-home-surf-house-bg.jpg",
                   "position": "left center",
                   "size": "contain"
                 },
@@ -1138,7 +1138,7 @@
                   {
                     "id": "image-block-muqido2m-9jvp2",
                     "kind": "image",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house.jpg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-261a2c5d371ccab614c7-home-surf-house.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 720,
@@ -1264,7 +1264,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-2-0-1-2-0",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-icon-01.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-3f91edf7542cbb1aa7de-home-surf-house-icon-01.svg",
                         "imageAlt": "Drinks & Snacks",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -1279,7 +1279,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-2-0-1-2-1",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-icon-02.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-796b414f0a30096587c5-home-surf-house-icon-02.svg",
                         "imageAlt": "Chill Areas",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -1294,7 +1294,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-2-0-1-2-2",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-icon-03.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-16c1dd4f5982eb97795f-home-surf-house-icon-03.svg",
                         "imageAlt": "Activities",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -1309,7 +1309,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-2-0-1-2-3",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-surf-house-icon-04.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-3071ce6236c58dbe7444-home-surf-house-icon-04.svg",
                         "imageAlt": "Sunset View",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -1498,7 +1498,7 @@
               {
                 "id": "image-block-muqido2m-70cbp",
                 "kind": "image",
-                "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-surfboard.png",
+                "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-959770fd6672e2647ef2-home-rentals-surfboard.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 280,
@@ -1635,7 +1635,7 @@
                 "galleryItems": [
                   {
                     "id": "yootheme-gallery-item-3-0-1-3-0",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-01.jpg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-b0139276eb6b43bf183a-home-rentals-01.jpg",
                     "hoverVideoUrl": "",
                     "title": "",
                     "meta": "",
@@ -1644,7 +1644,7 @@
                   },
                   {
                     "id": "yootheme-gallery-item-3-0-1-3-1",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-02.jpg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-00092f9ff91629351115-home-rentals-02.jpg",
                     "hoverVideoUrl": "",
                     "title": "",
                     "meta": "",
@@ -1653,7 +1653,7 @@
                   },
                   {
                     "id": "yootheme-gallery-item-3-0-1-3-2",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-03.jpg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fec636cdb03b881e2c3c-home-rentals-03.jpg",
                     "hoverVideoUrl": "",
                     "title": "",
                     "meta": "",
@@ -1775,7 +1775,7 @@
                   "large": "1-3"
                 },
                 "background": {
-                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-bg.jpg",
+                  "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-998137053f3eba8d768f-home-rentals-bg.jpg",
                   "position": "center center",
                   "size": "cover",
                   "parallax": {
@@ -1799,7 +1799,7 @@
                   {
                     "id": "image-block-muqido2m-njjki",
                     "kind": "image",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-surfboard.png",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-959770fd6672e2647ef2-home-rentals-surfboard.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 280,
@@ -1847,7 +1847,7 @@
                 },
                 "verticalAlign": "middle",
                 "background": {
-                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/badge-bg-01.svg",
+                  "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-996c82b3243def82d4d2-badge-bg-01.svg",
                   "position": "right bottom",
                   "parallax": {
                     "y": [
@@ -1959,7 +1959,7 @@
                     "galleryItems": [
                       {
                         "id": "yootheme-gallery-item-3-0-1-3-0",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-01.jpg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-b0139276eb6b43bf183a-home-rentals-01.jpg",
                         "hoverVideoUrl": "",
                         "title": "",
                         "meta": "",
@@ -1968,7 +1968,7 @@
                       },
                       {
                         "id": "yootheme-gallery-item-3-0-1-3-1",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-02.jpg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-00092f9ff91629351115-home-rentals-02.jpg",
                         "hoverVideoUrl": "",
                         "title": "",
                         "meta": "",
@@ -1977,7 +1977,7 @@
                       },
                       {
                         "id": "yootheme-gallery-item-3-0-1-3-2",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-rentals-03.jpg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fec636cdb03b881e2c3c-home-rentals-03.jpg",
                         "hoverVideoUrl": "",
                         "title": "",
                         "meta": "",
@@ -2087,7 +2087,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/circle-bg-01.svg",
+            "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6ff74e89b0da0b47527b-circle-bg-01.svg",
             "imagePosition": "top-center"
           }
         },
@@ -2167,7 +2167,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-4-0-0-2-0",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-01.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-1d035f3a4820eced6a54-home-partners-01.svg",
                     "imageAlt": "Hang Loose Ltd.",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -2182,7 +2182,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-1",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-02.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fb553da6e9fb7ddd6aa3-home-partners-02.svg",
                     "imageAlt": "Side Surf Equipment",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -2197,7 +2197,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-2",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-03.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-7451d1c358865fc3830e-home-partners-03.svg",
                     "imageAlt": "Wave Surfboards",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -2305,7 +2305,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-4-0-0-3-0",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-04.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-46aeb8078ba64590936d-home-partners-04.svg",
                     "imageAlt": "Waving Waving",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -2320,7 +2320,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-3-1",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-05.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-2a3954fc629cd0a567b4-home-partners-05.svg",
                     "imageAlt": "Pyrit Surf",
                     "hoverImageUrl": "",
                     "hoverVideoUrl": "",
@@ -2497,7 +2497,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-4-0-0-2-0",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-01.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-1d035f3a4820eced6a54-home-partners-01.svg",
                         "imageAlt": "Hang Loose Ltd.",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -2512,7 +2512,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-1",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-02.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fb553da6e9fb7ddd6aa3-home-partners-02.svg",
                         "imageAlt": "Side Surf Equipment",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -2527,7 +2527,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-2",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-03.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-7451d1c358865fc3830e-home-partners-03.svg",
                         "imageAlt": "Wave Surfboards",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -2635,7 +2635,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-4-0-0-3-0",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-04.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-46aeb8078ba64590936d-home-partners-04.svg",
                         "imageAlt": "Waving Waving",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -2650,7 +2650,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-3-1",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-partners-05.svg",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-2a3954fc629cd0a567b4-home-partners-05.svg",
                         "imageAlt": "Pyrit Surf",
                         "hoverImageUrl": "",
                         "hoverVideoUrl": "",
@@ -2808,8 +2808,8 @@
                     "id": "yootheme-panel-slide-5-0-0-0-0",
                     "title": "Kids Surf Lessons",
                     "meta": "",
-                    "text": "<img src=\"https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-01-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-01.jpg",
+                    "text": "<img src=\"/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e6eca73509f50da99b63-home-cta-slideshow-01-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4930e78afe20d5912afe-home-cta-slideshow-01.jpg",
                     "imageAlt": "Kids Surf Lessons",
                     "hoverVideoUrl": "",
                     "thumbnailUrl": "",
@@ -2822,8 +2822,8 @@
                     "id": "yootheme-panel-slide-5-0-0-0-1",
                     "title": "Corporate Surf Lessons",
                     "meta": "",
-                    "text": "<img src=\"https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-02-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-02.jpg",
+                    "text": "<img src=\"/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-5bd747c027fe649d25f7-home-cta-slideshow-02-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-194bfb4e57e6823746cd-home-cta-slideshow-02.jpg",
                     "imageAlt": "Corporate Surf Lessons",
                     "hoverVideoUrl": "",
                     "thumbnailUrl": "",
@@ -2836,8 +2836,8 @@
                     "id": "yootheme-panel-slide-5-0-0-0-2",
                     "title": "Advanced Surf Lessons",
                     "meta": "",
-                    "text": "<img src=\"https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-03-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-03.jpg",
+                    "text": "<img src=\"/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dfdb4ea62d1263f8ccad-home-cta-slideshow-03-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4a6c254af83cc630f0e5-home-cta-slideshow-03.jpg",
                     "imageAlt": "Advanced Surf Lessons",
                     "hoverVideoUrl": "",
                     "thumbnailUrl": "",
@@ -2951,8 +2951,8 @@
                         "id": "yootheme-panel-slide-5-0-0-0-0",
                         "title": "Kids Surf Lessons",
                         "meta": "",
-                        "text": "<img src=\"https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-01-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-01.jpg",
+                        "text": "<img src=\"/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e6eca73509f50da99b63-home-cta-slideshow-01-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4930e78afe20d5912afe-home-cta-slideshow-01.jpg",
                         "imageAlt": "Kids Surf Lessons",
                         "hoverVideoUrl": "",
                         "thumbnailUrl": "",
@@ -2965,8 +2965,8 @@
                         "id": "yootheme-panel-slide-5-0-0-0-1",
                         "title": "Corporate Surf Lessons",
                         "meta": "",
-                        "text": "<img src=\"https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-02-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-02.jpg",
+                        "text": "<img src=\"/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-5bd747c027fe649d25f7-home-cta-slideshow-02-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-194bfb4e57e6823746cd-home-cta-slideshow-02.jpg",
                         "imageAlt": "Corporate Surf Lessons",
                         "hoverVideoUrl": "",
                         "thumbnailUrl": "",
@@ -2979,8 +2979,8 @@
                         "id": "yootheme-panel-slide-5-0-0-0-2",
                         "title": "Advanced Surf Lessons",
                         "meta": "",
-                        "text": "<img src=\"https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-03-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/home-cta-slideshow-03.jpg",
+                        "text": "<img src=\"/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-dfdb4ea62d1263f8ccad-home-cta-slideshow-03-overlay.jpg\" alt=\"\" width=\"430\" height=\"380\" loading=\"lazy\">\n",
+                        "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4a6c254af83cc630f0e5-home-cta-slideshow-03.jpg",
                         "imageAlt": "Advanced Surf Lessons",
                         "hoverVideoUrl": "",
                         "thumbnailUrl": "",
@@ -3130,7 +3130,7 @@
                 "imageAlignment": "left",
                 "imageAlt": "Makai logo",
                 "imageSvgInline": true,
-                "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/logo.svg"
+                "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e16f6e8ecb23de02672e-logo.svg"
               }
             ]
           },
@@ -3247,7 +3247,7 @@
                     "imageAlignment": "left",
                     "imageAlt": "Makai logo",
                     "imageSvgInline": true,
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/logo.svg"
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e16f6e8ecb23de02672e-logo.svg"
                   }
                 ]
               },
@@ -4055,7 +4055,7 @@
               {
                 "id": "image-block-mup8in1g-iqi43",
                 "kind": "image",
-                "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/logo-footer.svg",
+                "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-d8a003b9e66a45a82594-logo-footer.svg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageSvgInline": true,
@@ -4265,7 +4265,7 @@
                   {
                     "id": "image-block-mup8in1g-tkvr0",
                     "kind": "image",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/logo-footer.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-d8a003b9e66a45a82594-logo-footer.svg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageSvgInline": true,
@@ -4556,8 +4556,8 @@
                   {
                     "id": "header-mobile-logo",
                     "kind": "image",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/logo-mobile.svg",
-                    "imageMobileUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/logo-mobile.svg",
+                    "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe7798710d4fc765a123-logo-mobile.svg",
+                    "imageMobileUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe7798710d4fc765a123-logo-mobile.svg",
                     "imageAlt": "MAKAI",
                     "headerBrandMode": "logo",
                     "headerBrandText": "MAKAI",
@@ -4587,7 +4587,7 @@
             ]
           }
         ],
-        "headerMobileLogoUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/logo-mobile.svg"
+        "headerMobileLogoUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe7798710d4fc765a123-logo-mobile.svg"
       },
       {
         "id": "header-mobile-dialog-document",
@@ -4692,7 +4692,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-hero-bg.jpg",
+            "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-b6477aee2d7ea50b6696-lessons-hero-bg.jpg",
             "imagePosition": "center-center",
             "imageSize": "cover"
           }
@@ -4911,17 +4911,17 @@
                 "tableHeadings": [],
                 "tableRows": [
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                     "90 min.",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ],
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                     "&lt;6 People",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ],
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                     "12+ y/o",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ]
@@ -4932,7 +4932,7 @@
                     "title": "",
                     "meta": "90 min.",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                     "imageAlt": ""
                   },
                   {
@@ -4940,7 +4940,7 @@
                     "title": "",
                     "meta": "&lt;6 People",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                     "imageAlt": ""
                   },
                   {
@@ -4948,7 +4948,7 @@
                     "title": "",
                     "meta": "12+ y/o",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                     "imageAlt": ""
                   }
                 ],
@@ -5182,17 +5182,17 @@
                 "tableHeadings": [],
                 "tableRows": [
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                     "90 min.",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ],
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                     "&lt;6 People",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ],
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                     "12+ y/o",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ]
@@ -5203,7 +5203,7 @@
                     "title": "",
                     "meta": "90 min.",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                     "imageAlt": ""
                   },
                   {
@@ -5211,7 +5211,7 @@
                     "title": "",
                     "meta": "&lt;6 People",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                     "imageAlt": ""
                   },
                   {
@@ -5219,7 +5219,7 @@
                     "title": "",
                     "meta": "12+ y/o",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                     "imageAlt": ""
                   }
                 ],
@@ -5453,17 +5453,17 @@
                 "tableHeadings": [],
                 "tableRows": [
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                     "90 min.",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ],
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                     "&lt;6 People",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ],
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                     "12+ y/o",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ]
@@ -5474,7 +5474,7 @@
                     "title": "",
                     "meta": "90 min.",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                     "imageAlt": ""
                   },
                   {
@@ -5482,7 +5482,7 @@
                     "title": "",
                     "meta": "&lt;6 People",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                     "imageAlt": ""
                   },
                   {
@@ -5490,7 +5490,7 @@
                     "title": "",
                     "meta": "12+ y/o",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                     "imageAlt": ""
                   }
                 ],
@@ -5724,17 +5724,17 @@
                 "tableHeadings": [],
                 "tableRows": [
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                     "90 min.",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ],
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                     "&lt;6 People",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ],
                   [
-                    "wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                    "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                     "12+ y/o",
                     "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                   ]
@@ -5745,7 +5745,7 @@
                     "title": "",
                     "meta": "90 min.",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                     "imageAlt": ""
                   },
                   {
@@ -5753,7 +5753,7 @@
                     "title": "",
                     "meta": "&lt;6 People",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                     "imageAlt": ""
                   },
                   {
@@ -5761,7 +5761,7 @@
                     "title": "",
                     "meta": "12+ y/o",
                     "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                    "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                    "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                     "imageAlt": ""
                   }
                 ],
@@ -5994,7 +5994,7 @@
                   "medium": "1-2"
                 },
                 "background": {
-                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-01.jpg",
+                  "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-632d61cda6a92c99b8cd-lessons-01.jpg",
                   "position": "center center",
                   "size": "cover"
                 },
@@ -6049,17 +6049,17 @@
                     "tableHeadings": [],
                     "tableRows": [
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                         "90 min.",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ],
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                         "&lt;6 People",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ],
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                         "12+ y/o",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ]
@@ -6070,7 +6070,7 @@
                         "title": "",
                         "meta": "90 min.",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                         "imageAlt": ""
                       },
                       {
@@ -6078,7 +6078,7 @@
                         "title": "",
                         "meta": "&lt;6 People",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                         "imageAlt": ""
                       },
                       {
@@ -6086,7 +6086,7 @@
                         "title": "",
                         "meta": "12+ y/o",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                         "imageAlt": ""
                       }
                     ],
@@ -6322,7 +6322,7 @@
                   "medium": "1-2"
                 },
                 "background": {
-                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-02.jpg",
+                  "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-a96ccad909a9bc0abe31-lessons-02.jpg",
                   "position": "center center",
                   "size": "cover"
                 },
@@ -6381,17 +6381,17 @@
                     "tableHeadings": [],
                     "tableRows": [
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                         "90 min.",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ],
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                         "&lt;6 People",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ],
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                         "12+ y/o",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ]
@@ -6402,7 +6402,7 @@
                         "title": "",
                         "meta": "90 min.",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                         "imageAlt": ""
                       },
                       {
@@ -6410,7 +6410,7 @@
                         "title": "",
                         "meta": "&lt;6 People",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                         "imageAlt": ""
                       },
                       {
@@ -6418,7 +6418,7 @@
                         "title": "",
                         "meta": "12+ y/o",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                         "imageAlt": ""
                       }
                     ],
@@ -6651,7 +6651,7 @@
                   "medium": "1-2"
                 },
                 "background": {
-                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-03.jpg",
+                  "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-f503b60daeaa3bb69040-lessons-03.jpg",
                   "position": "center center",
                   "size": "cover"
                 },
@@ -6707,17 +6707,17 @@
                     "tableHeadings": [],
                     "tableRows": [
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                         "90 min.",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ],
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                         "&lt;6 People",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ],
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                         "12+ y/o",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ]
@@ -6728,7 +6728,7 @@
                         "title": "",
                         "meta": "90 min.",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                         "imageAlt": ""
                       },
                       {
@@ -6736,7 +6736,7 @@
                         "title": "",
                         "meta": "&lt;6 People",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                         "imageAlt": ""
                       },
                       {
@@ -6744,7 +6744,7 @@
                         "title": "",
                         "meta": "12+ y/o",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                         "imageAlt": ""
                       }
                     ],
@@ -6980,7 +6980,7 @@
                   "medium": "1-2"
                 },
                 "background": {
-                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-04.jpg",
+                  "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4f993028529bc8181688-lessons-04.jpg",
                   "position": "center center",
                   "size": "cover"
                 },
@@ -7039,17 +7039,17 @@
                     "tableHeadings": [],
                     "tableRows": [
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                         "90 min.",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ],
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                         "&lt;6 People",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ],
                       [
-                        "wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                        "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                         "12+ y/o",
                         "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
                       ]
@@ -7060,7 +7060,7 @@
                         "title": "",
                         "meta": "90 min.",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-01.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-6720c1f5226c60ea9aa3-lessons-table-01.svg",
                         "imageAlt": ""
                       },
                       {
@@ -7068,7 +7068,7 @@
                         "title": "",
                         "meta": "&lt;6 People",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-02.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e61ad6f66040eecfcea2-lessons-table-02.svg",
                         "imageAlt": ""
                       },
                       {
@@ -7076,7 +7076,7 @@
                         "title": "",
                         "meta": "12+ y/o",
                         "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam",
-                        "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-table-03.svg",
+                        "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e808759d3e71e11cc5de-lessons-table-03.svg",
                         "imageAlt": ""
                       }
                     ],
@@ -7703,7 +7703,7 @@
                   "large": "expand"
                 },
                 "background": {
-                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-cta-bg.jpg",
+                  "imageUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e0a0a99880cd8356f11a-lessons-cta-bg.jpg",
                   "position": "left center",
                   "size": "cover",
                   "parallax": {

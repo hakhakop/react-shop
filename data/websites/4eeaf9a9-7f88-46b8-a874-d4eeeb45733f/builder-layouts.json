@@ -172,7 +172,7 @@
               {
                 "id": "image-block-mtb3ilpx-j7jda",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                 "imageAlt": "",
                 "imageMaxWidth": 600,
                 "imageWidth": "600px",
@@ -200,7 +200,7 @@
               {
                 "id": "image-block-mtb3ilpx-wxqfx",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                 "imageAlt": "",
                 "imageMaxWidth": 1100,
                 "imageWidth": "1100px",
@@ -228,7 +228,7 @@
               {
                 "id": "image-block-mtb3ilpx-hwm9p",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                 "imageAlt": "",
                 "imageMaxWidth": 700,
                 "imageWidth": "700px",
@@ -256,7 +256,7 @@
               {
                 "id": "image-block-mtb3ilpx-6l9ad",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-04.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a7028100f92ef9cd75ba-background-square-04.png",
                 "imageAlt": "",
                 "imageMaxWidth": 950,
                 "imageWidth": "950px",
@@ -284,7 +284,7 @@
               {
                 "id": "image-block-mtb3ilpx-z185k",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-05.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-9002f80237833d08c93e-background-square-05.png",
                 "imageAlt": "",
                 "imageMaxWidth": 600,
                 "imageWidth": "600px",
@@ -319,14 +319,14 @@
               {
                 "id": "image-block-mtb3ilpx-qnemg",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-hero.jpg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-765ebcd707a1802deca3-home-hero.jpg",
                 "imageAlt": "",
                 "imageMaxWidth": 750,
                 "imageWidth": "750px",
                 "imageSvgColor": "emphasis",
                 "imageLoading": "eager",
                 "imageRatio": "natural",
-                "imageLinkUrl": "wp-content/uploads/yootheme/home-hero-video.mp4",
+                "imageLinkUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-ec4dd92d924952c9a9f5-home-hero-video.mp4",
                 "imageLinkTarget": "_self",
                 "imageShape": "rounded",
                 "imageBoxDecoration": "shadow",
@@ -348,7 +348,7 @@
               {
                 "id": "image-block-mtb3ilpx-7j8rd",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-play.svg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-85a18bab7e92419817dc-icon-play.svg",
                 "imageAlt": "",
                 "imageMaxWidth": 100,
                 "imageSvgColor": "emphasis",
@@ -513,7 +513,7 @@
                   {
                     "id": "yootheme-image-0-0-0-3",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                     "imageAlt": "",
                     "imageMaxWidth": 600,
                     "imageWidth": "600px",
@@ -541,7 +541,7 @@
                   {
                     "id": "yootheme-image-0-0-0-4",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                     "imageAlt": "",
                     "imageMaxWidth": 1100,
                     "imageWidth": "1100px",
@@ -569,7 +569,7 @@
                   {
                     "id": "yootheme-image-0-0-0-5",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                     "imageAlt": "",
                     "imageMaxWidth": 700,
                     "imageWidth": "700px",
@@ -597,7 +597,7 @@
                   {
                     "id": "yootheme-image-0-0-0-6",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-04.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a7028100f92ef9cd75ba-background-square-04.png",
                     "imageAlt": "",
                     "imageMaxWidth": 950,
                     "imageWidth": "950px",
@@ -625,7 +625,7 @@
                   {
                     "id": "yootheme-image-0-0-0-7",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-05.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-9002f80237833d08c93e-background-square-05.png",
                     "imageAlt": "",
                     "imageMaxWidth": 600,
                     "imageWidth": "600px",
@@ -699,14 +699,14 @@
                   {
                     "id": "yootheme-image-0-1-0-0",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-hero.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-765ebcd707a1802deca3-home-hero.jpg",
                     "imageAlt": "",
                     "imageMaxWidth": 750,
                     "imageWidth": "750px",
                     "imageSvgColor": "emphasis",
                     "imageLoading": "eager",
                     "imageRatio": "natural",
-                    "imageLinkUrl": "wp-content/uploads/yootheme/home-hero-video.mp4",
+                    "imageLinkUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-ec4dd92d924952c9a9f5-home-hero-video.mp4",
                     "imageLinkTarget": "_self",
                     "imageShape": "rounded",
                     "imageBoxDecoration": "shadow",
@@ -728,7 +728,7 @@
                   {
                     "id": "yootheme-image-0-1-0-1",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-play.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-85a18bab7e92419817dc-icon-play.svg",
                     "imageAlt": "",
                     "imageMaxWidth": 100,
                     "imageSvgColor": "emphasis",
@@ -845,7 +845,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-1-0-0-1-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-01.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-cb95abc92f7680db5d45-home-clients-01.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -866,7 +866,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-0-1-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-02.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-8e7ad49d281d2d1dec5a-home-clients-02.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -887,7 +887,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-0-1-2",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-03.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f58fef61ca42cf3fbf28-home-clients-03.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -908,7 +908,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-0-1-3",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-04.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-04ab87fa2f11cb652fda-home-clients-04.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -929,7 +929,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-0-1-4",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-05.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-79a898a79590e2708615-home-clients-05.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -950,7 +950,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-0-1-5",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-06.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a840d7ec4155a7f3bf5c-home-clients-06.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -1101,7 +1101,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-1-0-0-1-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-01.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-cb95abc92f7680db5d45-home-clients-01.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -1123,7 +1123,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-0-1-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-02.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-8e7ad49d281d2d1dec5a-home-clients-02.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -1145,7 +1145,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-0-1-2",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-03.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f58fef61ca42cf3fbf28-home-clients-03.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -1167,7 +1167,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-0-1-3",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-04.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-04ab87fa2f11cb652fda-home-clients-04.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -1189,7 +1189,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-0-1-4",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-05.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-79a898a79590e2708615-home-clients-05.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -1211,7 +1211,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-0-1-5",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-clients-06.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a840d7ec4155a7f3bf5c-home-clients-06.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -1439,7 +1439,7 @@
               {
                 "id": "image-block-mtb3ilpx-m87ef",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-integrate-floating-icon.svg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f806de37c6bf6c842f84-home-feature-integrate-floating-icon.svg",
                 "imageAlt": "",
                 "imageSvgInline": true,
                 "imageSvgColor": "emphasis",
@@ -1483,7 +1483,7 @@
                 "title": "Integrate",
                 "eyebrow": "",
                 "body": "Lorem ipsum dolo nonumy eirmod tempor<br class=\"uk-visible@m\"> invidunt ut labore et magna aliquyam.",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-integrate.svg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-c43aa34f7c676494e174-home-feature-integrate.svg",
                 "imageAlt": "Integrate",
                 "imageWidth": "280px",
                 "imageSvgInline": true,
@@ -1559,7 +1559,7 @@
               {
                 "id": "image-block-mtb3ilpx-jbz8w",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-automate-floating-icon.svg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-095fa94a1d0e3c0c34ef-home-feature-automate-floating-icon.svg",
                 "imageAlt": "",
                 "imageSvgInline": true,
                 "imageSvgColor": "emphasis",
@@ -1600,7 +1600,7 @@
                 "title": "Automate",
                 "eyebrow": "",
                 "body": "Lorem ipsum dolo nonumy eirmod tempor<br class=\"uk-visible@m\"> invidunt ut labore et magna aliquyam.",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-automate.svg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-c453659bffbbe20bbbaa-home-feature-automate.svg",
                 "imageAlt": "Automate",
                 "imageMaxWidth": 280,
                 "imageWidth": "280px",
@@ -1677,7 +1677,7 @@
               {
                 "id": "image-block-mtb3ilpx-kwg0j",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-innovate-floating-icon.svg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-e28a1572876c96792456-home-feature-innovate-floating-icon.svg",
                 "imageAlt": "",
                 "imageSvgInline": true,
                 "imageSvgColor": "emphasis",
@@ -1718,7 +1718,7 @@
                 "title": "Innovate",
                 "eyebrow": "",
                 "body": "Lorem ipsum dolo nonumy eirmod tempor<br class=\"uk-visible@s\"> invidunt ut labore et magna aliquyam.",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-innovate.svg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-525d8dfde19c8aa246f1-home-feature-innovate.svg",
                 "imageAlt": "Innovate",
                 "imageMaxWidth": 280,
                 "imageWidth": "280px",
@@ -1917,7 +1917,7 @@
                   {
                     "id": "yootheme-image-2-1-0-0",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-integrate-floating-icon.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f806de37c6bf6c842f84-home-feature-integrate-floating-icon.svg",
                     "imageAlt": "",
                     "imageSvgInline": true,
                     "imageSvgColor": "emphasis",
@@ -1961,7 +1961,7 @@
                     "title": "Integrate",
                     "eyebrow": "",
                     "body": "Lorem ipsum dolo nonumy eirmod tempor<br class=\"uk-visible@m\"> invidunt ut labore et magna aliquyam.",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-integrate.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-c43aa34f7c676494e174-home-feature-integrate.svg",
                     "imageAlt": "Integrate",
                     "imageWidth": "280px",
                     "imageSvgInline": true,
@@ -2038,7 +2038,7 @@
                   {
                     "id": "yootheme-image-2-1-1-0",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-automate-floating-icon.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-095fa94a1d0e3c0c34ef-home-feature-automate-floating-icon.svg",
                     "imageAlt": "",
                     "imageSvgInline": true,
                     "imageSvgColor": "emphasis",
@@ -2079,7 +2079,7 @@
                     "title": "Automate",
                     "eyebrow": "",
                     "body": "Lorem ipsum dolo nonumy eirmod tempor<br class=\"uk-visible@m\"> invidunt ut labore et magna aliquyam.",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-automate.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-c453659bffbbe20bbbaa-home-feature-automate.svg",
                     "imageAlt": "Automate",
                     "imageMaxWidth": 280,
                     "imageWidth": "280px",
@@ -2159,7 +2159,7 @@
                   {
                     "id": "yootheme-image-2-1-2-0",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-innovate-floating-icon.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-e28a1572876c96792456-home-feature-innovate-floating-icon.svg",
                     "imageAlt": "",
                     "imageSvgInline": true,
                     "imageSvgColor": "emphasis",
@@ -2200,7 +2200,7 @@
                     "title": "Innovate",
                     "eyebrow": "",
                     "body": "Lorem ipsum dolo nonumy eirmod tempor<br class=\"uk-visible@s\"> invidunt ut labore et magna aliquyam.",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-feature-innovate.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-525d8dfde19c8aa246f1-home-feature-innovate.svg",
                     "imageAlt": "Innovate",
                     "imageMaxWidth": 280,
                     "imageWidth": "280px",
@@ -2393,7 +2393,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-3-0-0-2-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-deployment.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f6ff01f9810323c23475-icon-deployment.svg",
                     "imageAlt": "Հեշտ տեղակայումներ",
                     "title": "Հեշտ տեղակայումներ",
                     "meta": "",
@@ -2420,7 +2420,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-2-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-automation.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-57aae0878701c76c4446-icon-automation.svg",
                     "imageAlt": "Ընդլայնվող ավտոմատացում",
                     "title": "Ընդլայնվող ավտոմատացում",
                     "meta": "",
@@ -2447,7 +2447,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-2-2",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-ci-cd.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-4167b03872f9a3cb3ba8-icon-ci-cd.svg",
                     "imageAlt": "Շարունակական ինտեգրում",
                     "title": "Շարունակական ինտեգրում",
                     "meta": "",
@@ -2474,7 +2474,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-2-3",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-infrastructure.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d071249f1ded6250977b-icon-infrastructure.svg",
                     "imageAlt": "መሰረተ ልማት",
                     "title": "መሰረተ ልማት",
                     "meta": "",
@@ -2501,7 +2501,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-2-4",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-security.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-071cb63003dba305fc2c-icon-security.svg",
                     "imageAlt": "Անվտանգություն",
                     "title": "Անվտանգություն",
                     "meta": "",
@@ -2528,7 +2528,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-2-5",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-integrations.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d68d04e636070828ceda-icon-integrations.svg",
                     "imageAlt": "Անխափան ինտեգրացիա",
                     "title": "Անխափան ինտեգրացիա",
                     "meta": "",
@@ -2555,7 +2555,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-2-6",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-automated-testing.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-73fc3ed76f8688887f61-icon-automated-testing.svg",
                     "imageAlt": "Ավտոմատացված փորձարկում",
                     "title": "Ավտոմատացված փորձարկում",
                     "meta": "",
@@ -2582,7 +2582,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-2-7",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-cloud-storage.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-c47d88dd2ece6d715af2-icon-cloud-storage.svg",
                     "imageAlt": "Ամպային պահեստ",
                     "title": "Ամպային պահեստ",
                     "meta": "",
@@ -2703,7 +2703,7 @@
               {
                 "id": "image-block-mtb3ilpy-c49m0",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-05.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-9002f80237833d08c93e-background-square-05.png",
                 "imageAlt": "",
                 "imageMaxWidth": 1000,
                 "imageWidth": "1000px",
@@ -2730,7 +2730,7 @@
               {
                 "id": "image-block-mtb3ilpy-xd04r",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                 "imageAlt": "",
                 "imageMaxWidth": 600,
                 "imageWidth": "600px",
@@ -2850,7 +2850,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-3-0-0-2-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-deployment.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f6ff01f9810323c23475-icon-deployment.svg",
                         "imageAlt": "Հեշտ տեղակայումներ",
                         "title": "Հեշտ տեղակայումներ",
                         "meta": "",
@@ -2878,7 +2878,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-2-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-automation.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-57aae0878701c76c4446-icon-automation.svg",
                         "imageAlt": "Ընդլայնվող ավտոմատացում",
                         "title": "Ընդլայնվող ավտոմատացում",
                         "meta": "",
@@ -2906,7 +2906,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-2-2",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-ci-cd.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-4167b03872f9a3cb3ba8-icon-ci-cd.svg",
                         "imageAlt": "Շարունակական ինտեգրում",
                         "title": "Շարունակական ինտեգրում",
                         "meta": "",
@@ -2934,7 +2934,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-2-3",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-infrastructure.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d071249f1ded6250977b-icon-infrastructure.svg",
                         "imageAlt": "መሰረተ ልማት",
                         "title": "መሰረተ ልማት",
                         "meta": "",
@@ -2962,7 +2962,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-2-4",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-security.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-071cb63003dba305fc2c-icon-security.svg",
                         "imageAlt": "Անվտանգություն",
                         "title": "Անվտանգություն",
                         "meta": "",
@@ -2990,7 +2990,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-2-5",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-integrations.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d68d04e636070828ceda-icon-integrations.svg",
                         "imageAlt": "Անխափան ինտեգրացիա",
                         "title": "Անխափան ինտեգրացիա",
                         "meta": "",
@@ -3018,7 +3018,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-2-6",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-automated-testing.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-73fc3ed76f8688887f61-icon-automated-testing.svg",
                         "imageAlt": "Ավտոմատացված փորձարկում",
                         "title": "Ավտոմատացված փորձարկում",
                         "meta": "",
@@ -3046,7 +3046,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-2-7",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/icon-cloud-storage.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-c47d88dd2ece6d715af2-icon-cloud-storage.svg",
                         "imageAlt": "Ամպային պահեստ",
                         "title": "Ամպային պահեստ",
                         "meta": "",
@@ -3179,7 +3179,7 @@
                   {
                     "id": "yootheme-image-3-1-0-0",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-05.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-9002f80237833d08c93e-background-square-05.png",
                     "imageAlt": "",
                     "imageMaxWidth": 1000,
                     "imageWidth": "1000px",
@@ -3206,7 +3206,7 @@
                   {
                     "id": "yootheme-image-3-1-0-1",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                     "imageAlt": "",
                     "imageMaxWidth": 600,
                     "imageWidth": "600px",
@@ -3824,7 +3824,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-5-1-0-0-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-cta-01.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-dbe266bb4fd1dc9e3319-home-cta-01.svg",
                     "imageAlt": "Նավարկեք ավելի արագ <br class=\"uk-visible@s\"> առաջատար DevOps հարթակի միջոցով",
                     "title": "Նավարկեք ավելի արագ <br class=\"uk-visible@s\"> առաջատար DevOps հարթակի միջոցով",
                     "meta": "",
@@ -3853,7 +3853,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-5-1-0-0-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-cta-02.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0a6657de9b6cdfe85043-home-cta-02.svg",
                     "imageAlt": "DevStack Enterprise-ի անսահման առավելությունները",
                     "title": "DevStack Enterprise-ի անսահման առավելությունները",
                     "meta": "",
@@ -3972,7 +3972,7 @@
               {
                 "id": "image-block-mtb3ilpy-ln87g",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                 "imageAlt": "",
                 "imageMaxWidth": 800,
                 "imageWidth": "800px",
@@ -3999,7 +3999,7 @@
               {
                 "id": "image-block-mtb3ilpy-2ybvp",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-05.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-9002f80237833d08c93e-background-square-05.png",
                 "imageAlt": "",
                 "imageMaxWidth": 1000,
                 "imageWidth": "1000px",
@@ -4100,7 +4100,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-5-1-0-0-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-cta-01.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-dbe266bb4fd1dc9e3319-home-cta-01.svg",
                         "imageAlt": "Նավարկեք ավելի արագ <br class=\"uk-visible@s\"> առաջատար DevOps հարթակի միջոցով",
                         "title": "Նավարկեք ավելի արագ <br class=\"uk-visible@s\"> առաջատար DevOps հարթակի միջոցով",
                         "meta": "",
@@ -4130,7 +4130,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-5-1-0-0-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/home-cta-02.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0a6657de9b6cdfe85043-home-cta-02.svg",
                         "imageAlt": "DevStack Enterprise-ի անսահման առավելությունները",
                         "title": "DevStack Enterprise-ի անսահման առավելությունները",
                         "meta": "",
@@ -4261,7 +4261,7 @@
                   {
                     "id": "yootheme-image-5-2-0-0",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                     "imageAlt": "",
                     "imageMaxWidth": 800,
                     "imageWidth": "800px",
@@ -4288,7 +4288,7 @@
                   {
                     "id": "yootheme-image-5-2-0-1",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-05.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-9002f80237833d08c93e-background-square-05.png",
                     "imageAlt": "",
                     "imageMaxWidth": 1000,
                     "imageWidth": "1000px",
@@ -5236,7 +5236,7 @@
               {
                 "id": "image-block-mtd4tdeu-d3d75",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 900,
@@ -5274,7 +5274,7 @@
               {
                 "id": "image-block-mtd4tdeu-48wvu",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 600,
@@ -5496,7 +5496,7 @@
                   {
                     "id": "image-block-mtd4tdeu-e83aq",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 900,
@@ -5534,7 +5534,7 @@
                   {
                     "id": "image-block-mtd4tdeu-na9t0",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 600,
@@ -6862,7 +6862,7 @@
               {
                 "id": "image-block-mtd4tdev-s1r9p",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/logo.svg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-bed6ea7f9fc062d0a680-logo.svg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageRatio": "natural",
@@ -6979,7 +6979,7 @@
                   {
                     "id": "image-block-mtd4tdev-mvqq6",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/logo.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-bed6ea7f9fc062d0a680-logo.svg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageRatio": "natural",
@@ -7335,7 +7335,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-0-0-1-0-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-hero-01.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-ed8c45a6f7ff891d8149-about-hero-01.jpg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -7355,7 +7355,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-0-0-1-0-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-hero-02.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-ae8476c0d21fd7953d10-about-hero-02.jpg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -7375,7 +7375,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-0-0-1-0-2",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-hero-03.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-70f02c68cb94e43b7d69-about-hero-03.jpg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -7395,7 +7395,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-0-0-1-0-3",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-hero-04.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-779b0fadef8a34497f8f-about-hero-04.jpg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -7517,7 +7517,7 @@
               {
                 "id": "image-block-mtdbugiw-g6yne",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 600,
@@ -7559,7 +7559,7 @@
               {
                 "id": "image-block-mtdbugiw-9nhpk",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 1100,
@@ -7760,7 +7760,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-0-0-1-0-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-hero-01.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-ed8c45a6f7ff891d8149-about-hero-01.jpg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -7780,7 +7780,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-0-0-1-0-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-hero-02.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-ae8476c0d21fd7953d10-about-hero-02.jpg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -7800,7 +7800,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-0-0-1-0-2",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-hero-03.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-70f02c68cb94e43b7d69-about-hero-03.jpg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -7820,7 +7820,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-0-0-1-0-3",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-hero-04.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-779b0fadef8a34497f8f-about-hero-04.jpg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -7955,7 +7955,7 @@
                   {
                     "id": "image-block-mtdbugix-phdjz",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 600,
@@ -7997,7 +7997,7 @@
                   {
                     "id": "image-block-mtdbugix-k5mzh",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 1100,
@@ -8382,7 +8382,7 @@
               {
                 "id": "image-block-mtdbugix-v0zja",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 1050,
@@ -8420,7 +8420,7 @@
               {
                 "id": "image-block-mtdbugix-5lhtt",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 600,
@@ -8809,7 +8809,7 @@
                   {
                     "id": "image-block-mtdbugix-url59",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-03.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a3d07687059ee9318d86-background-square-03.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 1050,
@@ -8847,7 +8847,7 @@
                   {
                     "id": "image-block-mtdbugix-w7q7c",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 600,
@@ -9499,7 +9499,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-impressions-01.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-fa9120bf43a863b393ea-about-impressions-01.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -9509,7 +9509,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-impressions-02.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-71c2131eba4c3620f0db-about-impressions-02.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -9519,7 +9519,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-impressions-03.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df0e1800752281b25073-about-impressions-03.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -9529,7 +9529,7 @@
                     "title": "",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-impressions-04.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0db6274de345c1e0115e-about-impressions-04.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -9703,7 +9703,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-impressions-01.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-fa9120bf43a863b393ea-about-impressions-01.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -9713,7 +9713,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-impressions-02.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-71c2131eba4c3620f0db-about-impressions-02.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -9723,7 +9723,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-impressions-03.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df0e1800752281b25073-about-impressions-03.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -9733,7 +9733,7 @@
                         "title": "",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-impressions-04.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0db6274de345c1e0115e-about-impressions-04.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -9924,7 +9924,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-4-0-0-2-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-01.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-77da3e21795560d51a81-about-team-01.jpg",
                     "imageAlt": "Մայք Մարինելլի",
                     "title": "Մայք Մարինելլի",
                     "meta": "Գլխավոր տնօրեն և համահիմնադիր",
@@ -9951,7 +9951,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-02.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d97e7a0e4e00490243dc-about-team-02.jpg",
                     "imageAlt": "Carrie Anderson",
                     "title": "Carrie Anderson",
                     "meta": "Գլխավոր տնօրեն և համահիմնադիր",
@@ -9978,7 +9978,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-2",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-03.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-eaa7b5af547160003647-about-team-03.jpg",
                     "imageAlt": "Ջեյսոն Օ'Բրայան",
                     "title": "Jason O&#39;Bryan",
                     "meta": "Փոխնախագահ, Ռազմավարական ծրագրեր",
@@ -10005,7 +10005,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-3",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-04.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-90d85cd68ad89e7318fc-about-team-04.jpg",
                     "imageAlt": "Ալիս Բալլինգեր",
                     "title": "Ալիս Բալլինգեր",
                     "meta": "General Counsel",
@@ -10032,7 +10032,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-4",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-05.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-7ecbc93bc10cd45cae51-about-team-05.jpg",
                     "imageAlt": "Սինտիա Ուանդիա",
                     "title": "Սինտիա Ուանդիա",
                     "meta": "Կապի գծով փոխտնօրեն",
@@ -10059,7 +10059,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-5",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-06.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-22b463cb4d9089cc0536-about-team-06.jpg",
                     "imageAlt": "Թայլեր Միլլեր",
                     "title": "Թայլեր Միլլեր",
                     "meta": "Կորպորատիվ մարքեթինգ",
@@ -10086,7 +10086,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-6",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-07.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0f4c2fcefb75df926cd7-about-team-07.jpg",
                     "imageAlt": "Քիթ Ռիչարդսոն",
                     "title": "Քիթ Ռիչարդսոն",
                     "meta": "Chief Technology Officer",
@@ -10113,7 +10113,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-2-7",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-08.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-baa0a3f53c1c12af34ce-about-team-08.jpg",
                     "imageAlt": "Թոմ Էմերսոն",
                     "title": "Թոմ Էմերսոն",
                     "meta": "Գլխավոր ֆինանսական տնօրեն",
@@ -10240,7 +10240,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-4-0-0-3-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-01.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-77da3e21795560d51a81-about-team-01.jpg",
                     "imageAlt": "Մայք Մարինելլի",
                     "title": "Մայք Մարինելլի",
                     "meta": "Գլխավոր տնօրեն և համահիմնադիր",
@@ -10267,7 +10267,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-3-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-02.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d97e7a0e4e00490243dc-about-team-02.jpg",
                     "imageAlt": "Carrie Anderson",
                     "title": "Carrie Anderson",
                     "meta": "Գլխավոր տնօրեն և համահիմնադիր",
@@ -10294,7 +10294,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-3-2",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-03.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-eaa7b5af547160003647-about-team-03.jpg",
                     "imageAlt": "Ջեյսոն Օ'Բրայան",
                     "title": "Jason O&#39;Bryan",
                     "meta": "Փոխնախագահ, Ռազմավարական ծրագրեր",
@@ -10321,7 +10321,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-3-3",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-04.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-90d85cd68ad89e7318fc-about-team-04.jpg",
                     "imageAlt": "Ալիս Բալլինգեր",
                     "title": "Ալիս Բալլինգեր",
                     "meta": "General Counsel",
@@ -10348,7 +10348,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-3-4",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-05.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-7ecbc93bc10cd45cae51-about-team-05.jpg",
                     "imageAlt": "Սինտիա Ուանդիա",
                     "title": "Սինտիա Ուանդիա",
                     "meta": "Կապի գծով փոխտնօրեն",
@@ -10375,7 +10375,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-3-5",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-06.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-22b463cb4d9089cc0536-about-team-06.jpg",
                     "imageAlt": "Թայլեր Միլլեր",
                     "title": "Թայլեր Միլլեր",
                     "meta": "Կորպորատիվ մարքեթինգ",
@@ -10402,7 +10402,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-3-6",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-07.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0f4c2fcefb75df926cd7-about-team-07.jpg",
                     "imageAlt": "Քիթ Ռիչարդսոն",
                     "title": "Քիթ Ռիչարդսոն",
                     "meta": "Chief Technology Officer",
@@ -10429,7 +10429,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-4-0-0-3-7",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-08.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-baa0a3f53c1c12af34ce-about-team-08.jpg",
                     "imageAlt": "Թոմ Էմերսոն",
                     "title": "Թոմ Էմերսոն",
                     "meta": "Գլխավոր ֆինանսական տնօրեն",
@@ -10550,7 +10550,7 @@
               {
                 "id": "image-block-mtdbugiy-l3csy",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 550,
@@ -10673,7 +10673,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-4-0-0-2-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-01.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-77da3e21795560d51a81-about-team-01.jpg",
                         "imageAlt": "Մայք Մարինելլի",
                         "title": "Մայք Մարինելլի",
                         "meta": "Գլխավոր տնօրեն և համահիմնադիր",
@@ -10700,7 +10700,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-02.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d97e7a0e4e00490243dc-about-team-02.jpg",
                         "imageAlt": "Carrie Anderson",
                         "title": "Carrie Anderson",
                         "meta": "Գլխավոր տնօրեն և համահիմնադիր",
@@ -10727,7 +10727,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-2",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-03.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-eaa7b5af547160003647-about-team-03.jpg",
                         "imageAlt": "Ջեյսոն Օ'Բրայան",
                         "title": "Jason O&#39;Bryan",
                         "meta": "Փոխնախագահ, Ռազմավարական ծրագրեր",
@@ -10754,7 +10754,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-3",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-04.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-90d85cd68ad89e7318fc-about-team-04.jpg",
                         "imageAlt": "Ալիս Բալլինգեր",
                         "title": "Ալիս Բալլինգեր",
                         "meta": "General Counsel",
@@ -10781,7 +10781,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-4",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-05.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-7ecbc93bc10cd45cae51-about-team-05.jpg",
                         "imageAlt": "Սինտիա Ուանդիա",
                         "title": "Սինտիա Ուանդիա",
                         "meta": "Կապի գծով փոխտնօրեն",
@@ -10808,7 +10808,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-5",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-06.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-22b463cb4d9089cc0536-about-team-06.jpg",
                         "imageAlt": "Թայլեր Միլլեր",
                         "title": "Թայլեր Միլլեր",
                         "meta": "Կորպորատիվ մարքեթինգ",
@@ -10835,7 +10835,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-6",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-07.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0f4c2fcefb75df926cd7-about-team-07.jpg",
                         "imageAlt": "Քիթ Ռիչարդսոն",
                         "title": "Քիթ Ռիչարդսոն",
                         "meta": "Chief Technology Officer",
@@ -10862,7 +10862,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-2-7",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-08.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-baa0a3f53c1c12af34ce-about-team-08.jpg",
                         "imageAlt": "Թոմ Էմերսոն",
                         "title": "Թոմ Էմերսոն",
                         "meta": "Գլխավոր ֆինանսական տնօրեն",
@@ -10989,7 +10989,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-4-0-0-3-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-01.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-77da3e21795560d51a81-about-team-01.jpg",
                         "imageAlt": "Մայք Մարինելլի",
                         "title": "Մայք Մարինելլի",
                         "meta": "Գլխավոր տնօրեն և համահիմնադիր",
@@ -11016,7 +11016,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-3-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-02.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d97e7a0e4e00490243dc-about-team-02.jpg",
                         "imageAlt": "Carrie Anderson",
                         "title": "Carrie Anderson",
                         "meta": "Գլխավոր տնօրեն և համահիմնադիր",
@@ -11043,7 +11043,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-3-2",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-03.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-eaa7b5af547160003647-about-team-03.jpg",
                         "imageAlt": "Ջեյսոն Օ'Բրայան",
                         "title": "Jason O&#39;Bryan",
                         "meta": "Փոխնախագահ, Ռազմավարական ծրագրեր",
@@ -11070,7 +11070,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-3-3",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-04.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-90d85cd68ad89e7318fc-about-team-04.jpg",
                         "imageAlt": "Ալիս Բալլինգեր",
                         "title": "Ալիս Բալլինգեր",
                         "meta": "General Counsel",
@@ -11097,7 +11097,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-3-4",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-05.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-7ecbc93bc10cd45cae51-about-team-05.jpg",
                         "imageAlt": "Սինտիա Ուանդիա",
                         "title": "Սինտիա Ուանդիա",
                         "meta": "Կապի գծով փոխտնօրեն",
@@ -11124,7 +11124,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-3-5",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-06.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-22b463cb4d9089cc0536-about-team-06.jpg",
                         "imageAlt": "Թայլեր Միլլեր",
                         "title": "Թայլեր Միլլեր",
                         "meta": "Կորպորատիվ մարքեթինգ",
@@ -11151,7 +11151,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-3-6",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-07.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0f4c2fcefb75df926cd7-about-team-07.jpg",
                         "imageAlt": "Քիթ Ռիչարդսոն",
                         "title": "Քիթ Ռիչարդսոն",
                         "meta": "Chief Technology Officer",
@@ -11178,7 +11178,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-4-0-0-3-7",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-team-08.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-baa0a3f53c1c12af34ce-about-team-08.jpg",
                         "imageAlt": "Թոմ Էմերսոն",
                         "title": "Թոմ Էմերսոն",
                         "meta": "Գլխավոր ֆինանսական տնօրեն",
@@ -11299,7 +11299,7 @@
                   {
                     "id": "image-block-mtdbugiy-e70n1",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 550,
@@ -11462,7 +11462,7 @@
                     "title": "",
                     "meta": "Սայմոն Լեյն",
                     "text": "„Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna.“",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-quotes-01.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f31469bdf3b18e7e75e8-about-quotes-01.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -11482,7 +11482,7 @@
                     "title": "",
                     "meta": "Լիզզի Գրիֆիթս",
                     "text": "„Sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.“",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-quotes-02.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-866caced586884821454-about-quotes-02.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -11502,7 +11502,7 @@
                     "title": "",
                     "meta": "Դենի Կուրիե",
                     "text": "„At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata. “",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-quotes-03.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-6c27c533143c41097aa4-about-quotes-03.jpg",
                     "imageAlt": "",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -11667,7 +11667,7 @@
                         "title": "",
                         "meta": "Սայմոն Լեյն",
                         "text": "„Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna.“",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-quotes-01.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f31469bdf3b18e7e75e8-about-quotes-01.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -11687,7 +11687,7 @@
                         "title": "",
                         "meta": "Լիզզի Գրիֆիթս",
                         "text": "„Sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.“",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-quotes-02.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-866caced586884821454-about-quotes-02.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -11707,7 +11707,7 @@
                         "title": "",
                         "meta": "Դենի Կուրիե",
                         "text": "„At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata. “",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-quotes-03.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-6c27c533143c41097aa4-about-quotes-03.jpg",
                         "imageAlt": "",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -11956,7 +11956,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-6-0-1-0-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-01.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d000b63bdca2cef509c8-about-partner-logo-01.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -11976,7 +11976,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-02.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-e6f78deddab575ad24cb-about-partner-logo-02.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -11996,7 +11996,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-2",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-03.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-be47f23d7df1cc9bbb9c-about-partner-logo-03.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12016,7 +12016,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-3",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-04.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-97a7275246bfb785edd2-about-partner-logo-04.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12036,7 +12036,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-4",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-05.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-80463c306d5f18195cbc-about-partner-logo-05.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12056,7 +12056,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-5",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-06.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-6494832f79aa21a06f71-about-partner-logo-06.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12076,7 +12076,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-6",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-07.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-e1a7cb3d2a48146cc957-about-partner-logo-07.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12096,7 +12096,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-7",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-08.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-736932d9b828b25e754d-about-partner-logo-08.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12116,7 +12116,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-8",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-09.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f2cdd371034c07ef2241-about-partner-logo-09.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12136,7 +12136,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-9",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-10.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-08c338fcd36f1c0dd62c-about-partner-logo-10.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12156,7 +12156,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-6-0-1-0-10",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-11.svg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-239e0f3a04c1c1e316d9-about-partner-logo-11.svg",
                     "imageAlt": "",
                     "title": "",
                     "meta": "",
@@ -12442,7 +12442,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-6-0-1-0-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-01.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-d000b63bdca2cef509c8-about-partner-logo-01.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12462,7 +12462,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-02.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-e6f78deddab575ad24cb-about-partner-logo-02.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12482,7 +12482,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-2",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-03.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-be47f23d7df1cc9bbb9c-about-partner-logo-03.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12502,7 +12502,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-3",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-04.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-97a7275246bfb785edd2-about-partner-logo-04.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12522,7 +12522,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-4",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-05.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-80463c306d5f18195cbc-about-partner-logo-05.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12542,7 +12542,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-5",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-06.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-6494832f79aa21a06f71-about-partner-logo-06.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12562,7 +12562,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-6",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-07.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-e1a7cb3d2a48146cc957-about-partner-logo-07.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12582,7 +12582,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-7",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-08.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-736932d9b828b25e754d-about-partner-logo-08.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12602,7 +12602,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-8",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-09.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f2cdd371034c07ef2241-about-partner-logo-09.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12622,7 +12622,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-9",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-10.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-08c338fcd36f1c0dd62c-about-partner-logo-10.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -12642,7 +12642,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-6-0-1-0-10",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/about-partner-logo-11.svg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-239e0f3a04c1c1e316d9-about-partner-logo-11.svg",
                         "imageAlt": "",
                         "title": "",
                         "meta": "",
@@ -13177,7 +13177,7 @@
               {
                 "id": "image-block-mtdco577-mmfd4",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-hero.jpg",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-6c0978c3f90a088076f9-our-story-hero.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 900,
@@ -13220,7 +13220,7 @@
               {
                 "id": "image-block-mtdco577-x4nib",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 1100,
@@ -13259,7 +13259,7 @@
               {
                 "id": "image-block-mtdco577-3cwbl",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 600,
@@ -13298,7 +13298,7 @@
               {
                 "id": "image-block-mtdco577-2c72e",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-05.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-9002f80237833d08c93e-background-square-05.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 600,
@@ -13337,7 +13337,7 @@
               {
                 "id": "image-block-mtdco577-f917v",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-04.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a7028100f92ef9cd75ba-background-square-04.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 900,
@@ -13485,7 +13485,7 @@
                   {
                     "id": "image-block-mtdco577-k8mex",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-hero.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-6c0978c3f90a088076f9-our-story-hero.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 900,
@@ -13528,7 +13528,7 @@
                   {
                     "id": "image-block-mtdco577-lm6q1",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 1100,
@@ -13567,7 +13567,7 @@
                   {
                     "id": "image-block-mtdco577-nktwa",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-01.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-df3bd3ea78facfa09c11-background-square-01.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 600,
@@ -13606,7 +13606,7 @@
                   {
                     "id": "image-block-mtdco577-bonlo",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-05.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-9002f80237833d08c93e-background-square-05.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 600,
@@ -13645,7 +13645,7 @@
                   {
                     "id": "image-block-mtdco577-j4g00",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-04.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-a7028100f92ef9cd75ba-background-square-04.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 900,
@@ -13774,7 +13774,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-1-0-1-0-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2021.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0d8525f5a38205b5aa0a-our-story-timeline-2021.jpg",
                     "imageAlt": "Մեր առաջին գրասենյակը Միացյալ Նահանգներից դուրս",
                     "title": "Մեր առաջին գրասենյակը Միացյալ Նահանգներից դուրս",
                     "meta": "",
@@ -13945,7 +13945,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-1-2-1-0-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2020-01.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-949959f3a8f57ec7b651-our-story-timeline-2020-01.jpg",
                     "imageAlt": "Մենք տեղափոխվեցինք մեր նոր կենտրոնական գրասենյակ",
                     "title": "Մենք տեղափոխվեցինք մեր նոր կենտրոնական գրասենյակ",
                     "meta": "",
@@ -13972,7 +13972,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-2-1-0-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2020-02.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-fd56f9ec1f5f023c748b-our-story-timeline-2020-02.jpg",
                     "imageAlt": "Մենք հասանք 50 000 հաճախորդի նշաձողին",
                     "title": "Մենք հասանք 50 000 հաճախորդի նշաձողին",
                     "meta": "",
@@ -14143,7 +14143,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-1-4-1-0-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2018.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-38764ae99c26215cbbc6-our-story-timeline-2018.jpg",
                     "imageAlt": "Աշխատակիցների թիվը գերազանցում է 100-ը",
                     "title": "Աշխատակիցների թիվը գերազանցում է 100-ը",
                     "meta": "",
@@ -14366,7 +14366,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-6-1-0-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2017.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-b42a13620965ff51caf2-our-story-timeline-2017.jpg",
                     "imageAlt": "Մեր առաջին ուղևորությունը բոլոր աշխատակիցների հետ",
                     "title": "Մեր առաջին ուղևորությունը բոլոր աշխատակիցների հետ",
                     "meta": "",
@@ -14508,7 +14508,7 @@
               {
                 "id": "image-block-mtdco578-xdpc7",
                 "kind": "image",
-                "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 700,
@@ -14582,7 +14582,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-1-8-1-0-0",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2016-01.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-abd0a79aef5288fd88ff-our-story-timeline-2016-01.jpg",
                     "imageAlt": "Մենք հիմնեցինք DevStack-ը",
                     "title": "Մենք հիմնեցինք DevStack-ը",
                     "meta": "",
@@ -14609,7 +14609,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-8-1-0-1",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2016-02.jpg",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-892fa90d413f9dd35a7e-our-story-timeline-2016-02.jpg",
                     "imageAlt": "DevStack-ը հասնում է 10 000 ծրագրավորողի",
                     "title": "DevStack-ը հասնում է 10 000 ծրագրավորողի",
                     "meta": "",
@@ -14810,7 +14810,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-1-0-1-0-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2021.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-0d8525f5a38205b5aa0a-our-story-timeline-2021.jpg",
                         "imageAlt": "Մեր առաջին գրասենյակը Միացյալ Նահանգներից դուրս",
                         "title": "Մեր առաջին գրասենյակը Միացյալ Նահանգներից դուրս",
                         "meta": "",
@@ -15036,7 +15036,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-1-2-1-0-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2020-01.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-949959f3a8f57ec7b651-our-story-timeline-2020-01.jpg",
                         "imageAlt": "Մենք տեղափոխվեցինք մեր նոր կենտրոնական գրասենյակ",
                         "title": "Մենք տեղափոխվեցինք մեր նոր կենտրոնական գրասենյակ",
                         "meta": "",
@@ -15063,7 +15063,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-2-1-0-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2020-02.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-fd56f9ec1f5f023c748b-our-story-timeline-2020-02.jpg",
                         "imageAlt": "Մենք հասանք 50 000 հաճախորդի նշաձողին",
                         "title": "Մենք հասանք 50 000 հաճախորդի նշաձողին",
                         "meta": "",
@@ -15289,7 +15289,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-1-4-1-0-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2018.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-38764ae99c26215cbbc6-our-story-timeline-2018.jpg",
                         "imageAlt": "Աշխատակիցների թիվը գերազանցում է 100-ը",
                         "title": "Աշխատակիցների թիվը գերազանցում է 100-ը",
                         "meta": "",
@@ -15567,7 +15567,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-6-1-0-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2017.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-b42a13620965ff51caf2-our-story-timeline-2017.jpg",
                         "imageAlt": "Մեր առաջին ուղևորությունը բոլոր աշխատակիցների հետ",
                         "title": "Մեր առաջին ուղևորությունը բոլոր աշխատակիցների հետ",
                         "meta": "",
@@ -15720,7 +15720,7 @@
                   {
                     "id": "image-block-mtdco578-leyek",
                     "kind": "image",
-                    "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/background-square-02.png",
+                    "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-f4c82bd7734aa69f581b-background-square-02.png",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 700,
@@ -15838,7 +15838,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-1-8-1-0-0",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2016-01.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-abd0a79aef5288fd88ff-our-story-timeline-2016-01.jpg",
                         "imageAlt": "Մենք հիմնեցինք DevStack-ը",
                         "title": "Մենք հիմնեցինք DevStack-ը",
                         "meta": "",
@@ -15865,7 +15865,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-8-1-0-1",
-                        "imageUrl": "https://store.webpages.am/wp-content/uploads/yootheme/our-story-timeline-2016-02.jpg",
+                        "imageUrl": "/uploads/builder/4eeaf9a9-7f88-46b8-a874-d4eeeb45733f/wp-892fa90d413f9dd35a7e-our-story-timeline-2016-02.jpg",
                         "imageAlt": "DevStack-ը հասնում է 10 000 ծրագրավորողի",
                         "title": "DevStack-ը հասնում է 10 000 ծրագրավորողի",
                         "meta": "",

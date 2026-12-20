@@ -189,7 +189,7 @@
                   "medium": "1-2"
                 },
                 "background": {
-                  "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-hero-bg.jpg",
+                  "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-65db63359b43ecce7819-about-hero-bg.jpg",
                   "position": "center-center",
                   "size": "cover"
                 },
@@ -550,7 +550,7 @@
               {
                 "id": "yootheme-image-1-0-1-0",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-history.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-34fe9f706b5c5c5d256e-about-history.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 1200,
@@ -828,7 +828,7 @@
                   {
                     "id": "yootheme-image-1-0-1-0",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-history.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-34fe9f706b5c5c5d256e-about-history.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 1200,
@@ -879,7 +879,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-bg.svg",
+            "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-ecbcbb8c96e2031c239c-home-residences-bg.svg",
             "imagePosition": "top-left",
             "imageSize": "contain"
           }
@@ -916,7 +916,7 @@
                     "title": "Take a Time Out",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-b7275fa6b1fa88c49e7d-about-studio-slide-01.jpg",
                     "imageAlt": "Take a Time Out",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -926,7 +926,7 @@
                     "title": "Room for Creativity",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-086312985971d8944db9-about-studio-slide-02.jpg",
                     "imageAlt": "Room for Creativity",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -936,7 +936,7 @@
                     "title": "Relaxed Communication Environment",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-74af7c921718d5369fc5-about-studio-slide-03.jpg",
                     "imageAlt": "Relaxed Communication Environment",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -946,7 +946,7 @@
                     "title": "Time to Relax",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-04.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9c373b0a5ab3a0b6689a-about-studio-slide-04.jpg",
                     "imageAlt": "Time to Relax",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -956,7 +956,7 @@
                     "title": "Free Coffee &amp; Drinks",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-05.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9792e8f4c4a382ec2bd0-about-studio-slide-05.jpg",
                     "imageAlt": "Free Coffee & Drinks",
                     "thumbnailUrl": "",
                     "showAction": false
@@ -1144,7 +1144,7 @@
                         "title": "Take a Time Out",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-01.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-b7275fa6b1fa88c49e7d-about-studio-slide-01.jpg",
                         "imageAlt": "Take a Time Out",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -1154,7 +1154,7 @@
                         "title": "Room for Creativity",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-02.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-086312985971d8944db9-about-studio-slide-02.jpg",
                         "imageAlt": "Room for Creativity",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -1164,7 +1164,7 @@
                         "title": "Relaxed Communication Environment",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-03.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-74af7c921718d5369fc5-about-studio-slide-03.jpg",
                         "imageAlt": "Relaxed Communication Environment",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -1174,7 +1174,7 @@
                         "title": "Time to Relax",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-04.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9c373b0a5ab3a0b6689a-about-studio-slide-04.jpg",
                         "imageAlt": "Time to Relax",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -1184,7 +1184,7 @@
                         "title": "Free Coffee &amp; Drinks",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-05.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9792e8f4c4a382ec2bd0-about-studio-slide-05.jpg",
                         "imageAlt": "Free Coffee & Drinks",
                         "thumbnailUrl": "",
                         "showAction": false
@@ -1432,7 +1432,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-3-0-0-3-0",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-01.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7f4b4af09cd8ac502e1e-about-services-01.svg",
                     "imageAlt": "Consulting",
                     "title": "Consulting",
                     "meta": "01",
@@ -1444,7 +1444,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-3-1",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-02.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-21f13f8d74e3d3e43da1-about-services-02.svg",
                     "imageAlt": "Architecture",
                     "title": "Architecture",
                     "meta": "02",
@@ -1456,7 +1456,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-3-2",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-03.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-06f5f65eadebb87c5cc9-about-services-03.svg",
                     "imageAlt": "Interior Design",
                     "title": "Interior Design",
                     "meta": "03",
@@ -1629,7 +1629,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-3-0-0-3-0",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-01.svg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7f4b4af09cd8ac502e1e-about-services-01.svg",
                         "imageAlt": "Consulting",
                         "title": "Consulting",
                         "meta": "01",
@@ -1641,7 +1641,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-3-1",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-02.svg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-21f13f8d74e3d3e43da1-about-services-02.svg",
                         "imageAlt": "Architecture",
                         "title": "Architecture",
                         "meta": "02",
@@ -1653,7 +1653,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-3-2",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-03.svg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-06f5f65eadebb87c5cc9-about-services-03.svg",
                         "imageAlt": "Interior Design",
                         "title": "Interior Design",
                         "meta": "03",
@@ -1826,7 +1826,7 @@
               {
                 "id": "yootheme-image-4-0-0-2",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-01.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-e30bdbb7a7b03dfce65b-about-team-01.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 900,
@@ -1865,7 +1865,7 @@
               {
                 "id": "yootheme-image-4-0-1-0",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-02.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7f34115f0981aeb24afc-about-team-02.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 1050,
@@ -1904,7 +1904,7 @@
               {
                 "id": "yootheme-image-4-1-0-0",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-03.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9a975a12bf46c007ed97-about-team-03.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 930,
@@ -2056,7 +2056,7 @@
                   {
                     "id": "yootheme-image-4-0-0-2",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-e30bdbb7a7b03dfce65b-about-team-01.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 900,
@@ -2103,7 +2103,7 @@
                   {
                     "id": "yootheme-image-4-0-1-0",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7f34115f0981aeb24afc-about-team-02.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 1050,
@@ -2179,7 +2179,7 @@
                   {
                     "id": "yootheme-image-4-1-0-0",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9a975a12bf46c007ed97-about-team-03.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 930,

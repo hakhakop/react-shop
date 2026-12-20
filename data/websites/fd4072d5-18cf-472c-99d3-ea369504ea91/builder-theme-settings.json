@@ -147,9 +147,9 @@
     "mobileBreakpoint": "l",
     "logo": {
       "text": "Jack Baker",
-      "image": "wp-content/uploads/yootheme/logo.svg",
+      "image": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-2ebbce56d7426f2973c2-logo.svg",
       "image_inverse": "",
-      "image_mobile": "wp-content/uploads/yootheme/logo-mobile.svg",
+      "image_mobile": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-900529edd387bd7e7338-logo-mobile.svg",
       "image_svg_inline": true,
       "image_dialog": ""
     },
@@ -441,9 +441,9 @@
       "mobileBreakpoint": "l",
       "logo": {
         "text": "Jack Baker",
-        "image": "wp-content/uploads/yootheme/logo.svg",
+        "image": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-2ebbce56d7426f2973c2-logo.svg",
         "image_inverse": "",
-        "image_mobile": "wp-content/uploads/yootheme/logo-mobile.svg",
+        "image_mobile": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-900529edd387bd7e7338-logo-mobile.svg",
         "image_svg_inline": true,
         "image_dialog": ""
       },
@@ -581,7 +581,7 @@
       "headerOffcanvasMode": "slide",
       "headerOffcanvasFlip": true,
       "headerOffcanvasOverlay": true,
-      "headerMobileLogoUrl": "wp-content/uploads/yootheme/logo-mobile.svg",
+      "headerMobileLogoUrl": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-900529edd387bd7e7338-logo-mobile.svg",
       "layout": "header-row",
       "layoutColumns": 3,
       "headerUtilityMigrationVersion": 3,
@@ -615,8 +615,8 @@
                 {
                   "id": "header-logo",
                   "kind": "image",
-                  "imageUrl": "wp-content/uploads/yootheme/logo.svg",
-                  "imageMobileUrl": "wp-content/uploads/yootheme/logo-mobile.svg",
+                  "imageUrl": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-2ebbce56d7426f2973c2-logo.svg",
+                  "imageMobileUrl": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-900529edd387bd7e7338-logo-mobile.svg",
                   "imageSvgInline": true,
                   "imageAlt": "Jack Baker",
                   "headerBrandMode": "logo",
@@ -656,7 +656,7 @@
                 {
                   "id": "header-mobile-logo",
                   "kind": "image",
-                  "imageUrl": "wp-content/uploads/yootheme/logo-mobile.svg",
+                  "imageUrl": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-900529edd387bd7e7338-logo-mobile.svg",
                   "imageSvgInline": true,
                   "imageAlt": "Jack Baker",
                   "headerBrandMode": "logo",
@@ -1119,7 +1119,7 @@
       "headerOffcanvasMode": "slide",
       "headerOffcanvasFlip": true,
       "headerOffcanvasOverlay": true,
-      "headerMobileLogoUrl": "wp-content/uploads/yootheme/logo-mobile.svg",
+      "headerMobileLogoUrl": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-900529edd387bd7e7338-logo-mobile.svg",
       "layout": "header-row",
       "layoutColumns": 3,
       "headerUtilityMigrationVersion": 3,
@@ -1153,8 +1153,8 @@
                 {
                   "id": "header-logo",
                   "kind": "image",
-                  "imageUrl": "wp-content/uploads/yootheme/logo.svg",
-                  "imageMobileUrl": "wp-content/uploads/yootheme/logo-mobile.svg",
+                  "imageUrl": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-2ebbce56d7426f2973c2-logo.svg",
+                  "imageMobileUrl": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-900529edd387bd7e7338-logo-mobile.svg",
                   "imageSvgInline": true,
                   "imageAlt": "Jack Baker",
                   "headerBrandMode": "logo",
@@ -1194,7 +1194,7 @@
                 {
                   "id": "header-mobile-logo",
                   "kind": "image",
-                  "imageUrl": "wp-content/uploads/yootheme/logo-mobile.svg",
+                  "imageUrl": "/uploads/builder/fd4072d5-18cf-472c-99d3-ea369504ea91/wp-900529edd387bd7e7338-logo-mobile.svg",
                   "imageSvgInline": true,
                   "imageAlt": "Jack Baker",
                   "headerBrandMode": "logo",

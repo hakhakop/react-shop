@@ -56,7 +56,7 @@
                     "title": "Արկ, Լոնդոն",
                     "meta": "Վերջին նախագծերը",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-hero-slideshow-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-62bc13be61482641ae53-home-hero-slideshow-01.jpg",
                     "imageAlt": "Արկ, Լոնդոն",
                     "thumbnailUrl": "",
                     "imageLoading": "eager",
@@ -83,7 +83,7 @@
                     "title": "Բնակելի նախագիծ",
                     "meta": "Վերջին նախագծերը",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-hero-slideshow-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-2f13b95406213497b7ed-home-hero-slideshow-02.jpg",
                     "imageAlt": "Բնակելի նախագիծ",
                     "thumbnailUrl": "",
                     "imageLoading": "eager",
@@ -110,7 +110,7 @@
                     "title": "The Twenty2, Լոնդոն",
                     "meta": "Վերջին նախագծերը",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-hero-slideshow-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-3b541458910f4a25147a-home-hero-slideshow-03.jpg",
                     "imageAlt": "The Twenty2, Լոնդոն",
                     "thumbnailUrl": "",
                     "imageLoading": "eager",
@@ -224,7 +224,7 @@
                         "title": "Արկ, Լոնդոն",
                         "meta": "Վերջին նախագծերը",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-hero-slideshow-01.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-62bc13be61482641ae53-home-hero-slideshow-01.jpg",
                         "imageAlt": "Արկ, Լոնդոն",
                         "thumbnailUrl": "",
                         "imageLoading": "eager",
@@ -251,7 +251,7 @@
                         "title": "Բնակելի նախագիծ",
                         "meta": "Վերջին նախագծերը",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-hero-slideshow-02.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-2f13b95406213497b7ed-home-hero-slideshow-02.jpg",
                         "imageAlt": "Բնակելի նախագիծ",
                         "thumbnailUrl": "",
                         "imageLoading": "eager",
@@ -278,7 +278,7 @@
                         "title": "The Twenty2, Լոնդոն",
                         "meta": "Վերջին նախագծերը",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-hero-slideshow-03.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-3b541458910f4a25147a-home-hero-slideshow-03.jpg",
                         "imageAlt": "The Twenty2, Լոնդոն",
                         "thumbnailUrl": "",
                         "imageLoading": "eager",
@@ -392,7 +392,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-about-bg.svg",
+            "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9095fc0237acdd23dcfa-home-about-bg.svg",
             "imagePosition": "top-right"
           }
         },
@@ -540,7 +540,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-1-0-1-0-0",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-about-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-f93cb46540f7e54e17c3-home-about-01.jpg",
                     "imageAlt": "<span class=\"uk-text-primary\">01</span> - Մեր թիմը",
                     "title": "<span class=\"uk-text-primary\">01</span> - Մեր թիմը",
                     "meta": "",
@@ -563,7 +563,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-1-0-1-0-1",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-about-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-f8efeee655d69635ac1a-home-about-02.jpg",
                     "imageAlt": "<span class=\"uk-text-primary\">02</span> - Our Office in London",
                     "title": "<span class=\"uk-text-primary\">02</span> - Our Office in London",
                     "meta": "",
@@ -834,7 +834,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-1-0-1-0-0",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-about-01.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-f93cb46540f7e54e17c3-home-about-01.jpg",
                         "imageAlt": "<span class=\"uk-text-primary\">01</span> - Մեր թիմը",
                         "title": "<span class=\"uk-text-primary\">01</span> - Մեր թիմը",
                         "meta": "",
@@ -857,7 +857,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-1-0-1-0-1",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-about-02.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-f8efeee655d69635ac1a-home-about-02.jpg",
                         "imageAlt": "<span class=\"uk-text-primary\">02</span> - Our Office in London",
                         "title": "<span class=\"uk-text-primary\">02</span> - Our Office in London",
                         "meta": "",
@@ -992,7 +992,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-bg.svg",
+            "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-ecbcbb8c96e2031c239c-home-residences-bg.svg",
             "imagePosition": "top-left",
             "imageSize": "contain"
           }
@@ -1029,7 +1029,7 @@
                     "title": "Shape Tower",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-slider-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-2e12cc9ee0dd9f8f0871-home-residences-slider-01.jpg",
                     "imageAlt": "Shape Tower",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1050,7 +1050,7 @@
                     "title": "Էլիսոն Պարկ",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-slider-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-d8340c4e6deb7a91cef6-home-residences-slider-02.jpg",
                     "imageAlt": "Էլիսոն Պարկ",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1071,7 +1071,7 @@
                     "title": "Սփայս աշտարակ",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-slider-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-92e841e7c66677a2b8c7-home-residences-slider-03.jpg",
                     "imageAlt": "Սփայս աշտարակ",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1092,7 +1092,7 @@
                     "title": "Գրեյսի աշտարակ",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-slider-04.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-2d1ba30d4686d9bb4e7c-home-residences-slider-04.jpg",
                     "imageAlt": "Գրեյսի աշտարակ",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1243,16 +1243,16 @@
                 "buttons": [
                   {
                     "id": "yootheme-button-2-0-1-3-0",
-                    "label": "<img alt class=\"uk-margin-right\" src=\"wp-content/uploads/yootheme/icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video",
+                    "label": "<img alt class=\"uk-margin-right\" src=\"/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5abd0adce178852caaec-icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video",
                     "url": "?page_id=19",
                     "target": "_self",
                     "style": "default",
                     "contentTranslations": {
                       "en": {
-                        "label": "<img alt class=\"uk-margin-right\" src=\"wp-content/uploads/yootheme/icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video"
+                        "label": "<img alt class=\"uk-margin-right\" src=\"/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5abd0adce178852caaec-icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video"
                       },
                       "ru": {
-                        "label": "<img alt class=\"uk-margin-right\" src=\"wp-content/uploads/yootheme/icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video"
+                        "label": "<img alt class=\"uk-margin-right\" src=\"/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5abd0adce178852caaec-icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video"
                       }
                     }
                   }
@@ -1321,7 +1321,7 @@
                         "title": "Shape Tower",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-slider-01.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-2e12cc9ee0dd9f8f0871-home-residences-slider-01.jpg",
                         "imageAlt": "Shape Tower",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -1342,7 +1342,7 @@
                         "title": "Էլիսոն Պարկ",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-slider-02.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-d8340c4e6deb7a91cef6-home-residences-slider-02.jpg",
                         "imageAlt": "Էլիսոն Պարկ",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -1363,7 +1363,7 @@
                         "title": "Սփայս աշտարակ",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-slider-03.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-92e841e7c66677a2b8c7-home-residences-slider-03.jpg",
                         "imageAlt": "Սփայս աշտարակ",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -1384,7 +1384,7 @@
                         "title": "Գրեյսի աշտարակ",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-slider-04.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-2d1ba30d4686d9bb4e7c-home-residences-slider-04.jpg",
                         "imageAlt": "Գրեյսի աշտարակ",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -1542,16 +1542,16 @@
                     "buttons": [
                       {
                         "id": "yootheme-button-2-0-1-3-0",
-                        "label": "<img alt class=\"uk-margin-right\" src=\"wp-content/uploads/yootheme/icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video",
+                        "label": "<img alt class=\"uk-margin-right\" src=\"/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5abd0adce178852caaec-icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video",
                         "url": "?page_id=19",
                         "target": "_self",
                         "style": "link",
                         "contentTranslations": {
                           "en": {
-                            "label": "<img alt class=\"uk-margin-right\" src=\"wp-content/uploads/yootheme/icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video"
+                            "label": "<img alt class=\"uk-margin-right\" src=\"/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5abd0adce178852caaec-icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video"
                           },
                           "ru": {
-                            "label": "<img alt class=\"uk-margin-right\" src=\"wp-content/uploads/yootheme/icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video"
+                            "label": "<img alt class=\"uk-margin-right\" src=\"/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5abd0adce178852caaec-icon-play.svg\" uk-svg loading=\"lazy\">Play Project Video"
                           }
                         }
                       }
@@ -1736,7 +1736,7 @@
                     "title": "Չելսի<br> Խմբի աշտարակ",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-0ee4674b61e78a2b4796-home-projects-slider-01.jpg",
                     "imageAlt": "Չելսի<br> Խմբի աշտարակ",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1757,7 +1757,7 @@
                     "title": "Փայտե<br> սկանդինավյան վիլլա",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-d901eea6db841fddab61-home-projects-slider-02.jpg",
                     "imageAlt": "Փայտե<br> սկանդինավյան վիլլա",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1778,7 +1778,7 @@
                     "title": "Անտառային<br> այցելուների կենտրոն",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-6bc4e5a7985cb6dc9676-home-projects-slider-03.jpg",
                     "imageAlt": "Անտառային<br> այցելուների կենտրոն",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1799,7 +1799,7 @@
                     "title": "Փիղ<br> գրասենյակի ներքին հարդարանք",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-04.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-45c7fbbc0170ef99b109-home-projects-slider-04.jpg",
                     "imageAlt": "Փիղ<br> գրասենյակի ներքին հարդարանք",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1820,7 +1820,7 @@
                     "title": "Wookie <br> մասնաճյուղի ներքին հարդարանք",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-05.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-053622beb50dba22ff10-home-projects-slider-05.jpg",
                     "imageAlt": "Wookie <br> մասնաճյուղի ներքին հարդարանք",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1841,7 +1841,7 @@
                     "title": "Wessex<br> Office Interior",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-06.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-291b0c1c97f71d183646-home-projects-slider-06.jpg",
                     "imageAlt": "Wessex<br> Office Interior",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1862,7 +1862,7 @@
                     "title": "Էներգախնայող<br> տներ",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-07.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7d6c7c28f7a9cafc424c-home-projects-slider-07.jpg",
                     "imageAlt": "Էներգախնայող<br> տներ",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -1883,7 +1883,7 @@
                     "title": "Concept for <br> Mill Road Park",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-08.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5df06f50c827050c0000-home-projects-slider-08.jpg",
                     "imageAlt": "Concept for <br> Mill Road Park",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -2135,7 +2135,7 @@
                         "title": "Չելսի<br> Խմբի աշտարակ",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-01.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-0ee4674b61e78a2b4796-home-projects-slider-01.jpg",
                         "imageAlt": "Չելսի<br> Խմբի աշտարակ",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -2156,7 +2156,7 @@
                         "title": "Փայտե<br> սկանդինավյան վիլլա",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-02.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-d901eea6db841fddab61-home-projects-slider-02.jpg",
                         "imageAlt": "Փայտե<br> սկանդինավյան վիլլա",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -2177,7 +2177,7 @@
                         "title": "Անտառային<br> այցելուների կենտրոն",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-03.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-6bc4e5a7985cb6dc9676-home-projects-slider-03.jpg",
                         "imageAlt": "Անտառային<br> այցելուների կենտրոն",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -2198,7 +2198,7 @@
                         "title": "Փիղ<br> գրասենյակի ներքին հարդարանք",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-04.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-45c7fbbc0170ef99b109-home-projects-slider-04.jpg",
                         "imageAlt": "Փիղ<br> գրասենյակի ներքին հարդարանք",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -2219,7 +2219,7 @@
                         "title": "Wookie <br> մասնաճյուղի ներքին հարդարանք",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-05.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-053622beb50dba22ff10-home-projects-slider-05.jpg",
                         "imageAlt": "Wookie <br> մասնաճյուղի ներքին հարդարանք",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -2240,7 +2240,7 @@
                         "title": "Wessex<br> Office Interior",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-06.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-291b0c1c97f71d183646-home-projects-slider-06.jpg",
                         "imageAlt": "Wessex<br> Office Interior",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -2261,7 +2261,7 @@
                         "title": "Էներգախնայող<br> տներ",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-07.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7d6c7c28f7a9cafc424c-home-projects-slider-07.jpg",
                         "imageAlt": "Էներգախնայող<br> տներ",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -2282,7 +2282,7 @@
                         "title": "Concept for <br> Mill Road Park",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-projects-slider-08.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5df06f50c827050c0000-home-projects-slider-08.jpg",
                         "imageAlt": "Concept for <br> Mill Road Park",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -2390,7 +2390,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-bg.svg",
+            "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-b6967f0edd560e2ff574-home-services-bg.svg",
             "imagePosition": "top-left"
           }
         },
@@ -2477,7 +2477,7 @@
               {
                 "id": "overlay-block-mtcyhh35-qvrc8",
                 "kind": "overlay",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-01.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-ceeb6ec62aeb2db2ebf4-home-services-01.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 640,
@@ -2545,7 +2545,7 @@
               {
                 "id": "overlay-block-mtcyhh35-qdr1w",
                 "kind": "overlay",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-02.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-a464c99ae47a39a1d061-home-services-02.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 640,
@@ -2612,7 +2612,7 @@
               {
                 "id": "overlay-block-mtcyhh35-kf51x",
                 "kind": "overlay",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-03.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-4effb1e38e4ccb2a7097-home-services-03.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 640,
@@ -2767,7 +2767,7 @@
               {
                 "id": "overlay-block-mtcyhh35-tj9eq",
                 "kind": "overlay",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-03.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-4effb1e38e4ccb2a7097-home-services-03.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 640,
@@ -3047,7 +3047,7 @@
                   {
                     "id": "overlay-block-mtcyhh35-2t74q",
                     "kind": "overlay",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-ceeb6ec62aeb2db2ebf4-home-services-01.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 640,
@@ -3122,7 +3122,7 @@
                   {
                     "id": "overlay-block-mtcyhh35-2y2ie",
                     "kind": "overlay",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-a464c99ae47a39a1d061-home-services-02.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 640,
@@ -3196,7 +3196,7 @@
                   {
                     "id": "overlay-block-mtcyhh35-78j9w",
                     "kind": "overlay",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-4effb1e38e4ccb2a7097-home-services-03.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 640,
@@ -3345,7 +3345,7 @@
                   {
                     "id": "overlay-block-mtcyhh35-jlkxg",
                     "kind": "overlay",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-services-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-4effb1e38e4ccb2a7097-home-services-03.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 640,
@@ -3547,7 +3547,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-news-bg.svg",
+            "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-5973080fcfebc4372221-home-news-bg.svg",
             "imagePosition": "bottom-center",
             "imageSize": "contain"
           }
@@ -4155,7 +4155,7 @@
         "headerOffcanvasMode": "slide",
         "headerOffcanvasFlip": true,
         "headerOffcanvasOverlay": true,
-        "headerInverseLogoUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo-inverted.svg",
+        "headerInverseLogoUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-8468baedf46dc1b3eb1a-logo-inverted.svg",
         "rows": [
           {
             "id": "header-toolbar-row",
@@ -4170,8 +4170,8 @@
                   {
                     "id": "header-logo",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo.svg",
-                    "imageInverseUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo-inverted.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7fa36de893c4c80c28b8-logo.svg",
+                    "imageInverseUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-8468baedf46dc1b3eb1a-logo-inverted.svg",
                     "imageAlt": "Յարդ",
                     "headerBrandMode": "logo",
                     "headerBrandText": "yard.",
@@ -4334,7 +4334,7 @@
               {
                 "id": "image-block-mtcw2nkw-9vrm3",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo.svg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7fa36de893c4c80c28b8-logo.svg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 70,
@@ -4803,7 +4803,7 @@
                   {
                     "id": "image-block-mtcw2nkw-6mlkn",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7fa36de893c4c80c28b8-logo.svg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 70,
@@ -5190,7 +5190,7 @@
               {
                 "id": "yootheme-image-0-0-0-0",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/footer-contact-person.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-cd2f28e74d2af3fb2e48-footer-contact-person.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 340,
@@ -5332,7 +5332,7 @@
               {
                 "id": "yootheme-image-0-1-1-0",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo.svg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7fa36de893c4c80c28b8-logo.svg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 70,
@@ -5696,7 +5696,7 @@
                   {
                     "id": "yootheme-image-0-0-0-0",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/footer-contact-person.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-cd2f28e74d2af3fb2e48-footer-contact-person.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 340,
@@ -5913,7 +5913,7 @@
                   {
                     "id": "yootheme-image-0-1-1-0",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7fa36de893c4c80c28b8-logo.svg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 70,
@@ -6666,7 +6666,7 @@
                   "medium": "1-2"
                 },
                 "background": {
-                  "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-hero-bg.jpg",
+                  "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-65db63359b43ecce7819-about-hero-bg.jpg",
                   "position": "center-center",
                   "size": "cover"
                 },
@@ -7137,7 +7137,7 @@
               {
                 "id": "image-block-mteayys1-u1kn8",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-history.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-34fe9f706b5c5c5d256e-about-history.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 1200,
@@ -7481,7 +7481,7 @@
                   {
                     "id": "image-block-mteayys1-ek0l9",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-history.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-34fe9f706b5c5c5d256e-about-history.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 1200,
@@ -7540,7 +7540,7 @@
         "visualStyle": {
           "background": {
             "type": "image",
-            "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/home-residences-bg.svg",
+            "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-ecbcbb8c96e2031c239c-home-residences-bg.svg",
             "imagePosition": "top-left",
             "imageSize": "contain"
           }
@@ -7577,7 +7577,7 @@
                     "title": "Դադար վերցրեք",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-b7275fa6b1fa88c49e7d-about-studio-slide-01.jpg",
                     "imageAlt": "Դադար վերցրեք",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -7597,7 +7597,7 @@
                     "title": "Ստեղծագործության տարածք",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-086312985971d8944db9-about-studio-slide-02.jpg",
                     "imageAlt": "Ստեղծագործության տարածք",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -7617,7 +7617,7 @@
                     "title": "Հանգիստ հաղորդակցության միջավայր",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-74af7c921718d5369fc5-about-studio-slide-03.jpg",
                     "imageAlt": "Հանգիստ հաղորդակցության միջավայր",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -7637,7 +7637,7 @@
                     "title": "Ժամանակ հանգստանալու համար",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-04.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9c373b0a5ab3a0b6689a-about-studio-slide-04.jpg",
                     "imageAlt": "Ժամանակ հանգստանալու համար",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -7657,7 +7657,7 @@
                     "title": "Անվճար սուրճ և խմիչքներ",
                     "meta": "",
                     "text": "",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-05.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9792e8f4c4a382ec2bd0-about-studio-slide-05.jpg",
                     "imageAlt": "Անվճար սուրճ և ըմպելիքներ",
                     "thumbnailUrl": "",
                     "showAction": false,
@@ -7883,7 +7883,7 @@
                         "title": "Դադար վերցրեք",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-01.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-b7275fa6b1fa88c49e7d-about-studio-slide-01.jpg",
                         "imageAlt": "Դադար վերցրեք",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -7903,7 +7903,7 @@
                         "title": "Ստեղծագործության տարածք",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-02.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-086312985971d8944db9-about-studio-slide-02.jpg",
                         "imageAlt": "Ստեղծագործության տարածք",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -7923,7 +7923,7 @@
                         "title": "Հանգիստ հաղորդակցության միջավայր",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-03.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-74af7c921718d5369fc5-about-studio-slide-03.jpg",
                         "imageAlt": "Հանգիստ հաղորդակցության միջավայր",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -7943,7 +7943,7 @@
                         "title": "Ժամանակ հանգստանալու համար",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-04.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9c373b0a5ab3a0b6689a-about-studio-slide-04.jpg",
                         "imageAlt": "Ժամանակ հանգստանալու համար",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -7963,7 +7963,7 @@
                         "title": "Անվճար սուրճ և խմիչքներ",
                         "meta": "",
                         "text": "",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-studio-slide-05.jpg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9792e8f4c4a382ec2bd0-about-studio-slide-05.jpg",
                         "imageAlt": "Անվճար սուրճ և ըմպելիքներ",
                         "thumbnailUrl": "",
                         "showAction": false,
@@ -8285,7 +8285,7 @@
                 "gridItems": [
                   {
                     "id": "yootheme-grid-item-3-0-0-3-0",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-01.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7f4b4af09cd8ac502e1e-about-services-01.svg",
                     "imageAlt": "Խորհրդատվություն",
                     "title": "Խորհրդատվություն",
                     "meta": "01",
@@ -8311,7 +8311,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-3-1",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-02.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-21f13f8d74e3d3e43da1-about-services-02.svg",
                     "imageAlt": "Ճարտարապետություն",
                     "title": "Ճարտարապետություն",
                     "meta": "02",
@@ -8337,7 +8337,7 @@
                   },
                   {
                     "id": "yootheme-grid-item-3-0-0-3-2",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-03.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-06f5f65eadebb87c5cc9-about-services-03.svg",
                     "imageAlt": "Ինտերիերի դիզայն",
                     "title": "Ինտերիերի դիզայն",
                     "meta": "03",
@@ -8560,7 +8560,7 @@
                     "gridItems": [
                       {
                         "id": "yootheme-grid-item-3-0-0-3-0",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-01.svg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7f4b4af09cd8ac502e1e-about-services-01.svg",
                         "imageAlt": "Խորհրդատվություն",
                         "title": "Խորհրդատվություն",
                         "meta": "01",
@@ -8586,7 +8586,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-3-1",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-02.svg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-21f13f8d74e3d3e43da1-about-services-02.svg",
                         "imageAlt": "Ճարտարապետություն",
                         "title": "Ճարտարապետություն",
                         "meta": "02",
@@ -8612,7 +8612,7 @@
                       },
                       {
                         "id": "yootheme-grid-item-3-0-0-3-2",
-                        "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-services-03.svg",
+                        "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-06f5f65eadebb87c5cc9-about-services-03.svg",
                         "imageAlt": "Ինտերիերի դիզայն",
                         "title": "Ինտերիերի դիզայն",
                         "meta": "03",
@@ -8835,7 +8835,7 @@
               {
                 "id": "image-block-mteayys2-k0b67",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-01.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-e30bdbb7a7b03dfce65b-about-team-01.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 900,
@@ -8874,7 +8874,7 @@
               {
                 "id": "image-block-mteayys2-uqz1y",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-02.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7f34115f0981aeb24afc-about-team-02.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 1050,
@@ -8913,7 +8913,7 @@
               {
                 "id": "image-block-mteayys2-5b19j",
                 "kind": "image",
-                "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-03.jpg",
+                "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9a975a12bf46c007ed97-about-team-03.jpg",
                 "videoUrl": "",
                 "imageAlt": "",
                 "imageMaxWidth": 930,
@@ -9101,7 +9101,7 @@
                   {
                     "id": "image-block-mteayys2-qgge7",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-01.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-e30bdbb7a7b03dfce65b-about-team-01.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 900,
@@ -9148,7 +9148,7 @@
                   {
                     "id": "image-block-mteayys2-lt8b8",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-02.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7f34115f0981aeb24afc-about-team-02.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 1050,
@@ -9224,7 +9224,7 @@
                   {
                     "id": "image-block-mteayys2-j8pvt",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/about-team-03.jpg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-9a975a12bf46c007ed97-about-team-03.jpg",
                     "videoUrl": "",
                     "imageAlt": "",
                     "imageMaxWidth": 930,
@@ -9711,7 +9711,7 @@
         "headerOffcanvasMode": "push",
         "headerOffcanvasFlip": true,
         "headerOffcanvasOverlay": true,
-        "headerInverseLogoUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo-inverted.svg",
+        "headerInverseLogoUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-8468baedf46dc1b3eb1a-logo-inverted.svg",
         "rows": [
           {
             "id": "header-mobile-row",
@@ -9723,8 +9723,8 @@
                   {
                     "id": "header-mobile-logo",
                     "kind": "image",
-                    "imageUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo.svg",
-                    "imageInverseUrl": "https://yard.webpages.am/wp-content/uploads/yootheme/logo-inverted.svg",
+                    "imageUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-7fa36de893c4c80c28b8-logo.svg",
+                    "imageInverseUrl": "/uploads/builder/27ed19c1-e8e8-4112-abda-17f7a2abc3b9/wp-8468baedf46dc1b3eb1a-logo-inverted.svg",
                     "imageAlt": "Յարդ",
                     "headerBrandMode": "logo",
                     "headerBrandText": "yard.",

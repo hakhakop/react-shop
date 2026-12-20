@@ -178,9 +178,9 @@
     "mobileBreakpoint": "l",
     "logo": {
       "text": "WOOLBERRY",
-      "image": "wp-content/uploads/yootheme/logo.svg",
+      "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-43c32db960e8a26c0ae3-logo.svg",
       "image_inverse": "",
-      "image_mobile": "wp-content/uploads/yootheme/logo-mobile.svg",
+      "image_mobile": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-4f1e423c6476f17484f9-logo-mobile.svg",
       "image_svg_inline": true,
       "image_mobile_width": ""
     },
@@ -249,7 +249,7 @@
     },
     "menuItems": {
       "1415": {
-        "image": "wp-content/uploads/yootheme/icon-cart.svg",
+        "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-9fc4c42e602ad84246a3-icon-cart.svg",
         "image_only": true,
         "woocommerce_cart_quantity": "text"
       },
@@ -2098,8 +2098,8 @@
                         {
                           "type": "gallery_item",
                           "props": {
-                            "hover_video": "wp-content/uploads/yootheme/dropdown-about.mp4",
-                            "image": "wp-content/uploads/yootheme/dropdown-about.jpg",
+                            "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-0393331f4bb9697a533e-dropdown-about.mp4",
+                            "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-c54dbd4736d137e4c277-dropdown-about.jpg",
                             "link": "?page_id=4",
                             "title": "About"
                           }
@@ -2107,8 +2107,8 @@
                         {
                           "type": "gallery_item",
                           "props": {
-                            "hover_video": "wp-content/uploads/yootheme/dropdown-about-sustainability.mp4",
-                            "image": "wp-content/uploads/yootheme/dropdown-about-sustainability.jpg",
+                            "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-5dfdb4048e670f65e6af-dropdown-about-sustainability.mp4",
+                            "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-8579fe537e4604a6578c-dropdown-about-sustainability.jpg",
                             "link": "?page_id=227",
                             "title": "Sustainability"
                           }
@@ -2116,8 +2116,8 @@
                         {
                           "type": "gallery_item",
                           "props": {
-                            "hover_video": "wp-content/uploads/yootheme/dropdown-about-stories.mp4",
-                            "image": "wp-content/uploads/yootheme/dropdown-about-stories.jpg",
+                            "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-4e90a585bb7343dab334-dropdown-about-stories.mp4",
+                            "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-767a168d7c0c334d2e56-dropdown-about-stories.jpg",
                             "link": "?post_type=post",
                             "title": "Stories"
                           }
@@ -2125,8 +2125,8 @@
                         {
                           "type": "gallery_item",
                           "props": {
-                            "hover_video": "wp-content/uploads/yootheme/dropdown-about-careers.mp4",
-                            "image": "wp-content/uploads/yootheme/dropdown-about-careers.jpg",
+                            "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-5375325c5dfaf09c9234-dropdown-about-careers.mp4",
+                            "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-c2788e022ba616442845-dropdown-about-careers.jpg",
                             "link": "?page_id=228",
                             "title": "Careers"
                           }
@@ -2163,7 +2163,7 @@
         "dropdown": {
           "columns": 1
         },
-        "image": "wp-content/uploads/yootheme/icon-location.svg",
+        "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-7eff824f778b0aa712c3-icon-location.svg",
         "image_only": true
       },
       "1608": {
@@ -2174,7 +2174,7 @@
           "align": "",
           "size": true
         },
-        "image": "wp-content/uploads/yootheme/icon-user.svg",
+        "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-8d274e2f0031ca5dc7cf-icon-user.svg",
         "image_only": true,
         "content": null
       }
@@ -2182,7 +2182,7 @@
     "menu": {
       "items": {
         "1415": {
-          "image": "wp-content/uploads/yootheme/icon-cart.svg",
+          "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-9fc4c42e602ad84246a3-icon-cart.svg",
           "image_only": true,
           "woocommerce_cart_quantity": "text"
         },
@@ -4031,8 +4031,8 @@
                           {
                             "type": "gallery_item",
                             "props": {
-                              "hover_video": "wp-content/uploads/yootheme/dropdown-about.mp4",
-                              "image": "wp-content/uploads/yootheme/dropdown-about.jpg",
+                              "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-0393331f4bb9697a533e-dropdown-about.mp4",
+                              "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-c54dbd4736d137e4c277-dropdown-about.jpg",
                               "link": "?page_id=4",
                               "title": "About"
                             }
@@ -4040,8 +4040,8 @@
                           {
                             "type": "gallery_item",
                             "props": {
-                              "hover_video": "wp-content/uploads/yootheme/dropdown-about-sustainability.mp4",
-                              "image": "wp-content/uploads/yootheme/dropdown-about-sustainability.jpg",
+                              "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-5dfdb4048e670f65e6af-dropdown-about-sustainability.mp4",
+                              "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-8579fe537e4604a6578c-dropdown-about-sustainability.jpg",
                               "link": "?page_id=227",
                               "title": "Sustainability"
                             }
@@ -4049,8 +4049,8 @@
                           {
                             "type": "gallery_item",
                             "props": {
-                              "hover_video": "wp-content/uploads/yootheme/dropdown-about-stories.mp4",
-                              "image": "wp-content/uploads/yootheme/dropdown-about-stories.jpg",
+                              "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-4e90a585bb7343dab334-dropdown-about-stories.mp4",
+                              "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-767a168d7c0c334d2e56-dropdown-about-stories.jpg",
                               "link": "?post_type=post",
                               "title": "Stories"
                             }
@@ -4058,8 +4058,8 @@
                           {
                             "type": "gallery_item",
                             "props": {
-                              "hover_video": "wp-content/uploads/yootheme/dropdown-about-careers.mp4",
-                              "image": "wp-content/uploads/yootheme/dropdown-about-careers.jpg",
+                              "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-5375325c5dfaf09c9234-dropdown-about-careers.mp4",
+                              "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-c2788e022ba616442845-dropdown-about-careers.jpg",
                               "link": "?page_id=228",
                               "title": "Careers"
                             }
@@ -4096,7 +4096,7 @@
           "dropdown": {
             "columns": 1
           },
-          "image": "wp-content/uploads/yootheme/icon-location.svg",
+          "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-7eff824f778b0aa712c3-icon-location.svg",
           "image_only": true
         },
         "1608": {
@@ -4107,7 +4107,7 @@
             "align": "",
             "size": true
           },
-          "image": "wp-content/uploads/yootheme/icon-user.svg",
+          "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-8d274e2f0031ca5dc7cf-icon-user.svg",
           "image_only": true,
           "content": null
         }
@@ -4335,9 +4335,9 @@
       "mobileBreakpoint": "l",
       "logo": {
         "text": "WOOLBERRY",
-        "image": "wp-content/uploads/yootheme/logo.svg",
+        "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-43c32db960e8a26c0ae3-logo.svg",
         "image_inverse": "",
-        "image_mobile": "wp-content/uploads/yootheme/logo-mobile.svg",
+        "image_mobile": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-4f1e423c6476f17484f9-logo-mobile.svg",
         "image_svg_inline": true,
         "image_mobile_width": ""
       },
@@ -4406,7 +4406,7 @@
       },
       "menuItems": {
         "1415": {
-          "image": "wp-content/uploads/yootheme/icon-cart.svg",
+          "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-9fc4c42e602ad84246a3-icon-cart.svg",
           "image_only": true,
           "woocommerce_cart_quantity": "text"
         },
@@ -6255,8 +6255,8 @@
                           {
                             "type": "gallery_item",
                             "props": {
-                              "hover_video": "wp-content/uploads/yootheme/dropdown-about.mp4",
-                              "image": "wp-content/uploads/yootheme/dropdown-about.jpg",
+                              "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-0393331f4bb9697a533e-dropdown-about.mp4",
+                              "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-c54dbd4736d137e4c277-dropdown-about.jpg",
                               "link": "?page_id=4",
                               "title": "About"
                             }
@@ -6264,8 +6264,8 @@
                           {
                             "type": "gallery_item",
                             "props": {
-                              "hover_video": "wp-content/uploads/yootheme/dropdown-about-sustainability.mp4",
-                              "image": "wp-content/uploads/yootheme/dropdown-about-sustainability.jpg",
+                              "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-5dfdb4048e670f65e6af-dropdown-about-sustainability.mp4",
+                              "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-8579fe537e4604a6578c-dropdown-about-sustainability.jpg",
                               "link": "?page_id=227",
                               "title": "Sustainability"
                             }
@@ -6273,8 +6273,8 @@
                           {
                             "type": "gallery_item",
                             "props": {
-                              "hover_video": "wp-content/uploads/yootheme/dropdown-about-stories.mp4",
-                              "image": "wp-content/uploads/yootheme/dropdown-about-stories.jpg",
+                              "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-4e90a585bb7343dab334-dropdown-about-stories.mp4",
+                              "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-767a168d7c0c334d2e56-dropdown-about-stories.jpg",
                               "link": "?post_type=post",
                               "title": "Stories"
                             }
@@ -6282,8 +6282,8 @@
                           {
                             "type": "gallery_item",
                             "props": {
-                              "hover_video": "wp-content/uploads/yootheme/dropdown-about-careers.mp4",
-                              "image": "wp-content/uploads/yootheme/dropdown-about-careers.jpg",
+                              "hover_video": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-5375325c5dfaf09c9234-dropdown-about-careers.mp4",
+                              "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-c2788e022ba616442845-dropdown-about-careers.jpg",
                               "link": "?page_id=228",
                               "title": "Careers"
                             }
@@ -6320,7 +6320,7 @@
           "dropdown": {
             "columns": 1
           },
-          "image": "wp-content/uploads/yootheme/icon-location.svg",
+          "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-7eff824f778b0aa712c3-icon-location.svg",
           "image_only": true
         },
         "1608": {
@@ -6331,7 +6331,7 @@
             "align": "",
             "size": true
           },
-          "image": "wp-content/uploads/yootheme/icon-user.svg",
+          "image": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-8d274e2f0031ca5dc7cf-icon-user.svg",
           "image_only": true,
           "content": null
         }
@@ -6409,7 +6409,7 @@
       "headerOffcanvasMode": "slide",
       "headerOffcanvasFlip": true,
       "headerOffcanvasOverlay": true,
-      "headerMobileLogoUrl": "wp-content/uploads/yootheme/logo-mobile.svg"
+      "headerMobileLogoUrl": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-4f1e423c6476f17484f9-logo-mobile.svg"
     },
     "breakpoint": "1200px",
     "mobileLayout": "horizontal-left",
@@ -10652,7 +10652,7 @@
       "headerOffcanvasMode": "slide",
       "headerOffcanvasFlip": true,
       "headerOffcanvasOverlay": true,
-      "headerMobileLogoUrl": "wp-content/uploads/yootheme/logo-mobile.svg"
+      "headerMobileLogoUrl": "/uploads/builder/76f3e619-b66c-4391-90b6-2671fa960132/wp-4f1e423c6476f17484f9-logo-mobile.svg"
     }
   },
   "capabilities": {

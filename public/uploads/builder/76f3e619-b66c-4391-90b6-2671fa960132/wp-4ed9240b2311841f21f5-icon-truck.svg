@@ -1,0 +1,10 @@
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <polyline fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25" points="17.04 42.51 17.04 24 67.93 24 67.93 70.27 44.8 70.27" />
+    <line fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25" x1="22.82" y1="70.27" x2="11.25" y2="70.27" />
+    <line fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25" x1="27.45" y1="51.76" x2="11.25" y2="51.76" />
+    <line fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25" x1="20.51" y1="61.01" x2="2" y2="61.01" />
+    <circle fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25" cx="36.7" cy="70.27" r="6.94" />
+    <circle fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25" cx="80.65" cy="70.27" r="6.94" />
+    <polyline fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25" points="88.75 70.27 98 70.27 98 50.6 89.9 34.41 69.08 34.41" />
+    <line fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25" x1="64.46" y1="70.27" x2="72.55" y2="70.27" />
+</svg>

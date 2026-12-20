@@ -175,9 +175,9 @@
     "mobileBreakpoint": "l",
     "logo": {
       "text": "MAKAI",
-      "image": "wp-content/uploads/yootheme/demo/logo.svg",
+      "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e16f6e8ecb23de02672e-logo.svg",
       "image_inverse": "",
-      "image_mobile": "wp-content/uploads/yootheme/demo/logo-mobile.svg",
+      "image_mobile": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe7798710d4fc765a123-logo-mobile.svg",
       "image_svg_inline": true,
       "image_dialog": ""
     },
@@ -314,7 +314,7 @@
                           "type": "grid_item",
                           "props": {
                             "content": "Lorem ipsum dolor sit amet <br>adipiscing elit.",
-                            "image": "wp-content/uploads/yootheme/demo/lessons-01.jpg",
+                            "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-632d61cda6a92c99b8cd-lessons-01.jpg",
                             "link": "?page_id=2#beginners",
                             "title": "Beginners Surf Course"
                           }
@@ -323,7 +323,7 @@
                           "type": "grid_item",
                           "props": {
                             "content": "Lorem ipsum dolor sit amet <br>adipiscing elit.",
-                            "image": "wp-content/uploads/yootheme/demo/lessons-02.jpg",
+                            "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-a96ccad909a9bc0abe31-lessons-02.jpg",
                             "link": "?page_id=2#advanced",
                             "title": "Advanced Surf Course"
                           }
@@ -332,7 +332,7 @@
                           "type": "grid_item",
                           "props": {
                             "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                            "image": "wp-content/uploads/yootheme/demo/lessons-03.jpg",
+                            "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-f503b60daeaa3bb69040-lessons-03.jpg",
                             "link": "?page_id=2#kids",
                             "title": "Kids Surf Course"
                           }
@@ -341,7 +341,7 @@
                           "type": "grid_item",
                           "props": {
                             "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                            "image": "wp-content/uploads/yootheme/demo/lessons-04.jpg",
+                            "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4f993028529bc8181688-lessons-04.jpg",
                             "link": "?page_id=2#corporate",
                             "title": "Corporate Surf Course"
                           }
@@ -585,7 +585,7 @@
                     {
                       "type": "image",
                       "props": {
-                        "image": "wp-content/uploads/yootheme/demo/badge-bg-01.svg",
+                        "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-996c82b3243def82d4d2-badge-bg-01.svg",
                         "image_height": "260",
                         "image_svg_color": "emphasis",
                         "image_svg_inline": true,
@@ -613,7 +613,7 @@
                     {
                       "type": "overlay",
                       "props": {
-                        "image": "wp-content/uploads/yootheme/demo/lessons-hero-bg.jpg",
+                        "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-b6477aee2d7ea50b6696-lessons-hero-bg.jpg",
                         "image_height": "400",
                         "image_width": "600",
                         "link": "?page_id=19",
@@ -726,7 +726,7 @@
                     {
                       "type": "image",
                       "props": {
-                        "image": "wp-content/uploads/yootheme/demo/badge-bg-01.svg",
+                        "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-996c82b3243def82d4d2-badge-bg-01.svg",
                         "image_height": "260",
                         "image_svg_color": "emphasis",
                         "image_svg_inline": true,
@@ -808,7 +808,7 @@
                           "type": "grid_item",
                           "props": {
                             "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                            "image": "wp-content/uploads/yootheme/demo/dropdown-about-story.jpg",
+                            "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-9ca1719521963a53251c-dropdown-about-story.jpg",
                             "link": "?page_id=4",
                             "meta": "",
                             "title": "Our Story"
@@ -818,7 +818,7 @@
                           "type": "grid_item",
                           "props": {
                             "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                            "image": "wp-content/uploads/yootheme/demo/dropdown-about-team.jpg",
+                            "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-64218aa1da87c0e4357a-dropdown-about-team.jpg",
                             "link": "?page_id=4#team",
                             "meta": "",
                             "title": "Meet Our Crew"
@@ -828,7 +828,7 @@
                           "type": "grid_item",
                           "props": {
                             "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                            "image": "wp-content/uploads/yootheme/demo/dropdown-about-journal.jpg",
+                            "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-3302f34b20a336def6d4-dropdown-about-journal.jpg",
                             "link": "?page_id=26",
                             "meta": "",
                             "title": "Journal"
@@ -940,7 +940,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit.",
-                              "image": "wp-content/uploads/yootheme/demo/lessons-01.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-632d61cda6a92c99b8cd-lessons-01.jpg",
                               "link": "?page_id=2#beginners",
                               "title": "Beginners Surf Course"
                             }
@@ -949,7 +949,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit.",
-                              "image": "wp-content/uploads/yootheme/demo/lessons-02.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-a96ccad909a9bc0abe31-lessons-02.jpg",
                               "link": "?page_id=2#advanced",
                               "title": "Advanced Surf Course"
                             }
@@ -958,7 +958,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/lessons-03.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-f503b60daeaa3bb69040-lessons-03.jpg",
                               "link": "?page_id=2#kids",
                               "title": "Kids Surf Course"
                             }
@@ -967,7 +967,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/lessons-04.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4f993028529bc8181688-lessons-04.jpg",
                               "link": "?page_id=2#corporate",
                               "title": "Corporate Surf Course"
                             }
@@ -1211,7 +1211,7 @@
                       {
                         "type": "image",
                         "props": {
-                          "image": "wp-content/uploads/yootheme/demo/badge-bg-01.svg",
+                          "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-996c82b3243def82d4d2-badge-bg-01.svg",
                           "image_height": "260",
                           "image_svg_color": "emphasis",
                           "image_svg_inline": true,
@@ -1239,7 +1239,7 @@
                       {
                         "type": "overlay",
                         "props": {
-                          "image": "wp-content/uploads/yootheme/demo/lessons-hero-bg.jpg",
+                          "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-b6477aee2d7ea50b6696-lessons-hero-bg.jpg",
                           "image_height": "400",
                           "image_width": "600",
                           "link": "?page_id=19",
@@ -1352,7 +1352,7 @@
                       {
                         "type": "image",
                         "props": {
-                          "image": "wp-content/uploads/yootheme/demo/badge-bg-01.svg",
+                          "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-996c82b3243def82d4d2-badge-bg-01.svg",
                           "image_height": "260",
                           "image_svg_color": "emphasis",
                           "image_svg_inline": true,
@@ -1434,7 +1434,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/dropdown-about-story.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-9ca1719521963a53251c-dropdown-about-story.jpg",
                               "link": "?page_id=4",
                               "meta": "",
                               "title": "Our Story"
@@ -1444,7 +1444,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/dropdown-about-team.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-64218aa1da87c0e4357a-dropdown-about-team.jpg",
                               "link": "?page_id=4#team",
                               "meta": "",
                               "title": "Meet Our Crew"
@@ -1454,7 +1454,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/dropdown-about-journal.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-3302f34b20a336def6d4-dropdown-about-journal.jpg",
                               "link": "?page_id=26",
                               "meta": "",
                               "title": "Journal"
@@ -1687,9 +1687,9 @@
       "mobileBreakpoint": "l",
       "logo": {
         "text": "MAKAI",
-        "image": "wp-content/uploads/yootheme/demo/logo.svg",
+        "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-e16f6e8ecb23de02672e-logo.svg",
         "image_inverse": "",
-        "image_mobile": "wp-content/uploads/yootheme/demo/logo-mobile.svg",
+        "image_mobile": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe7798710d4fc765a123-logo-mobile.svg",
         "image_svg_inline": true,
         "image_dialog": ""
       },
@@ -1826,7 +1826,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit.",
-                              "image": "wp-content/uploads/yootheme/demo/lessons-01.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-632d61cda6a92c99b8cd-lessons-01.jpg",
                               "link": "?page_id=2#beginners",
                               "title": "Beginners Surf Course"
                             }
@@ -1835,7 +1835,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit.",
-                              "image": "wp-content/uploads/yootheme/demo/lessons-02.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-a96ccad909a9bc0abe31-lessons-02.jpg",
                               "link": "?page_id=2#advanced",
                               "title": "Advanced Surf Course"
                             }
@@ -1844,7 +1844,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/lessons-03.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-f503b60daeaa3bb69040-lessons-03.jpg",
                               "link": "?page_id=2#kids",
                               "title": "Kids Surf Course"
                             }
@@ -1853,7 +1853,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/lessons-04.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4f993028529bc8181688-lessons-04.jpg",
                               "link": "?page_id=2#corporate",
                               "title": "Corporate Surf Course"
                             }
@@ -2097,7 +2097,7 @@
                       {
                         "type": "image",
                         "props": {
-                          "image": "wp-content/uploads/yootheme/demo/badge-bg-01.svg",
+                          "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-996c82b3243def82d4d2-badge-bg-01.svg",
                           "image_height": "260",
                           "image_svg_color": "emphasis",
                           "image_svg_inline": true,
@@ -2125,7 +2125,7 @@
                       {
                         "type": "overlay",
                         "props": {
-                          "image": "wp-content/uploads/yootheme/demo/lessons-hero-bg.jpg",
+                          "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-b6477aee2d7ea50b6696-lessons-hero-bg.jpg",
                           "image_height": "400",
                           "image_width": "600",
                           "link": "?page_id=19",
@@ -2238,7 +2238,7 @@
                       {
                         "type": "image",
                         "props": {
-                          "image": "wp-content/uploads/yootheme/demo/badge-bg-01.svg",
+                          "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-996c82b3243def82d4d2-badge-bg-01.svg",
                           "image_height": "260",
                           "image_svg_color": "emphasis",
                           "image_svg_inline": true,
@@ -2320,7 +2320,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/dropdown-about-story.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-9ca1719521963a53251c-dropdown-about-story.jpg",
                               "link": "?page_id=4",
                               "meta": "",
                               "title": "Our Story"
@@ -2330,7 +2330,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/dropdown-about-team.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-64218aa1da87c0e4357a-dropdown-about-team.jpg",
                               "link": "?page_id=4#team",
                               "meta": "",
                               "title": "Meet Our Crew"
@@ -2340,7 +2340,7 @@
                             "type": "grid_item",
                             "props": {
                               "content": "Lorem ipsum dolor sit amet <br>adipiscing elit",
-                              "image": "wp-content/uploads/yootheme/demo/dropdown-about-journal.jpg",
+                              "image": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-3302f34b20a336def6d4-dropdown-about-journal.jpg",
                               "link": "?page_id=26",
                               "meta": "",
                               "title": "Journal"
@@ -2436,7 +2436,7 @@
       "headerOffcanvasMode": "slide",
       "headerOffcanvasFlip": true,
       "headerOffcanvasOverlay": true,
-      "headerMobileLogoUrl": "wp-content/uploads/yootheme/demo/logo-mobile.svg"
+      "headerMobileLogoUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe7798710d4fc765a123-logo-mobile.svg"
     },
     "breakpoint": "1200px",
     "mobileLayout": "horizontal-right",
@@ -3182,7 +3182,7 @@
                               "gridItems": [
                                 {
                                   "id": "yootheme-grid-item-0-0-0-0-fragment-0-0-0-0",
-                                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-01.jpg",
+                                  "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-632d61cda6a92c99b8cd-lessons-01.jpg",
                                   "imageAlt": "Beginners Surf Course",
                                   "hoverImageUrl": "",
                                   "hoverVideoUrl": "",
@@ -3197,7 +3197,7 @@
                                 },
                                 {
                                   "id": "yootheme-grid-item-0-0-0-0-fragment-0-0-0-1",
-                                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-02.jpg",
+                                  "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-a96ccad909a9bc0abe31-lessons-02.jpg",
                                   "imageAlt": "Advanced Surf Course",
                                   "hoverImageUrl": "",
                                   "hoverVideoUrl": "",
@@ -3212,7 +3212,7 @@
                                 },
                                 {
                                   "id": "yootheme-grid-item-0-0-0-0-fragment-0-0-0-2",
-                                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-03.jpg",
+                                  "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-f503b60daeaa3bb69040-lessons-03.jpg",
                                   "imageAlt": "Kids Surf Course",
                                   "hoverImageUrl": "",
                                   "hoverVideoUrl": "",
@@ -3227,7 +3227,7 @@
                                 },
                                 {
                                   "id": "yootheme-grid-item-0-0-0-0-fragment-0-0-0-3",
-                                  "imageUrl": "https://makai.webpages.am/wp-content/uploads/yootheme/demo/lessons-04.jpg",
+                                  "imageUrl": "https://makai.webpages.am//uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-4f993028529bc8181688-lessons-04.jpg",
                                   "imageAlt": "Corporate Surf Course",
                                   "hoverImageUrl": "",
                                   "hoverVideoUrl": "",
@@ -3550,7 +3550,7 @@
       "headerOffcanvasMode": "slide",
       "headerOffcanvasFlip": true,
       "headerOffcanvasOverlay": true,
-      "headerMobileLogoUrl": "wp-content/uploads/yootheme/demo/logo-mobile.svg"
+      "headerMobileLogoUrl": "/uploads/builder/2da7603a-594f-4017-b24c-4918957c91f3/wp-fe7798710d4fc765a123-logo-mobile.svg"
     }
   },
   "capabilities": {

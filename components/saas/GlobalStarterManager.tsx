@@ -296,7 +296,7 @@ export default function GlobalStarterManager({
           <section className="saas-admin-global-starter-section">
             <div className="saas-admin-global-starter-section-heading">
               <span>Catalog media</span>
-              <h4>Choose media from the Root WordPress library</h4>
+              <h4>Choose media from the WebPages library</h4>
             </div>
             <div className="saas-admin-global-starter-media-grid">
               <CatalogMediaField
@@ -361,7 +361,7 @@ export default function GlobalStarterManager({
 
         <MediaManager
           open={mediaPickerField !== null}
-          title={mediaPickerField ? `Select ${mediaLabels[mediaPickerField]}` : "Root WordPress Media"}
+          title={mediaPickerField ? `Select ${mediaLabels[mediaPickerField]}` : "WebPages Media"}
           currentUrl={mediaPickerField ? mediaValues[mediaPickerField] : undefined}
           onSelect={handleMediaSelect}
           onClose={() => setMediaPickerField(null)}
