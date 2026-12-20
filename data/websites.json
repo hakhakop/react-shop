@@ -460,5 +460,33 @@
     "creationRequestId": "039e7a59-d9c1-4f9a-90e7-c962d18a7820",
     "createdAt": "2026-12-20T06:56:00.885Z",
     "updatedAt": "2026-12-20T06:56:10.402Z"
+  },
+  {
+    "id": "f5bd5285-6423-4c62-8169-6fa85ba99e01",
+    "ownerId": "a010b610-5c47-441c-b2ec-00a6e9eb3f88",
+    "name": "jack black",
+    "slug": "jack-black",
+    "type": "business",
+    "domain": null,
+    "primaryDomain": null,
+    "domains": [],
+    "description": "",
+    "websiteCategory": "Business",
+    "companyName": "",
+    "personName": "",
+    "logoUrl": "",
+    "contactPhone": "",
+    "contactEmail": "",
+    "socialLinks": "",
+    "timeZone": "Asia/Yerevan",
+    "language": "hy",
+    "primaryLanguage": "hy",
+    "enabledLanguages": [
+      "hy"
+    ],
+    "status": "ready",
+    "creationRequestId": "15dbf87d-bf69-4eb2-a849-095a34570e36",
+    "createdAt": "2026-12-20T07:20:56.572Z",
+    "updatedAt": "2026-12-20T07:21:06.914Z"
   }
 ]

@@ -1,0 +1,1452 @@
+{
+  "schemaVersion": 1,
+  "provider": "yootheme",
+  "active": true,
+  "themeId": "jack-baker",
+  "displayName": "Jack Baker",
+  "sourceConfig": {
+    "style": "jack-baker",
+    "site": {
+      "layout": "full",
+      "boxed": {
+        "alignment": 1
+      },
+      "image_size": "cover",
+      "image_position": "center-center",
+      "image_effect": "fixed",
+      "toolbar_width": "default",
+      "breadcrumbs_show_home": true,
+      "breadcrumbs_show_current": true,
+      "breadcrumbs_home_text": "",
+      "main_section": {
+        "height": true
+      },
+      "breadcrumbs": false,
+      "padding": "small",
+      "padding_remove_top": false,
+      "padding_remove_bottom": false,
+      "toolbar_center": true
+    },
+    "header": {
+      "layout": "horizontal-center",
+      "width": "expand",
+      "search_layout": "input-dropdown",
+      "search_dropdown.stretch": "navbar",
+      "search_dropdown.size": true,
+      "search_icon": "left",
+      "social_gap": "small",
+      "search": "",
+      "social_style": false,
+      "social": "",
+      "logo_padding_remove": false
+    },
+    "navbar": {
+      "sticky": 2,
+      "dropdown_align": "left",
+      "offcanvas": [],
+      "dropbar": true,
+      "dropdown_boundary": false
+    },
+    "mobile": {
+      "breakpoint": "l",
+      "header": {
+        "layout": "horizontal-right",
+        "search_layout": "input-dropdown",
+        "search_dropdown.stretch": "navbar",
+        "search_dropdown.size": true,
+        "search_icon": "left",
+        "social_style": false,
+        "social_gap": "small",
+        "social": "",
+        "social_items": [
+          {
+            "link": "https://500px.com/"
+          },
+          {
+            "link": "https://www.instagram.com/"
+          },
+          {
+            "link": "https://www.facebook.com/yootheme"
+          }
+        ]
+      },
+      "navbar": {
+        "sticky": 0
+      },
+      "dialog": {
+        "layout": "modal-center",
+        "toggle": "header-mobile:end",
+        "close": true,
+        "menu_style": "default",
+        "offcanvas": {
+          "mode": "push",
+          "flip": false
+        },
+        "dropbar": {
+          "animation": "reveal-top"
+        },
+        "text_center": true,
+        "dropdown": [],
+        "push_index": 2
+      },
+      "search": "right",
+      "offcanvas": {
+        "overlay": true
+      }
+    },
+    "dialog": {
+      "layout": "offcanvas-top",
+      "toggle": "header:end",
+      "menu_style": "default",
+      "offcanvas": {
+        "mode": "slide",
+        "flip": true,
+        "overlay": true
+      }
+    },
+    "mobileHeader": {
+      "layout": "horizontal-right",
+      "search_layout": "input-dropdown",
+      "search_dropdown.stretch": "navbar",
+      "search_dropdown.size": true,
+      "search_icon": "left",
+      "social_style": false,
+      "social_gap": "small",
+      "social": "",
+      "social_items": [
+        {
+          "link": "https://500px.com/"
+        },
+        {
+          "link": "https://www.instagram.com/"
+        },
+        {
+          "link": "https://www.facebook.com/yootheme"
+        }
+      ]
+    },
+    "mobileNavbar": {
+      "sticky": 0
+    },
+    "mobileDialog": {
+      "layout": "modal-center",
+      "toggle": "header-mobile:end",
+      "close": true,
+      "menu_style": "default",
+      "offcanvas": {
+        "mode": "push",
+        "flip": false
+      },
+      "dropbar": {
+        "animation": "reveal-top"
+      },
+      "text_center": true,
+      "dropdown": [],
+      "push_index": 2
+    },
+    "mobileBreakpoint": "l",
+    "logo": {
+      "text": "Jack Baker",
+      "image": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-2ebbce56d7426f2973c2-logo.svg",
+      "image_inverse": "",
+      "image_mobile": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-900529edd387bd7e7338-logo-mobile.svg",
+      "image_svg_inline": true,
+      "image_dialog": ""
+    },
+    "menuPositions": {
+      "navbar": {
+        "style": "default",
+        "image_margin": true,
+        "image_align": "center",
+        "menu": 2
+      },
+      "header": {
+        "style": "default",
+        "image_margin": true,
+        "image_align": "center",
+        "menu": ""
+      },
+      "toolbar-left": {
+        "style": "default",
+        "image_margin": true,
+        "image_align": "center",
+        "menu": ""
+      },
+      "toolbar-right": {
+        "style": "default",
+        "image_margin": true,
+        "image_align": "center",
+        "menu": ""
+      },
+      "dialog": {
+        "style": "default",
+        "image_margin": true,
+        "image_align": "center",
+        "menu": ""
+      },
+      "navbar-mobile": {
+        "style": "default",
+        "image_margin": true,
+        "image_align": "center",
+        "menu": ""
+      },
+      "header-mobile": {
+        "style": "default",
+        "image_margin": true,
+        "image_align": "center",
+        "menu": ""
+      },
+      "dialog-mobile": {
+        "style": "primary",
+        "image_margin": true,
+        "image_align": "center",
+        "menu": 4,
+        "divider": false
+      }
+    },
+    "menuItems": {
+      "30": {
+        "dropdown": {
+          "columns": 1
+        }
+      },
+      "31": {
+        "justify": false,
+        "dropdown": {
+          "columns": 1
+        }
+      },
+      "33": {
+        "justify": false,
+        "dropdown": {
+          "columns": 1
+        }
+      },
+      "35": {
+        "subtitle": "",
+        "justify": false,
+        "dropdown": {
+          "columns": 1
+        }
+      }
+    },
+    "menu": {
+      "items": {
+        "30": {
+          "dropdown": {
+            "columns": 1
+          }
+        },
+        "31": {
+          "justify": false,
+          "dropdown": {
+            "columns": 1
+          }
+        },
+        "33": {
+          "justify": false,
+          "dropdown": {
+            "columns": 1
+          }
+        },
+        "35": {
+          "subtitle": "",
+          "justify": false,
+          "dropdown": {
+            "columns": 1
+          }
+        }
+      },
+      "positions": {
+        "navbar": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": 2
+        },
+        "header": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "toolbar-left": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "toolbar-right": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "dialog": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "navbar-mobile": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "header-mobile": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "dialog-mobile": {
+          "style": "primary",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": 4,
+          "divider": false
+        }
+      }
+    }
+  },
+  "page": {
+    "layout": "full",
+    "alignment": "center",
+    "containerWidth": "1500px",
+    "marginTop": "70px",
+    "marginBottom": "70px",
+    "background": "#ececec",
+    "colorMode": "dark"
+  },
+  "header": {
+    "source": {
+      "header": {
+        "layout": "horizontal-center",
+        "width": "expand",
+        "search_layout": "input-dropdown",
+        "search_dropdown.stretch": "navbar",
+        "search_dropdown.size": true,
+        "search_icon": "left",
+        "social_gap": "small",
+        "search": "",
+        "social_style": false,
+        "social": "",
+        "logo_padding_remove": false
+      },
+      "navbar": {
+        "sticky": 2,
+        "dropdown_align": "left",
+        "offcanvas": [],
+        "dropbar": true,
+        "dropdown_boundary": false
+      },
+      "mobile": {
+        "breakpoint": "l",
+        "header": {
+          "layout": "horizontal-right",
+          "search_layout": "input-dropdown",
+          "search_dropdown.stretch": "navbar",
+          "search_dropdown.size": true,
+          "search_icon": "left",
+          "social_style": false,
+          "social_gap": "small",
+          "social": "",
+          "social_items": [
+            {
+              "link": "https://500px.com/"
+            },
+            {
+              "link": "https://www.instagram.com/"
+            },
+            {
+              "link": "https://www.facebook.com/yootheme"
+            }
+          ]
+        },
+        "navbar": {
+          "sticky": 0
+        },
+        "dialog": {
+          "layout": "modal-center",
+          "toggle": "header-mobile:end",
+          "close": true,
+          "menu_style": "default",
+          "offcanvas": {
+            "mode": "push",
+            "flip": false
+          },
+          "dropbar": {
+            "animation": "reveal-top"
+          },
+          "text_center": true,
+          "dropdown": [],
+          "push_index": 2
+        },
+        "search": "right",
+        "offcanvas": {
+          "overlay": true
+        }
+      },
+      "dialog": {
+        "layout": "offcanvas-top",
+        "toggle": "header:end",
+        "menu_style": "default",
+        "offcanvas": {
+          "mode": "slide",
+          "flip": true,
+          "overlay": true
+        }
+      },
+      "mobileHeader": {
+        "layout": "horizontal-right",
+        "search_layout": "input-dropdown",
+        "search_dropdown.stretch": "navbar",
+        "search_dropdown.size": true,
+        "search_icon": "left",
+        "social_style": false,
+        "social_gap": "small",
+        "social": "",
+        "social_items": [
+          {
+            "link": "https://500px.com/"
+          },
+          {
+            "link": "https://www.instagram.com/"
+          },
+          {
+            "link": "https://www.facebook.com/yootheme"
+          }
+        ]
+      },
+      "mobileNavbar": {
+        "sticky": 0
+      },
+      "mobileDialog": {
+        "layout": "modal-center",
+        "toggle": "header-mobile:end",
+        "close": true,
+        "menu_style": "default",
+        "offcanvas": {
+          "mode": "push",
+          "flip": false
+        },
+        "dropbar": {
+          "animation": "reveal-top"
+        },
+        "text_center": true,
+        "dropdown": [],
+        "push_index": 2
+      },
+      "mobileBreakpoint": "l",
+      "logo": {
+        "text": "Jack Baker",
+        "image": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-2ebbce56d7426f2973c2-logo.svg",
+        "image_inverse": "",
+        "image_mobile": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-900529edd387bd7e7338-logo-mobile.svg",
+        "image_svg_inline": true,
+        "image_dialog": ""
+      },
+      "menuPositions": {
+        "navbar": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": 2
+        },
+        "header": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "toolbar-left": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "toolbar-right": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "dialog": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "navbar-mobile": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "header-mobile": {
+          "style": "default",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": ""
+        },
+        "dialog-mobile": {
+          "style": "primary",
+          "image_margin": true,
+          "image_align": "center",
+          "menu": 4,
+          "divider": false
+        }
+      },
+      "menuItems": {
+        "30": {
+          "dropdown": {
+            "columns": 1
+          }
+        },
+        "31": {
+          "justify": false,
+          "dropdown": {
+            "columns": 1
+          }
+        },
+        "33": {
+          "justify": false,
+          "dropdown": {
+            "columns": 1
+          }
+        },
+        "35": {
+          "subtitle": "",
+          "justify": false,
+          "dropdown": {
+            "columns": 1
+          }
+        }
+      }
+    },
+    "document": {
+      "headerArchitectureVersion": 2,
+      "headerLayout": "simple",
+      "headerWidthMode": "full",
+      "headerBehavior": "sticky-on-scroll-up",
+      "headerMobileBreakpoint": "1200px",
+      "headerMobileLayout": "horizontal-right",
+      "headerMobileComposition": "separate",
+      "headerMobileBehavior": "static",
+      "headerMobileSearchPosition": "right",
+      "headerMobileSearchLayout": "input-dropdown",
+      "headerMobileSearchDropdownStretch": "navbar",
+      "headerMobileSearchDropdownLarge": true,
+      "headerMobileSearchIconPosition": "left",
+      "headerMobileSocialPosition": "hide",
+      "headerMobileSocialStyle": false,
+      "headerMobileSocialGap": "small",
+      "headerMobileSocialItems": [
+        {
+          "link": "https://500px.com/"
+        },
+        {
+          "link": "https://www.instagram.com/"
+        },
+        {
+          "link": "https://www.facebook.com/yootheme"
+        }
+      ],
+      "headerMobileDialogLayout": "modal-center",
+      "headerMobileDialogTogglePosition": "mobile-end",
+      "headerMobileDialogClose": true,
+      "headerMobileDialogMenuStyle": "default",
+      "headerMobileDialogCenter": true,
+      "headerMobileDialogPushAfter": 2,
+      "headerMobileOffcanvasMode": "push",
+      "headerMobileOffcanvasFlip": false,
+      "headerMobileOffcanvasOverlay": true,
+      "headerMobileDialogDropbarAnimation": "reveal-top",
+      "headerDropdownAlign": "left",
+      "headerDropdownAlignToNavbar": false,
+      "headerDropbarEnabled": true,
+      "headerSearchPosition": "hide",
+      "headerSearchLayout": "input-dropdown",
+      "headerSearchDropdownStretch": "navbar",
+      "headerSearchDropdownLarge": true,
+      "headerSearchIconPosition": "left",
+      "headerSocialPosition": "hide",
+      "headerSocialStyle": false,
+      "headerSocialGap": "small",
+      "headerLogoPaddingRemove": false,
+      "headerDialogLayout": "offcanvas-top",
+      "headerDialogTogglePosition": "header-end",
+      "headerDialogMenuStyle": "default",
+      "headerOffcanvasMode": "slide",
+      "headerOffcanvasFlip": true,
+      "headerOffcanvasOverlay": true,
+      "headerMobileLogoUrl": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-900529edd387bd7e7338-logo-mobile.svg",
+      "layout": "header-row",
+      "layoutColumns": 3,
+      "headerUtilityMigrationVersion": 3,
+      "background": "transparent",
+      "backgroundMode": "full",
+      "contentMode": "expand",
+      "colorScheme": "inherit",
+      "rows": [
+        {
+          "id": "header-toolbar-row",
+          "role": "toolbar",
+          "headerVariant": "desktop",
+          "layout": "whole",
+          "maxWidth": "default",
+          "horizontalDistribution": "center",
+          "columns": [
+            {
+              "id": "header-toolbar-column",
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "header-main-row",
+          "headerVariant": "desktop",
+          "layout": "quarters-1-2-1",
+          "columns": [
+            {
+              "id": "header-main-left",
+              "elements": [
+                {
+                  "id": "header-logo",
+                  "kind": "image",
+                  "imageUrl": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-2ebbce56d7426f2973c2-logo.svg",
+                  "imageMobileUrl": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-900529edd387bd7e7338-logo-mobile.svg",
+                  "imageSvgInline": true,
+                  "imageAlt": "Jack Baker",
+                  "headerBrandMode": "logo",
+                  "headerBrandText": "Jack Baker",
+                  "imageAlignment": "left",
+                  "elementAlign": "left"
+                }
+              ]
+            },
+            {
+              "id": "header-main-center",
+              "elements": [
+                {
+                  "id": "header-navigation",
+                  "kind": "menu",
+                  "title": "Navigation",
+                  "menuSource": "main",
+                  "elementAlign": "center",
+                  "menuDropbar": true
+                }
+              ]
+            },
+            {
+              "id": "header-main-right",
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "header-mobile-row",
+          "headerVariant": "mobile",
+          "layout": "halves",
+          "columns": [
+            {
+              "id": "header-mobile-start",
+              "elements": [
+                {
+                  "id": "header-mobile-logo",
+                  "kind": "image",
+                  "imageUrl": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-900529edd387bd7e7338-logo-mobile.svg",
+                  "imageSvgInline": true,
+                  "imageAlt": "Jack Baker",
+                  "headerBrandMode": "logo",
+                  "headerBrandText": "Jack Baker",
+                  "imageAlignment": "left",
+                  "elementAlign": "left"
+                }
+              ]
+            },
+            {
+              "id": "header-mobile-end",
+              "elements": [
+                {
+                  "id": "header-mobile-search",
+                  "kind": "headerSearch",
+                  "headerUtilityAction": "search",
+                  "elementAlign": "right"
+                },
+                {
+                  "id": "header-mobile-navigation",
+                  "kind": "menu",
+                  "title": "Mobile navigation",
+                  "menuSource": "main",
+                  "elementAlign": "right",
+                  "menuDropbar": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breakpoint": "1200px",
+    "mobileLayout": "horizontal-right",
+    "dialogLayout": "offcanvas-top",
+    "dialogToggle": "header:end"
+  },
+  "resolved": {
+    "shellSettings": {
+      "buttonTextTransform": "uppercase",
+      "navbarDropdownIndicator": "chevron",
+      "fontFamilyBody": "Poppins",
+      "baseFontSize": "16px",
+      "baseLineHeight": "1.5",
+      "fontSize2XLarge": "46px",
+      "fontSizeXLarge": "40px",
+      "fontSizeLarge": "28px",
+      "fontSizeMedium": "22px",
+      "fontSizeSmall": "13px",
+      "fontFamilyPrimary": "Poppins",
+      "fontWeightPrimary": "normal",
+      "textTransformPrimary": "inherit",
+      "letterSpacingPrimary": "inherit",
+      "fontStylePrimary": "inherit",
+      "fontFamilySecondary": "inherit",
+      "fontWeightSecondary": "inherit",
+      "textTransformSecondary": "inherit",
+      "letterSpacingSecondary": "inherit",
+      "fontStyleSecondary": "inherit",
+      "textColor": "#181818",
+      "emphasisColor": "#000",
+      "mutedTextColor": "#949494",
+      "linkColor": "#ef463e",
+      "linkHoverColor": "#181818",
+      "inverseColor": "#fff",
+      "backgroundDefault": "#fff",
+      "backgroundMuted": "#f3f3f3",
+      "backgroundPrimary": "#ef463e",
+      "backgroundSecondary": "#181818",
+      "successColor": "#00b572",
+      "warningColor": "#faa05a",
+      "dangerColor": "#CE241B",
+      "borderColor": "#e4e4e4",
+      "borderWidth": "1px",
+      "borderRadius": "0",
+      "shadowSmall": "0 2px 8px rgba(0, 0, 0, 0.08)",
+      "shadowMedium": "0 5px 15px rgba(0, 0, 0, 0.08)",
+      "shadowLarge": "0 15px 55px rgba(0, 0, 0, 0.08)",
+      "shadowXLarge": "0 28px 50px rgba(0, 0, 0, 0.16)",
+      "marginDefault": "20px",
+      "marginSmall": "10px",
+      "marginMedium": "40px",
+      "marginLarge": "70px",
+      "marginXLarge": "140px",
+      "gridGutterDefault": "40px",
+      "gridGutterSmall": "15px",
+      "gridGutterMedium": "40px",
+      "gridGutterLarge": "70px",
+      "controlHeightDefault": "40px",
+      "buttonHeight": "40px",
+      "controlHeightSmall": "30px",
+      "controlHeightLarge": "55px",
+      "globalZIndex": "1000",
+      "headingSmallFontSizeResponsive": "50px",
+      "headingLargeFontSizeResponsive": "86px",
+      "headingXLargeFontSizeResponsive": "130px",
+      "heading2XLargeFontSizeResponsive": "168px",
+      "headingMediumLineHeight": "1.2",
+      "navbarBackground": "#fff",
+      "navbarNavItemHeight": "100px",
+      "navbarNavItemColor": "#181818",
+      "navbarNavItemFontSize": "14px",
+      "navbarToggleColor": "#181818",
+      "navbarToggleHoverColor": "#949494",
+      "navbarSubtitleFontSize": "12px",
+      "navbarDropdownWidth": "250px",
+      "navbarDropdownPadding": "30px",
+      "navbarDropdownBackground": "#181818",
+      "navbarDropdownColor": "#949494",
+      "navbarDropdownColorMode": "light",
+      "navbarDropdownGridGutterHorizontal": "30px",
+      "navbarNavItemPaddingHorizontalMedium": "0",
+      "navbarNavItemTransitionDuration": "0.2s",
+      "navbarNavItemLineMode": "true",
+      "navbarNavItemLineSlideMode": "left",
+      "navbarNavItemLineMarginVertical": "50%",
+      "navbarNavItemLineMarginHorizontal": "-4px",
+      "navbarNavItemLineTransitionDuration": "0.3s",
+      "navbarNavItemTextTransform": "uppercase",
+      "navbarSubtitleColor": "#949494",
+      "navbarPrimaryNavItemFontSize": "22px",
+      "navbarDropdownNavFontSize": "14px",
+      "navbarDropdownNavSubtitleColor": "#949494",
+      "themePageBorderWidth": "14px",
+      "themePageBorderColor": "#fff",
+      "pageContainerMaxWidth": "1500px",
+      "themePageContainerMarginTop": "70px",
+      "themePageContainerMarginBottom": "70px",
+      "themePageContainerBackground": "#ececec",
+      "themePageContainerColorMode": "dark",
+      "themeHeaderbarColorMode": "light",
+      "themeHeaderbarTopPaddingTop": "20px",
+      "themeHeaderbarTopPaddingBottom": "20px",
+      "themeHeaderbarTopBackground": "#fff",
+      "themeHeaderbarTopBorderWidth": "0",
+      "themeHeaderbarTopBorder": "transparent",
+      "themeHeaderbarBottomPaddingTop": "20px",
+      "themeHeaderbarBottomPaddingBottom": "20px",
+      "themeHeaderbarBottomBackground": "#fff",
+      "themeHeaderbarBottomBorderWidth": "0",
+      "themeHeaderbarBottomBorder": "transparent",
+      "themeHeaderbarStackedMarginTop": "20px",
+      "themeHeaderbarFontSize": "13px",
+      "alertColor": "#181818",
+      "buttonRadius": "0",
+      "buttonSmallRadius": "0",
+      "buttonLargeRadius": "0",
+      "buttonTokenInheritance": {
+        "buttonPrimaryBackground": "authored",
+        "buttonPrimaryText": "authored",
+        "buttonDefaultBackground": "authored",
+        "buttonDefaultText": "authored",
+        "buttonSecondaryBackground": "authored",
+        "buttonTextColorSemantic": "inherit",
+        "buttonBorderWidth": "authored",
+        "buttonRadius": "inherit",
+        "buttonHoverBg": "authored",
+        "buttonPrimaryHoverText": "inherit",
+        "buttonPrimaryHoverShadow": "inherit",
+        "buttonPrimaryHoverGradient": "inherit",
+        "buttonFontSize": "authored",
+        "buttonLargeFontSize": "authored",
+        "buttonFontFamily": "inherit",
+        "buttonFontStyle": "inherit",
+        "buttonFontWeight": "inherit",
+        "buttonLineHeight": "authored",
+        "buttonTextTransform": "authored",
+        "buttonBorderMode": "inherit",
+        "buttonBackgroundSize": "inherit",
+        "buttonBackgroundPosition": "inherit",
+        "buttonHoverBackgroundPosition": "inherit",
+        "buttonSmallFontSize": "authored",
+        "buttonSmallLineHeight": "inherit",
+        "buttonSmallPaddingX": "inherit",
+        "buttonSmallRadius": "inherit",
+        "buttonLargeLineHeight": "authored",
+        "buttonLargePaddingX": "inherit",
+        "buttonLargeRadius": "inherit",
+        "buttonDefaultHoverBackground": "authored",
+        "buttonDefaultHoverText": "authored",
+        "buttonSecondaryHoverBackground": "authored",
+        "buttonSecondaryText": "authored",
+        "buttonSecondaryHoverText": "inherit",
+        "buttonDefaultActiveBackground": "authored",
+        "buttonDefaultActiveText": "authored",
+        "buttonDefaultBorder": "inherit",
+        "buttonDefaultHoverBorder": "inherit",
+        "buttonDefaultActiveBorder": "inherit",
+        "buttonDefaultActiveShadow": "inherit",
+        "buttonPrimaryHoverBorder": "authored",
+        "buttonPrimaryActiveBackground": "authored",
+        "buttonPrimaryActiveText": "authored",
+        "buttonPrimaryActiveBorder": "authored",
+        "buttonPrimaryActiveShadow": "inherit",
+        "buttonSecondaryBorder": "authored",
+        "buttonSecondaryHoverBorder": "inherit",
+        "buttonSecondaryActiveBackground": "authored",
+        "buttonSecondaryActiveText": "authored",
+        "buttonSecondaryActiveBorder": "inherit",
+        "buttonSecondaryActiveShadow": "inherit",
+        "buttonInverseDefaultBackground": "inherit",
+        "buttonInverseDefaultText": "inherit",
+        "buttonInverseDefaultHoverBackground": "authored",
+        "buttonInverseDefaultHoverText": "inherit",
+        "buttonInverseDefaultActiveBackground": "inherit",
+        "buttonInverseDefaultActiveText": "inherit",
+        "buttonInverseDefaultBorder": "inherit",
+        "buttonInverseDefaultHoverBorder": "inherit",
+        "buttonInverseDefaultActiveBorder": "inherit",
+        "buttonInverseDefaultShadow": "inherit",
+        "buttonInversePrimaryShadow": "inherit",
+        "buttonInverseSecondaryBackground": "authored",
+        "buttonInverseSecondaryText": "authored",
+        "buttonInverseSecondaryHoverBackground": "inherit",
+        "buttonInverseSecondaryActiveBackground": "inherit",
+        "buttonInverseSecondaryBorder": "authored",
+        "buttonInverseSecondaryHoverText": "authored",
+        "buttonInverseSecondaryActiveText": "authored",
+        "buttonDangerBackground": "inherit",
+        "buttonDangerText": "inherit",
+        "buttonDangerBorder": "inherit",
+        "buttonDangerHoverBackground": "inherit",
+        "buttonDangerHoverText": "inherit",
+        "buttonDangerHoverBorder": "inherit",
+        "buttonDangerHoverShadow": "inherit",
+        "buttonDangerActiveBackground": "inherit",
+        "buttonDangerActiveText": "inherit",
+        "buttonDangerActiveBorder": "inherit",
+        "buttonDangerActiveShadow": "inherit",
+        "buttonDisabledBackground": "inherit",
+        "buttonDisabledText": "inherit",
+        "buttonDisabledBorder": "inherit",
+        "buttonTextBackground": "inherit",
+        "buttonTextBorder": "inherit",
+        "buttonTextHoverBorder": "inherit",
+        "buttonTextActiveColor": "inherit",
+        "buttonLinkColor": "inherit",
+        "buttonLinkHoverColor": "inherit",
+        "buttonBackdropFilter": "inherit",
+        "buttonTextHoverColor": "authored",
+        "buttonTransitionDuration": "inherit",
+        "buttonPrimaryGradient": "inherit",
+        "buttonPrimaryActiveGradient": "inherit",
+        "buttonSecondaryHoverGradient": "inherit",
+        "buttonSecondaryActiveGradient": "inherit",
+        "buttonDefaultMode": "inherit",
+        "buttonDefaultGlowGradient": "inherit",
+        "buttonDefaultGlowFilter": "inherit",
+        "buttonDefaultHoverGlowFilter": "inherit",
+        "buttonPrimaryMode": "inherit",
+        "buttonPrimaryGlowGradient": "inherit",
+        "buttonPrimaryGlowFilter": "inherit",
+        "buttonPrimaryHoverGlowFilter": "inherit",
+        "buttonSecondaryMode": "inherit",
+        "buttonSecondaryGlowGradient": "inherit",
+        "buttonSecondaryGlowFilter": "inherit",
+        "buttonSecondaryHoverGlowFilter": "inherit",
+        "buttonDefaultShadow": "inherit",
+        "buttonDefaultHoverShadow": "inherit",
+        "buttonPrimaryShadow": "inherit",
+        "buttonSecondaryShadow": "inherit",
+        "buttonSecondaryHoverShadow": "inherit"
+      },
+      "buttonFontSize": "13px",
+      "buttonLineHeight": "43px",
+      "buttonLargeLineHeight": "66px",
+      "buttonLargePaddingX": "40px",
+      "themePageLayout": "full",
+      "themePageContainerAlignment": "center",
+      "selectionBackground": "rgba(239, 70, 62, 0.7)",
+      "buttonSmallFontSize": "11px",
+      "buttonLargeFontSize": "14px",
+      "buttonDefaultBackground": "#181818",
+      "buttonDefaultText": "#fff",
+      "buttonDefaultHoverBackground": "#181818",
+      "buttonDefaultHoverText": "#fff",
+      "buttonDefaultActiveBackground": "#1a1a1a",
+      "buttonDefaultActiveText": "#fff",
+      "buttonPrimaryBackground": "transparent",
+      "buttonPrimaryText": "#ef463e",
+      "buttonHoverBg": "#ef463e",
+      "buttonPrimaryActiveBackground": "transparent",
+      "buttonPrimaryActiveText": "#ef463e",
+      "buttonSecondaryBackground": "transparent",
+      "buttonSecondaryText": "#181818",
+      "buttonSecondaryHoverBackground": "#181818",
+      "buttonSecondaryActiveBackground": "#1a1a1a",
+      "buttonTextHoverColor": "#949494",
+      "buttonBorderWidth": "1px",
+      "buttonPrimaryHoverBorder": "#ef463e",
+      "buttonPrimaryActiveBorder": "#ef463e",
+      "buttonSecondaryBorder": "#181818",
+      "buttonInverseSecondaryBackground": "transparent",
+      "containerLarge": "1450px",
+      "cardDefaultHoverBackground": "#fff",
+      "cardBackground": "#fff",
+      "cardPrimaryBackground": "#fff",
+      "cardPrimaryBorder": "rgba(24, 24, 24, 0.08)",
+      "cardPrimaryHoverBorder": "rgba(24, 24, 24, 0.04)",
+      "cardHoverShadow": "0 28px 50px rgba(0, 0, 0, 0.16)",
+      "cardDefaultShadow": "0 5px 15px rgba(0, 0, 0, 0.08)",
+      "cardDefaultHoverShadow": "0 15px 55px rgba(0, 0, 0, 0.08)",
+      "overlayDefaultBackground": "rgba(255, 255, 255, 0.9)",
+      "overlayPrimaryBackground": "rgba(24, 24, 24, 0.9)",
+      "searchPlaceholderColor": "rgba(24, 24, 24, 0.5)",
+      "searchIconColor": "#181818",
+      "searchDefaultBackground": "transparent",
+      "searchNavbarBackground": "transparent",
+      "searchToggleColor": "#181818",
+      "searchToggleHoverColor": "#949494",
+      "searchDefaultBorderWidth": "1px",
+      "searchDefaultBorder": "#e4e4e4",
+      "searchDefaultFocusBorder": "#181818",
+      "searchNavbarBorderWidth": "1px",
+      "searchNavbarBorder": "#e4e4e4",
+      "searchNavbarFocusBorder": "#181818",
+      "searchMediumBorderWidth": "1px",
+      "searchMediumBorder": "#e4e4e4",
+      "searchMediumFocusBorder": "#181818",
+      "searchLargeBorderWidth": "1px",
+      "searchLargeBorder": "#e4e4e4",
+      "searchLargeFocusBorder": "#181818",
+      "accordionTitleFontSize": "20px",
+      "accordionTitleHoverColor": "#ef463e",
+      "accordionItemBorderWidth": "1px",
+      "accordionItemBorder": "#181818",
+      "dropdownPadding": "30px",
+      "dropdownBackground": "#181818",
+      "dropdownColor": "#fff",
+      "dropdownColorMode": "light",
+      "dropdownDropbarMargin": "0",
+      "dropdownDropbarPaddingTop": "24px",
+      "dropdownDropbarLargePaddingTop": "34px",
+      "dropdownNavItemHoverColor": "#fff",
+      "dropdownNavSubtitleFontSize": "12px",
+      "dropdownNavHeaderColor": "#949494",
+      "dropdownNavDividerBorder": "rgba(228, 228, 228, 0.15)",
+      "dropdownNavSublistItemHoverColor": "#fff",
+      "dropdownNavItemPaddingVertical": "0",
+      "dropdownNavFontSize": "14px",
+      "dropdownNavSubtitleColor": "#949494",
+      "dropdownNavSubtitleFontFamily": "Poppins",
+      "dropdownNavSubtitleFontWeight": "normal",
+      "dropdownNavSubtitleTextTransform": "none",
+      "dropbarPaddingTop": "30px",
+      "dropbarBackground": "#181818",
+      "dropbarColor": "var(--uk-inverse-global-color)",
+      "dropbarColorMode": "light",
+      "offcanvasBarPaddingVertical": "40px",
+      "offcanvasBarPaddingHorizontal": "40px",
+      "offcanvasBarBackground": "#fff",
+      "offcanvasBarColorMode": "dark",
+      "offcanvasOverlayBackground": "rgba(24, 24, 24, 0.9)",
+      "navSublistPaddingLeft": "10px",
+      "navDividerMarginVertical": "10px",
+      "navDefaultFontSize": "14px",
+      "navDefaultItemColor": "#181818",
+      "navDefaultItemHoverColor": "#949494",
+      "navDefaultItemActiveColor": "#949494",
+      "navDefaultSubtitleFontSize": "12px",
+      "navDefaultSublistItemHoverColor": "#949494",
+      "navDefaultSublistItemActiveColor": "#949494",
+      "navPrimaryItemColor": "#181818",
+      "navPrimaryItemHoverColor": "#949494",
+      "navPrimaryItemActiveColor": "#949494",
+      "navPrimarySubtitleFontSize": "13px",
+      "navPrimarySublistItemHoverColor": "#949494",
+      "navPrimarySublistItemActiveColor": "#949494",
+      "navSecondaryFontSize": "14px",
+      "navSecondarySublistFontSize": "14px",
+      "navMediumLineHeight": "1.2",
+      "navLargeFontSizeL": "86px",
+      "navXLargeFontSizeL": "130px",
+      "navDividersMarginTop": "7px",
+      "navSecondaryMarginTop": "15px",
+      "navDefaultSubtitleColor": "#949494",
+      "navDefaultSubtitleFontWeight": "normal",
+      "navPrimarySubtitleColor": "#949494",
+      "navPrimarySubtitleFontWeight": "normal",
+      "navbarDropdownShiftMargin": "-30px",
+      "navbarDropdownNavItemHoverColor": "#fff",
+      "navbarDropdownNavItemActiveColor": "#fff",
+      "navbarDropdownNavSubtitleFontSize": "12px",
+      "navbarDropdownNavHeaderColor": "#949494",
+      "navbarDropdownNavDividerBorder": "rgba(228, 228, 228, 0.15)",
+      "navbarDropdownNavSublistItemHoverColor": "#fff",
+      "navbarDropdownNavSublistItemActiveColor": "#fff",
+      "navbarPaddingTopMedium": "20px",
+      "navbarPaddingBottomMedium": "20px",
+      "navbarGapMedium": "60px",
+      "navbarNavGapMedium": "60px",
+      "subnavPillItemPaddingVertical": "6px",
+      "subnavPillItemPaddingHorizontal": "14px",
+      "subnavPillItemHoverBackground": "transparent",
+      "subnavPillItemOnclickBackground": "#ef463e",
+      "subnavPillItemOnclickColor": "#fff",
+      "paginationMarginHorizontal": "20px",
+      "paginationItemPaddingVertical": "8px",
+      "paginationItemPaddingHorizontal": "8px",
+      "paginationItemColor": "#181818",
+      "paginationItemHoverColor": "#949494",
+      "paginationItemMinWidth": "39px",
+      "paginationItemBorderWidth": "1px",
+      "logoFontSize": "22px",
+      "logoTextTransform": "uppercase"
+    },
+    "headerDocument": {
+      "headerArchitectureVersion": 2,
+      "headerLayout": "simple",
+      "headerWidthMode": "full",
+      "headerBehavior": "sticky-on-scroll-up",
+      "headerMobileBreakpoint": "1200px",
+      "headerMobileLayout": "horizontal-right",
+      "headerMobileComposition": "separate",
+      "headerMobileBehavior": "static",
+      "headerMobileSearchPosition": "right",
+      "headerMobileSearchLayout": "input-dropdown",
+      "headerMobileSearchDropdownStretch": "navbar",
+      "headerMobileSearchDropdownLarge": true,
+      "headerMobileSearchIconPosition": "left",
+      "headerMobileSocialPosition": "hide",
+      "headerMobileSocialStyle": false,
+      "headerMobileSocialGap": "small",
+      "headerMobileSocialItems": [
+        {
+          "link": "https://500px.com/"
+        },
+        {
+          "link": "https://www.instagram.com/"
+        },
+        {
+          "link": "https://www.facebook.com/yootheme"
+        }
+      ],
+      "headerMobileDialogLayout": "modal-center",
+      "headerMobileDialogTogglePosition": "mobile-end",
+      "headerMobileDialogClose": true,
+      "headerMobileDialogMenuStyle": "default",
+      "headerMobileDialogCenter": true,
+      "headerMobileDialogPushAfter": 2,
+      "headerMobileOffcanvasMode": "push",
+      "headerMobileOffcanvasFlip": false,
+      "headerMobileOffcanvasOverlay": true,
+      "headerMobileDialogDropbarAnimation": "reveal-top",
+      "headerDropdownAlign": "left",
+      "headerDropdownAlignToNavbar": false,
+      "headerDropbarEnabled": true,
+      "headerSearchPosition": "hide",
+      "headerSearchLayout": "input-dropdown",
+      "headerSearchDropdownStretch": "navbar",
+      "headerSearchDropdownLarge": true,
+      "headerSearchIconPosition": "left",
+      "headerSocialPosition": "hide",
+      "headerSocialStyle": false,
+      "headerSocialGap": "small",
+      "headerLogoPaddingRemove": false,
+      "headerDialogLayout": "offcanvas-top",
+      "headerDialogTogglePosition": "header-end",
+      "headerDialogMenuStyle": "default",
+      "headerOffcanvasMode": "slide",
+      "headerOffcanvasFlip": true,
+      "headerOffcanvasOverlay": true,
+      "headerMobileLogoUrl": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-900529edd387bd7e7338-logo-mobile.svg",
+      "layout": "header-row",
+      "layoutColumns": 3,
+      "headerUtilityMigrationVersion": 3,
+      "background": "transparent",
+      "backgroundMode": "full",
+      "contentMode": "expand",
+      "colorScheme": "inherit",
+      "rows": [
+        {
+          "id": "header-toolbar-row",
+          "role": "toolbar",
+          "headerVariant": "desktop",
+          "layout": "whole",
+          "maxWidth": "default",
+          "horizontalDistribution": "center",
+          "columns": [
+            {
+              "id": "header-toolbar-column",
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "header-main-row",
+          "headerVariant": "desktop",
+          "layout": "quarters-1-2-1",
+          "columns": [
+            {
+              "id": "header-main-left",
+              "elements": [
+                {
+                  "id": "header-logo",
+                  "kind": "image",
+                  "imageUrl": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-2ebbce56d7426f2973c2-logo.svg",
+                  "imageMobileUrl": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-900529edd387bd7e7338-logo-mobile.svg",
+                  "imageSvgInline": true,
+                  "imageAlt": "Jack Baker",
+                  "headerBrandMode": "logo",
+                  "headerBrandText": "Jack Baker",
+                  "imageAlignment": "left",
+                  "elementAlign": "left"
+                }
+              ]
+            },
+            {
+              "id": "header-main-center",
+              "elements": [
+                {
+                  "id": "header-navigation",
+                  "kind": "menu",
+                  "title": "Navigation",
+                  "menuSource": "main",
+                  "elementAlign": "center",
+                  "menuDropbar": true
+                }
+              ]
+            },
+            {
+              "id": "header-main-right",
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "header-mobile-row",
+          "headerVariant": "mobile",
+          "layout": "halves",
+          "columns": [
+            {
+              "id": "header-mobile-start",
+              "elements": [
+                {
+                  "id": "header-mobile-logo",
+                  "kind": "image",
+                  "imageUrl": "/uploads/builder/f5bd5285-6423-4c62-8169-6fa85ba99e01/wp-900529edd387bd7e7338-logo-mobile.svg",
+                  "imageSvgInline": true,
+                  "imageAlt": "Jack Baker",
+                  "headerBrandMode": "logo",
+                  "headerBrandText": "Jack Baker",
+                  "imageAlignment": "left",
+                  "elementAlign": "left"
+                }
+              ]
+            },
+            {
+              "id": "header-mobile-end",
+              "elements": [
+                {
+                  "id": "header-mobile-search",
+                  "kind": "headerSearch",
+                  "headerUtilityAction": "search",
+                  "elementAlign": "right"
+                },
+                {
+                  "id": "header-mobile-navigation",
+                  "kind": "menu",
+                  "title": "Mobile navigation",
+                  "menuSource": "main",
+                  "elementAlign": "right",
+                  "menuDropbar": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "capabilities": {
+    "global": [
+      "alertColor",
+      "backgroundDefault",
+      "backgroundMuted",
+      "backgroundPrimary",
+      "backgroundSecondary",
+      "baseFontSize",
+      "baseLineHeight",
+      "borderColor",
+      "borderRadius",
+      "borderWidth",
+      "buttonFontSize",
+      "buttonHeight",
+      "buttonLargeLineHeight",
+      "buttonLargePaddingX",
+      "buttonLargeRadius",
+      "buttonLineHeight",
+      "buttonRadius",
+      "buttonSmallRadius",
+      "buttonTextTransform",
+      "buttonTokenInheritance",
+      "controlHeightDefault",
+      "controlHeightLarge",
+      "controlHeightSmall",
+      "dangerColor",
+      "emphasisColor",
+      "fontFamilyBody",
+      "fontFamilyPrimary",
+      "fontFamilySecondary",
+      "fontSize2XLarge",
+      "fontSizeLarge",
+      "fontSizeMedium",
+      "fontSizeSmall",
+      "fontSizeXLarge",
+      "fontStylePrimary",
+      "fontStyleSecondary",
+      "fontWeightPrimary",
+      "fontWeightSecondary",
+      "globalZIndex",
+      "gridGutterDefault",
+      "gridGutterLarge",
+      "gridGutterMedium",
+      "gridGutterSmall",
+      "heading2XLargeFontSizeResponsive",
+      "headingLargeFontSizeResponsive",
+      "headingMediumLineHeight",
+      "headingSmallFontSizeResponsive",
+      "headingXLargeFontSizeResponsive",
+      "inverseColor",
+      "letterSpacingPrimary",
+      "letterSpacingSecondary",
+      "linkColor",
+      "linkHoverColor",
+      "marginDefault",
+      "marginLarge",
+      "marginMedium",
+      "marginSmall",
+      "marginXLarge",
+      "mutedTextColor",
+      "navbarBackground",
+      "navbarDropdownBackground",
+      "navbarDropdownColor",
+      "navbarDropdownColorMode",
+      "navbarDropdownGridGutterHorizontal",
+      "navbarDropdownIndicator",
+      "navbarDropdownNavFontSize",
+      "navbarDropdownNavSubtitleColor",
+      "navbarDropdownPadding",
+      "navbarDropdownWidth",
+      "navbarNavItemColor",
+      "navbarNavItemFontSize",
+      "navbarNavItemHeight",
+      "navbarNavItemLineMarginHorizontal",
+      "navbarNavItemLineMarginVertical",
+      "navbarNavItemLineMode",
+      "navbarNavItemLineSlideMode",
+      "navbarNavItemLineTransitionDuration",
+      "navbarNavItemPaddingHorizontalMedium",
+      "navbarNavItemTextTransform",
+      "navbarNavItemTransitionDuration",
+      "navbarPrimaryNavItemFontSize",
+      "navbarSubtitleColor",
+      "navbarSubtitleFontSize",
+      "navbarToggleColor",
+      "navbarToggleHoverColor",
+      "pageContainerMaxWidth",
+      "shadowLarge",
+      "shadowMedium",
+      "shadowSmall",
+      "shadowXLarge",
+      "successColor",
+      "textColor",
+      "textTransformPrimary",
+      "textTransformSecondary",
+      "themeHeaderbarBottomBackground",
+      "themeHeaderbarBottomBorder",
+      "themeHeaderbarBottomBorderWidth",
+      "themeHeaderbarBottomPaddingBottom",
+      "themeHeaderbarBottomPaddingTop",
+      "themeHeaderbarColorMode",
+      "themeHeaderbarFontSize",
+      "themeHeaderbarStackedMarginTop",
+      "themeHeaderbarTopBackground",
+      "themeHeaderbarTopBorder",
+      "themeHeaderbarTopBorderWidth",
+      "themeHeaderbarTopPaddingBottom",
+      "themeHeaderbarTopPaddingTop",
+      "themePageBorderColor",
+      "themePageBorderWidth",
+      "themePageContainerBackground",
+      "themePageContainerColorMode",
+      "themePageContainerMarginBottom",
+      "themePageContainerMarginTop",
+      "warningColor"
+    ],
+    "page": [
+      "site.layout",
+      "site.boxed.alignment",
+      "theme.layout",
+      "theme.alignment",
+      "theme.containerWidth",
+      "theme.marginTop",
+      "theme.marginBottom",
+      "theme.background",
+      "theme.colorMode"
+    ],
+    "header": [
+      "site.toolbar_width",
+      "site.toolbar_center",
+      "header.layout",
+      "header.width",
+      "header.search_layout",
+      "header.search_dropdown.stretch",
+      "header.search_dropdown.size",
+      "header.search_icon",
+      "header.social_gap",
+      "header.search",
+      "header.social_style",
+      "header.social",
+      "header.logo_padding_remove",
+      "navbar.sticky",
+      "navbar.dropdown_align",
+      "navbar.offcanvas",
+      "navbar.dropbar",
+      "navbar.dropdown_boundary",
+      "mobile.breakpoint",
+      "mobile.header",
+      "mobile.navbar",
+      "mobile.dialog",
+      "mobile.search",
+      "mobile.offcanvas",
+      "dialog.layout",
+      "dialog.toggle",
+      "dialog.menu_style",
+      "dialog.offcanvas",
+      "headerDocument.headerArchitectureVersion",
+      "headerDocument.headerPresetKey",
+      "headerDocument.headerLayout",
+      "headerDocument.headerWidthMode",
+      "headerDocument.headerBehavior",
+      "headerDocument.headerMobileBreakpoint",
+      "headerDocument.headerMobileLayout",
+      "headerDocument.headerMobileComposition",
+      "headerDocument.headerMobileBehavior",
+      "headerDocument.headerMobileSearchPosition",
+      "headerDocument.headerMobileSearchLayout",
+      "headerDocument.headerMobileSearchDropdownStretch",
+      "headerDocument.headerMobileSearchDropdownLarge",
+      "headerDocument.headerMobileSearchIconPosition",
+      "headerDocument.headerMobileSocialPosition",
+      "headerDocument.headerMobileSocialStyle",
+      "headerDocument.headerMobileSocialGap",
+      "headerDocument.headerMobileSocialItems",
+      "headerDocument.headerMobileDialogLayout",
+      "headerDocument.headerMobileDialogTogglePosition",
+      "headerDocument.headerMobileDialogClose",
+      "headerDocument.headerMobileDialogMenuStyle",
+      "headerDocument.headerMobileDialogCenter",
+      "headerDocument.headerMobileDialogPushAfter",
+      "headerDocument.headerMobileOffcanvasMode",
+      "headerDocument.headerMobileOffcanvasFlip",
+      "headerDocument.headerMobileOffcanvasOverlay",
+      "headerDocument.headerMobileDialogDropbarAnimation",
+      "headerDocument.headerDropdownAlign",
+      "headerDocument.headerDropdownAlignToNavbar",
+      "headerDocument.headerDropbarEnabled",
+      "headerDocument.headerSearchPosition",
+      "headerDocument.headerSearchLayout",
+      "headerDocument.headerSearchDropdownStretch",
+      "headerDocument.headerSearchDropdownLarge",
+      "headerDocument.headerSearchIconPosition",
+      "headerDocument.headerSocialPosition",
+      "headerDocument.headerSocialStyle",
+      "headerDocument.headerSocialGap",
+      "headerDocument.headerLogoPaddingRemove",
+      "headerDocument.headerDialogLayout",
+      "headerDocument.headerDialogTogglePosition",
+      "headerDocument.headerDialogMenuStyle",
+      "headerDocument.headerOffcanvasMode",
+      "headerDocument.headerOffcanvasFlip",
+      "headerDocument.headerOffcanvasOverlay",
+      "headerDocument.headerMobileLogoUrl",
+      "headerDocument.layout",
+      "headerDocument.layoutColumns",
+      "headerDocument.headerUtilityMigrationVersion",
+      "headerDocument.background",
+      "headerDocument.backgroundMode",
+      "headerDocument.contentMode",
+      "headerDocument.colorScheme",
+      "headerDocument.layoutItems",
+      "headerDocument.rows"
+    ]
+  },
+  "unsupported": [
+    "@navbar-subtitle-font-family",
+    "@navbar-subtitle-font-weight",
+    "@navbar-dropdown-nav-subtitle-font-family",
+    "@navbar-dropdown-nav-subtitle-font-weight"
+  ],
+  "updatedAt": "2026-08-27T20:47:39.335Z"
+}
