@@ -1,0 +1,16 @@
+<svg width="1565" height="1180" viewBox="0 0 1565 1180" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient id="svg-defs-gradient-home-cta-bg" x1="0.672" y1="0.091" x2="0.064" y2="0.803" gradientUnits="objectBoundingBox">
+            <stop offset="0" stop-color="#6e24af" />
+            <stop offset="0.182" stop-color="#9f3091" />
+            <stop offset="0.376" stop-color="#d91f71" />
+            <stop offset="0.64" stop-color="#ff1445" />
+            <stop offset="1" stop-color="#ed7e65" />
+        </linearGradient>
+        <linearGradient xlink:href="#svg-defs-gradient-home-cta-bg" id="svg-defs-gradient-home-cta-bg-02" x1="0.609" y1="-0.14" x2="0.064" y2="0.803" />
+    </defs>
+    <g>
+        <path fill="url(#svg-defs-gradient-home-cta-bg)" opacity="0.369" d="M406.851,1242.641,86.872,793.147a218.252,218.252,0,0,0,101.481,52.027,124.935,124.935,0,0,0,98.708-50.029l456.4-641.878a124.738,124.738,0,0,1,98.9-50.029h345.512a95.422,95.422,0,0,1,77.755,150.733L562.1,1242.705a95.234,95.234,0,0,1-132.879,22.307h-.065A94.246,94.246,0,0,1,406.851,1242.641Z" transform="translate(-175.625 -7300.553) translate(456.668 7197.314)" />
+        <path fill="url(#svg-defs-gradient-home-cta-bg-02)" opacity="0.369" d="M176.011,103.236H523.649a111.9,111.9,0,0,1,90.263,45.516c1.354,1.742,2.579,3.546,3.74,5.288L816.679,434.361,614.686,718.423a124.941,124.941,0,0,1-98.709,50.029A120.05,120.05,0,0,1,451.5,750.207L98.386,253.777a95.42,95.42,0,0,1,77.367-150.541Z" transform="translate(-175.625 -7300.553) translate(94.773 7567.54)" />
+    </g>
+</svg>
