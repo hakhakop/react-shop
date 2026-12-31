@@ -95,6 +95,21 @@ type FrontendMaterializationCacheEntry = {
   pending?: Promise<Awaited<ReturnType<typeof materializeBuilderDynamicContent>>>;
 };
 
+async function resolvePreviewDependency<T>(
+  mode: WebsiteFrontendMode,
+  label: string,
+  pending: Promise<T>,
+  fallback: T,
+): Promise<T> {
+  try {
+    return await pending;
+  } catch (error) {
+    if (mode !== "preview") throw error;
+    console.warn(`[website-preview] ${label} could not be resolved`, error);
+    return fallback;
+  }
+}
+
 // Storefront navigations repeatedly render the same published layout while a
 // visitor moves between nearby pages. Share the in-flight projection and keep
 // the short-lived render projection so a second navigation does not repeat all
@@ -407,14 +422,24 @@ export default async function WebsiteFrontend({
   // path once rather than waiting for the page and then the Header serially.
   const [materialization, headerDropdownProjections] = await Promise.all([
     resolvedMediaLayout && (!builderIframeSelection || builderEditingContext !== null)
-      ? materializeFrontendLayout(
-          website,
-          resolvedMediaLayout,
-          dynamicItemContextOverride ?? commerceProjection?.dynamicContext,
-          activeContentLanguage,
+      ? resolvePreviewDependency(
+          mode,
+          "page dynamic content",
+          materializeFrontendLayout(
+            website,
+            resolvedMediaLayout,
+            dynamicItemContextOverride ?? commerceProjection?.dynamicContext,
+            activeContentLanguage,
+          ),
+          null,
         )
       : Promise.resolve(null),
-    resolveHeaderDropdownProjections(shellSettings, website),
+    resolvePreviewDependency(
+      mode,
+      "header dropdown content",
+      resolveHeaderDropdownProjections(shellSettings, website),
+      {},
+    ),
   ]);
   const renderLayout = materialization?.renderLayout ?? resolvedMediaLayout;
   const effectiveFallbackContent = fallbackContent ?? (
