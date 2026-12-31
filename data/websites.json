@@ -414,7 +414,8 @@
     "domain": "newstudio.webpages.am",
     "primaryDomain": "newstudio.webpages.am",
     "domains": [
-      "newstudio.webpages.am"
+      "newstudio.webpages.am",
+      "jack-black-mock.webpages.am"
     ],
     "description": "",
     "websiteCategory": "Business",
@@ -430,9 +431,17 @@
     "enabledLanguages": [
       "hy"
     ],
-    "status": "ready",
+    "status": "active",
     "creationRequestId": "371c98e1-3228-4bf9-b814-f39f10cd743d",
     "createdAt": "2026-12-31T09:42:08.057Z",
-    "updatedAt": "2026-12-31T10:03:00.198Z"
+    "updatedAt": "2026-12-31T10:15:54.495Z",
+    "plan": {
+      "packageId": "411e6d1b-3688-4cbb-ad61-533760969d57",
+      "packageName": "🌱 Ստարտ",
+      "packageType": "Business Website",
+      "priceText": "5000 ֏/Ամիս",
+      "activatedAt": "2026-12-31T10:15:54.495Z"
+    },
+    "lastPublishedAt": "2026-12-31T10:15:54.495Z"
   }
 ]

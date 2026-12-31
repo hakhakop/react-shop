@@ -12,6 +12,7 @@ import {
   getWebsiteByIdOrSlug,
   isWebsitePreparing,
   readWebsites,
+  setWebsitePrimaryDomain,
   type SaaSWebsite,
 } from "@/lib/websites";
 import { isSaaSAdmin } from "@/lib/authRoles";
@@ -110,6 +111,7 @@ function loadPublishRoute(currentUser: ReturnType<typeof account>, overrides: Re
       canAccessWebsiteBuilder,
       getWebsiteByIdOrSlug,
       isWebsitePreparing,
+      setWebsitePrimaryDomain,
       ...overrides,
     },
   };
@@ -123,11 +125,17 @@ function loadPublishRoute(currentUser: ReturnType<typeof account>, overrides: Re
   return loaded.exports;
 }
 
-async function postPublish(route: Record<string, (...args: any[]) => any>, websiteId: string, packageId = activePackage.id) {
+async function postPublish(
+  route: Record<string, (...args: any[]) => any>,
+  websiteId: string,
+  packageId = activePackage.id,
+  domainMode = "subdomain",
+  domain?: string,
+) {
   return route.POST(new NextRequest(`http://localhost/api/websites/${websiteId}/publish`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ packageId, domainMode: "subdomain" }),
+    body: JSON.stringify({ packageId, domainMode, domain }),
   }), { params: Promise.resolve({ websiteId }) });
 }
 
@@ -219,6 +227,32 @@ test("Go Live assigns only the target website and preserves operator and owner l
       priceText: activePackage.priceText,
     });
     expect((await getWebsiteByIdOrSlug("site-b"))?.plan).toMatchObject({ packageName: "Site B Package" });
+  });
+});
+
+test("Go Live keeps the platform subdomain as an alias when a custom domain is selected", async () => {
+  await withData(async (dataDir) => {
+    await seed(dataDir, [website("jack-black-mock", "owner", {
+      primaryDomain: "jack-black-mock.webpages.am",
+      domain: "jack-black-mock.webpages.am",
+      domains: ["jack-black-mock.webpages.am"],
+    })]);
+
+    const response = await postPublish(
+      loadPublishRoute(account("owner", "user")),
+      "jack-black-mock",
+      activePackage.id,
+      "connect",
+      "newstudio.webpages.am",
+    );
+
+    expect(response.status).toBe(200);
+    const savedWebsite = await getWebsiteByIdOrSlug("jack-black-mock");
+    expect(savedWebsite?.primaryDomain).toBe("newstudio.webpages.am");
+    expect(savedWebsite?.domains).toEqual([
+      "newstudio.webpages.am",
+      "jack-black-mock.webpages.am",
+    ]);
   });
 });
 

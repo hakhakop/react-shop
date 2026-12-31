@@ -7,6 +7,7 @@ import {
   canAccessWebsiteBuilder,
   getWebsiteByIdOrSlug,
   isWebsitePreparing,
+  setWebsitePrimaryDomain,
 } from "@/lib/websites";
 
 export const runtime = "nodejs";
@@ -24,12 +25,21 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
   const selectedPackage = body.packageId ? await findSubscriptionPackageById(body.packageId) : null;
   if (!selectedPackage?.isActive) return NextResponse.json({ error: "Choose an active subscription." }, { status: 400 });
 
-  const requestedDomain = body.domainMode === "subdomain" ? `${website.slug}.webpages.am` : String(body.domain ?? "").trim();
+  const platformSubdomain = `${website.slug}.webpages.am`;
+  const requestedDomain = body.domainMode === "subdomain" ? platformSubdomain : String(body.domain ?? "").trim();
   if (!requestedDomain) return NextResponse.json({ error: "Choose or enter a domain." }, { status: 400 });
-  if (!website.domains.includes(requestedDomain.toLowerCase())) {
-    const domainResult = await addWebsiteDomain({ websiteId: website.id, domain: requestedDomain });
+
+  for (const domain of [requestedDomain, platformSubdomain]) {
+    if (website.domains.includes(domain.toLowerCase())) continue;
+    const domainResult = await addWebsiteDomain({ websiteId: website.id, domain });
     if ("error" in domainResult) return NextResponse.json({ error: domainResult.error }, { status: 400 });
   }
+
+  const primaryDomain = await setWebsitePrimaryDomain({ websiteId: website.id, domain: requestedDomain });
+  if ("error" in primaryDomain) {
+    return NextResponse.json({ error: primaryDomain.error }, { status: 400 });
+  }
+
   const activation = await activateWebsite({
     websiteId: website.id,
     plan: {
