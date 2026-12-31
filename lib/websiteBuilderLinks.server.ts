@@ -5,6 +5,7 @@ import {
 import { getWebsiteRouteSegment, type SaaSWebsite } from "@/lib/websites";
 import {
   getDefaultWebsiteBuilderPageKey,
+  scopedPreviewHref,
   resolveWebsiteStorefrontHref,
   scopedBuilderHref,
   type WebsiteBuilderPages,
@@ -14,17 +15,25 @@ import {
   resolveTenantPathHref,
 } from "@/lib/scopedPreviewLinks";
 
-type WebsiteLinkTarget = string | Pick<SaaSWebsite, "id" | "slug" | "primaryDomain">;
+type WebsiteLinkTarget =
+  | string
+  | Pick<SaaSWebsite, "id" | "slug" | "primaryDomain" | "status">;
 
 function resolveWebsiteLinkTarget(target: WebsiteLinkTarget) {
   if (typeof target === "string") {
-    return { websiteId: target, routeSegment: target, primaryDomain: undefined };
+    return {
+      websiteId: target,
+      routeSegment: target,
+      primaryDomain: undefined,
+      status: undefined,
+    };
   }
 
   return {
     websiteId: target.id,
     routeSegment: getWebsiteRouteSegment(target),
     primaryDomain: target.primaryDomain,
+    status: target.status,
   };
 }
 
@@ -48,17 +57,24 @@ export async function getDefaultWebsiteBuilderHref(target: WebsiteLinkTarget) {
 }
 
 export async function getDefaultWebsiteBuilderLinks(target: WebsiteLinkTarget) {
-  const { websiteId, routeSegment, primaryDomain } = resolveWebsiteLinkTarget(target);
+  const {
+    websiteId,
+    routeSegment,
+    primaryDomain,
+    status,
+  } = resolveWebsiteLinkTarget(target);
   const pageKey = await getDefaultWebsitePageKey(websiteId);
   const previewPath = getPreviewActivePathForPageKey(pageKey as import("@/lib/builderLayouts").BuilderLayoutKey);
+  const internalPreviewHref = scopedPreviewHref(routeSegment, pageKey);
 
   return {
     builderHref: scopedBuilderHref(routeSegment, pageKey),
-    previewHref:
-      resolveWebsiteStorefrontHref(
-        previewPath,
-        primaryDomain,
-        resolveTenantPathHref(previewPath, routeSegment),
-      ) ?? resolveTenantPathHref(previewPath, routeSegment),
+    previewHref: status === "active" && primaryDomain
+      ? resolveWebsiteStorefrontHref(
+          previewPath,
+          primaryDomain,
+          resolveTenantPathHref(previewPath, routeSegment),
+        ) ?? internalPreviewHref
+      : internalPreviewHref,
   };
 }
