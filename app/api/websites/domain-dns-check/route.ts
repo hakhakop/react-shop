@@ -1,6 +1,7 @@
 import dns from "node:dns/promises";
 import { NextRequest, NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
+import { classifyDomainConnection } from "@/lib/domainConnection";
 import {
   canAccessWebsiteBuilder,
   getWebsiteById,
@@ -11,6 +12,7 @@ export const dynamic = "force-dynamic";
 
 type DnsCheckStatus =
   | "connected"
+  | "dns_ready"
   | "waiting_for_dns"
   | "dns_error"
   | "not_configured";
@@ -100,33 +102,25 @@ export async function POST(request: NextRequest) {
     const records = await dns.lookup(domain, { all: true, family: 4 });
     const resolvedIps = Array.from(new Set(records.map((record) => record.address)));
 
-    if (servesWebsite) {
-      return response("connected", {
+    const connection = classifyDomainConnection({
+      servesWebsite,
+      resolvedIps,
+      serverIp: serverIp || null,
+    });
+    if (connection.status === "connected" || connection.status === "dns_ready") {
+      return response(connection.status, {
         domain,
         resolvedIps,
         serverIp: serverIp || null,
-        verification: "application",
+        verification: connection.verification,
       });
     }
 
-    if (serverIp && resolvedIps.includes(serverIp)) {
-      return response("connected", {
-        domain,
-        resolvedIps,
-        serverIp,
-        verification: "dns",
-      });
-    }
-
-    if (!serverIp) {
-      return response("not_configured", {
-        domain,
-        resolvedIps,
-        serverIp: null,
-      });
-    }
-
-    return response("waiting_for_dns", { domain, resolvedIps, serverIp });
+    return response(connection.status, {
+      domain,
+      resolvedIps,
+      serverIp: serverIp || null,
+    });
   } catch (error) {
     if (servesWebsite) {
       return response("connected", {
@@ -134,6 +128,19 @@ export async function POST(request: NextRequest) {
         resolvedIps: [],
         serverIp: serverIp || null,
         verification: "application",
+      });
+    }
+
+    const connection = classifyDomainConnection({
+      servesWebsite: false,
+      resolvedIps: [],
+      serverIp: serverIp || null,
+    });
+    if (connection.status === "not_configured") {
+      return response(connection.status, {
+        domain,
+        resolvedIps: [],
+        serverIp: null,
       });
     }
 

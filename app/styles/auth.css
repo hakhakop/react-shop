@@ -1433,6 +1433,12 @@
   color: #15803d;
 }
 
+.saas-domain-status.is-dns_ready {
+  border-color: rgba(22, 163, 74, 0.24);
+  background: rgba(22, 163, 74, 0.08);
+  color: #15803d;
+}
+
 .saas-domain-status.is-waiting_for_dns {
   border-color: rgba(217, 119, 6, 0.26);
   background: rgba(217, 119, 6, 0.12);
@@ -1484,10 +1490,6 @@
 
 .saas-domain-progress .is-pending::before {
   background: rgba(217, 119, 6, 0.14);
-}
-
-.saas-domain-progress .is-next {
-  opacity: 0.72;
 }
 
 .saas-domain-message {

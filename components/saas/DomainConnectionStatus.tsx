@@ -5,6 +5,7 @@ import { useTranslation } from "@/components/i18n/LanguageProvider";
 
 type DnsCheckStatus =
   | "connected"
+  | "dns_ready"
   | "waiting_for_dns"
   | "dns_error"
   | "not_configured";
@@ -53,6 +54,7 @@ export default function DomainConnectionStatus({
   const { t } = useTranslation();
   const statusLabels: Record<DnsCheckStatus, string> = {
     connected: t("domain.connected"),
+    dns_ready: t("domain.dnsReady"),
     waiting_for_dns: t("domain.waiting"),
     dns_error: t("domain.dnsError"),
     not_configured: t("domain.notConfigured"),
@@ -61,13 +63,15 @@ export default function DomainConnectionStatus({
   const status = result?.status ?? "not_configured";
   const serverIp = result?.serverIp;
   const resolvedIps = result?.resolvedIps ?? [];
-  const dnsComplete = status === "connected";
+  const dnsComplete = status === "connected" || status === "dns_ready";
+  const secureConnectionReady = status === "connected" && result?.verification === "application";
 
   const message = useMemo(() => {
     if (status === "connected") {
-      return result?.verification === "application"
-        ? "Domain is connected and serving this tenant website."
-        : "DNS is pointing to this server.";
+      return t("domain.secureConnectionReady");
+    }
+    if (status === "dns_ready") {
+      return t("domain.secureConnectionPending");
     }
     if (status === "waiting_for_dns") {
       return resolvedIps.length > 0
@@ -78,7 +82,7 @@ export default function DomainConnectionStatus({
       return result?.error || "DNS lookup failed.";
     }
     return "Configure this server's public IP to enable DNS checks.";
-  }, [resolvedIps, result?.error, result?.verification, status]);
+  }, [resolvedIps, result?.error, result?.verification, status, t]);
 
   async function runCheck() {
     setIsChecking(true);
@@ -120,19 +124,20 @@ export default function DomainConnectionStatus({
       <div className="saas-domain-progress" aria-label="Domain setup progress">
         <span className="is-complete">{t("domain.added")}</span>
         <span className={dnsComplete ? "is-complete" : "is-pending"}>
-          {t("domain.dnsCheck")}
+          {t("domain.pointsToWebPages")}
         </span>
-        <span className="is-next">Apache Proxy - Coming Next</span>
-        <span className="is-next">SSL Certificate - Coming Next</span>
-        <span className="is-next">Website Ready - Coming Next</span>
+        <span className={secureConnectionReady ? "is-complete" : "is-pending"}>
+          {t("domain.secureConnection")}
+        </span>
       </div>
 
       <p className="saas-domain-message">{error ?? message}</p>
 
       <div className="saas-domain-instruction">
         <span>
-          Point your domain&apos;s A record to:{" "}
-          <strong>{serverIp || "SERVER_PUBLIC_IP not configured"}</strong>
+          {t("domain.dnsInstructions", {
+            serverIp: serverIp || "server address is not configured",
+          })}
         </span>
         <button
           className="saas-auth-secondary-button"

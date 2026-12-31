@@ -104,7 +104,7 @@
   "settings.saveProfile": "Save Profile",
   "settings.profileSaved": "Profile saved.",
   "settings.generalDescription": "Manage the basic identity and status of this website.",
-  "settings.domainsDescription": "Add custom domains manually. DNS and SSL automation come later.",
+  "settings.domainsDescription": "Подключите свой домен. Настройте DNS по инструкции ниже и проверьте защищённое соединение с сайтом.",
   "settings.openSettings": "Open settings",
   "settings.openBackups": "Open backups",
   "settings.noDomains": "No custom domains connected yet.",
@@ -320,5 +320,11 @@
   "translations.sectionCount": "Переводов: {count}",
   "translations.englishReference": "Английский: {text}",
   "translations.resetValue": "Сбросить {key}",
-  "translations.section.translations": "Переводы"
+  "translations.section.translations": "Переводы",
+  "domain.dnsReady": "DNS настроен",
+  "domain.pointsToWebPages": "DNS указывает на WebPages",
+  "domain.secureConnection": "Защищённое соединение с сайтом",
+  "domain.secureConnectionReady": "Защищённое соединение работает, и этот домен открывает сайт.",
+  "domain.secureConnectionPending": "DNS указывает на этот сервер. Защищённое соединение ещё не подтверждено.",
+  "domain.dnsInstructions": "Укажите для @ запись A со значением {serverIp}. Если используете www, направьте его на этот домен с помощью записи CNAME."
 }

@@ -104,7 +104,7 @@
   "settings.saveProfile": "Պահպանել պրոֆիլը",
   "settings.profileSaved": "Պրոֆիլը պահպանվել է։",
   "settings.generalDescription": "Կառավարեք այս կայքի հիմնական տվյալներն ու կարգավիճակը։",
-  "settings.domainsDescription": "Ավելացրեք անհատական դոմեյններ։ DNS-ի և SSL-ի ավտոմատացումը կավելացվի հետագայում։",
+  "settings.domainsDescription": "Միացրեք ձեր դոմեյնը։ Կատարեք ստորև նշված DNS կարգավորումները և ստուգեք անվտանգ կապի աշխատանքը։",
   "settings.openSettings": "Բացել կարգավորումները",
   "settings.openBackups": "Բացել պահուստավորումները",
   "settings.noDomains": "Միացված անհատական դոմեյններ չկան։",
@@ -320,5 +320,11 @@
   "translations.sectionCount": "{count} թարգմանություն",
   "translations.englishReference": "Անգլերեն՝ {text}",
   "translations.resetValue": "Վերականգնել {key}",
-  "translations.section.translations": "Թարգմանություններ"
+  "translations.section.translations": "Թարգմանություններ",
+  "domain.dnsReady": "DNS-ը կարգավորված է",
+  "domain.pointsToWebPages": "DNS-ը ուղղված է WebPages-ին",
+  "domain.secureConnection": "Անվտանգ կապ կայքի հետ",
+  "domain.secureConnectionReady": "Անվտանգ կապը գործում է, և այս դոմեյնը ցուցադրում է կայքը։",
+  "domain.secureConnectionPending": "DNS-ը ուղղված է այս սերվերին։ Անվտանգ կապը դեռ հաստատված չէ։",
+  "domain.dnsInstructions": "Սահմանեք A գրառում @ հասցեի համար՝ {serverIp} արժեքով։ Եթե օգտագործում եք www, CNAME գրառմամբ այն ուղղեք այս դոմեյնին։"
 }

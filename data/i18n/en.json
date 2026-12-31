@@ -104,7 +104,7 @@
   "settings.saveProfile": "Save Profile",
   "settings.profileSaved": "Profile saved.",
   "settings.generalDescription": "Manage the basic identity and status of this website.",
-  "settings.domainsDescription": "Add custom domains manually. DNS and SSL automation come later.",
+  "settings.domainsDescription": "Connect a domain you own. Follow the DNS instructions below and check when the secure website connection is working.",
   "settings.openSettings": "Open settings",
   "settings.openBackups": "Open backups",
   "settings.noDomains": "No custom domains connected yet.",
@@ -320,5 +320,11 @@
   "translations.sectionCount": "{count} translations",
   "translations.englishReference": "English: {text}",
   "translations.resetValue": "Reset {key}",
-  "translations.section.translations": "Translations"
+  "translations.section.translations": "Translations",
+  "domain.dnsReady": "DNS configured",
+  "domain.pointsToWebPages": "DNS points to WebPages",
+  "domain.secureConnection": "Secure website connection",
+  "domain.secureConnectionReady": "The secure connection is working and this domain is serving the website.",
+  "domain.secureConnectionPending": "DNS points to this server. The secure website connection is not confirmed yet.",
+  "domain.dnsInstructions": "Set an A record for @ to {serverIp}. If you use www, point it to this domain with a CNAME record."
 }

@@ -404,5 +404,35 @@
     "creationRequestId": "7beb7ea7-878b-4672-8544-7ba1d73e6377",
     "createdAt": "2026-12-20T07:33:01.208Z",
     "updatedAt": "2026-12-20T07:33:11.463Z"
+  },
+  {
+    "id": "e1709062-3491-4302-89bc-84096663ef8b",
+    "ownerId": "a010b610-5c47-441c-b2ec-00a6e9eb3f88",
+    "name": "jack black mock",
+    "slug": "jack-black-mock",
+    "type": "business",
+    "domain": "newstudio.webpages.am",
+    "primaryDomain": "newstudio.webpages.am",
+    "domains": [
+      "newstudio.webpages.am"
+    ],
+    "description": "",
+    "websiteCategory": "Business",
+    "companyName": "",
+    "personName": "",
+    "logoUrl": "",
+    "contactPhone": "",
+    "contactEmail": "",
+    "socialLinks": "",
+    "timeZone": "Asia/Yerevan",
+    "language": "hy",
+    "primaryLanguage": "hy",
+    "enabledLanguages": [
+      "hy"
+    ],
+    "status": "ready",
+    "creationRequestId": "371c98e1-3228-4bf9-b814-f39f10cd743d",
+    "createdAt": "2026-12-31T09:42:08.057Z",
+    "updatedAt": "2026-12-31T10:03:00.198Z"
   }
 ]
